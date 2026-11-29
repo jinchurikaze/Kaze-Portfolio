@@ -47,6 +47,10 @@ h1{margin:0;font-size:clamp(46px,6vw,80px);line-height:.95;font-weight:800;lette
 .stage{position:relative;cursor:grab;touch-action:pan-y;user-select:none}.stage:active{cursor:grabbing}
 .stage-hint{position:absolute;left:18px;top:16px;font-family:var(--mono);font-size:12px;color:#9EA2AD;pointer-events:none}
 .spr{position:absolute;inset:6%;background-repeat:no-repeat;background-size:2400% 100%;pointer-events:none}
+.stage canvas{position:absolute;inset:0;width:100%!important;height:100%!important;opacity:0;transition:opacity .45s ease;display:block}
+.stage.ready canvas{opacity:1}.stage.ready .spr{opacity:0;transition:opacity .45s ease}
+.loading{position:absolute;right:18px;top:16px;font-family:var(--mono);font-size:12px;color:#9EA2AD;opacity:0;transition:opacity .2s;pointer-events:none}
+.stage.busy .loading{opacity:1}.no3d .loading{display:none}
 .vbar{display:flex;align-items:center;gap:14px;padding:14px 18px;border-top:1px solid var(--line);flex-wrap:wrap}
 .icon-btn{width:44px;height:44px;flex:none;border-radius:6px;border:1.5px solid var(--paper);background:transparent;color:var(--paper);cursor:pointer;display:flex;align-items:center;justify-content:center}
 .rot{flex:1 1 160px;display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:12px;color:#9EA2AD}.rot input{flex:1;accent-color:var(--orange)}
@@ -125,11 +129,11 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;paddin
 <div class="hero-view viewer enter d2" id="viewer">
 <div class="stage" data-stage="hero" role="img" aria-label="">
 <div class="spr" data-spr="hero"></div>
-<span class="stage-hint">DRAG TO ROTATE · 360°</span>
+<span class="stage-hint">DRAG TO ROTATE · 360°</span><span class="loading" aria-hidden="true">Loading 3D…</span>
 </div>
 <div class="vbar">
 <button class="icon-btn" data-pause="hero" aria-label="Pause rotation"></button>
-<label class="rot">Rotate<input type="range" min="0" max="23" value="0" id="heroRange"></label>
+<label class="rot">Rotate<input type="range" min="0" max="359" value="0" id="heroRange" aria-label="Rotate model"></label>
 <div class="vname"><b id="heroName"></b><span id="heroRole"></span></div>
 </div>
 </div>
@@ -177,8 +181,11 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;paddin
 </section>
 </main>
 
-<script>
-(() => {
+<script type="importmap">
+{ "imports": { "three": "./assets/vendor/three/build/three.module.js",
+               "three/addons/": "./assets/vendor/three/addons/" } }
+</script>
+<script type="module">
 const CK = ' · Cloud Kitchen', HK = ' · Low-Poly Home Kit';
 const M = (key, name, role, cat) => ({ key, name, role, cat });
 const MODELS = [
@@ -228,15 +235,14 @@ const posOf = f => `${(f / 23 * 100).toFixed(3)}% 0`;
 const PLAY = '<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg>';
 const PAUSE = '<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5h3v11H3zM8 1.5h3v11H8z" fill="currentColor"/></svg>';
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const ROOMS = ['livingroom','hkkitchen','hkbedroom','hkbathroom'];
 
-// one rotating view per id: hero + each chapter
 const views = {};
-views.hero = { sel:'merchant', frame:0, paused:reduce, open:false };
-CHAPTERS.forEach((c, i) => views[c.id] = { sel:c.first, frame:i * 6, paused:reduce, open:false });
+views.hero = { sel:'merchant', paused:reduce, open:false, frame:3 };
+CHAPTERS.forEach(c => views[c.id] = { sel:c.first, paused:reduce, open:false, frame:3 });
 
-// ---- build chapters ----
-const pv = document.getElementById('panel-viewer');
-pv.innerHTML = CHAPTERS.map(c => `
+// ---------- markup: chapters + gallery ----------
+document.getElementById('panel-viewer').innerHTML = CHAPTERS.map(c => `
 <div class="chapter${c.rev ? ' rev' : ''}" id="ch-${c.id}">
   <div class="ch-text">
     <div><span class="ch-n">${c.n}</span><h3>${esc(c.title)}</h3><p>${esc(c.blurb)}</p></div>
@@ -247,7 +253,7 @@ pv.innerHTML = CHAPTERS.map(c => `
     </div>
   </div>
   <div class="ch-stage">
-    <div class="stage" data-stage="${c.id}" role="img" aria-label=""><div class="spr" data-spr="${c.id}"></div><span class="stage-hint">DRAG TO ROTATE</span></div>
+    <div class="stage" data-stage="${c.id}" role="img" aria-label=""><div class="spr" data-spr="${c.id}"></div><span class="stage-hint">DRAG TO ROTATE</span><span class="loading" aria-hidden="true">Loading 3D…</span></div>
     <div class="ch-bar">
       <div><b data-name="${c.id}"></b><span data-role="${c.id}"></span></div>
       <div class="ctrls">
@@ -258,9 +264,7 @@ pv.innerHTML = CHAPTERS.map(c => `
   </div>
 </div>`).join('');
 
-// ---- build gallery ----
-const pg = document.getElementById('panel-gallery');
-pg.innerHTML = CHAPTERS.map(c => {
+document.getElementById('panel-gallery').innerHTML = CHAPTERS.map(c => {
   const items = [];
   MODELS.filter(m => c.groups.includes(m.cat)).forEach(m => {
     items.push({ m, open:false });
@@ -273,89 +277,210 @@ pg.innerHTML = CHAPTERS.map(c => {
   }</div></div>`;
 }).join('');
 
-// ---- rendering of a view ----
-function paint(id, full) {
+// ---------- UI text ----------
+function paintUI(id) {
   const v = views[id], m = byKey[v.sel];
-  const canOpen = id !== 'hero' && OPENABLE.includes(v.sel);
-  const spr = document.querySelector(`[data-spr="${id}"]`);
-  if (full) {
-    spr.style.backgroundImage = `url(${src(v.sel, canOpen && v.open)})`;
-    const stage = document.querySelector(`[data-stage="${id}"]`);
-    if (id === 'hero') {
-      document.getElementById('heroName').textContent = m.name;
-      document.getElementById('heroRole').textContent = m.role;
-    } else {
-      document.querySelector(`[data-name="${id}"]`).textContent = m.name;
-      document.querySelector(`[data-role="${id}"]`).textContent = m.role;
-      document.querySelectorAll(`.pick[data-ch="${id}"]`).forEach(b => b.setAttribute('aria-pressed', String(b.dataset.key === v.sel)));
-      const ob = document.querySelector(`[data-open="${id}"]`);
-      ob.hidden = !canOpen;
-      ob.setAttribute('aria-pressed', String(v.open));
-      ob.textContent = v.open ? 'Close doors & drawers' : 'Open doors & drawers';
-    }
-    const pb = document.querySelector(`[data-pause="${id}"]`);
-    pb.innerHTML = v.paused ? PLAY : PAUSE;
-    pb.setAttribute('aria-label', `${v.paused ? 'Play' : 'Pause'} ${m.name} rotation`);
-    stage._label = m.name;
+  if (id === 'hero') {
+    document.getElementById('heroName').textContent = m.name;
+    document.getElementById('heroRole').textContent = m.role;
+  } else {
+    document.querySelector(`[data-name="${id}"]`).textContent = m.name;
+    document.querySelector(`[data-role="${id}"]`).textContent = m.role;
+    document.querySelectorAll(`.pick[data-ch="${id}"]`).forEach(b => b.setAttribute('aria-pressed', String(b.dataset.key === v.sel)));
+    const ob = document.querySelector(`[data-open="${id}"]`);
+    ob.hidden = !OPENABLE.includes(v.sel);
+    ob.setAttribute('aria-pressed', String(v.open));
+    ob.textContent = v.open ? 'Close doors & drawers' : 'Open doors & drawers';
   }
-  spr.style.backgroundPosition = posOf(v.frame);
-  const stage = document.querySelector(`[data-stage="${id}"]`);
-  stage.setAttribute('aria-label', `${byKey[v.sel].name} turntable, frame ${v.frame + 1} of 24`);
-  if (id === 'hero') document.getElementById('heroRange').value = v.frame;
+  const pb = document.querySelector(`[data-pause="${id}"]`);
+  pb.innerHTML = v.paused ? PLAY : PAUSE;
+  pb.setAttribute('aria-label', `${v.paused ? 'Play' : 'Pause'} ${m.name} rotation`);
+  document.querySelector(`[data-stage="${id}"]`).setAttribute('aria-label', `${m.name}, interactive 3D model. Drag to rotate.`);
 }
-Object.keys(views).forEach(id => paint(id, true));
+// sprite still: loading preview and no-WebGL fallback
+function paintSprite(id) {
+  const v = views[id], spr = document.querySelector(`[data-spr="${id}"]`);
+  spr.style.backgroundImage = `url(${src(v.sel, v.open && OPENABLE.includes(v.sel) && id !== 'hero')})`;
+  spr.style.backgroundPosition = posOf(v.frame);
+}
 
-
-// ---- auto rotation (one full turn ≈ 4.8 s) ----
-let drag = null;
-setInterval(() => {
-  for (const id in views) {
-    const v = views[id];
-    if (v.paused || (drag && drag.id === id) || document.hidden) continue;
-    v.frame = (v.frame + 1) % 24; paint(id, false);
-  }
-}, 200);
-
-// ---- drag to rotate ----
-document.querySelectorAll('[data-stage]').forEach(st => {
-  const id = st.dataset.stage;
-  st.addEventListener('pointerdown', e => { drag = { id, x:e.clientX, f:views[id].frame }; st.setPointerCapture(e.pointerId); });
-  st.addEventListener('pointermove', e => {
-    if (!drag || drag.id !== id) return;
-    const nf = (((drag.f - Math.round((e.clientX - drag.x) / 14)) % 24) + 24) % 24;
-    if (nf !== views[id].frame) { views[id].frame = nf; paint(id, false); }
-  });
-  const end = () => { if (drag && drag.id === id) drag = null; };
-  st.addEventListener('pointerup', end); st.addEventListener('pointercancel', end);
-});
-
-// ---- clicks ----
-document.addEventListener('click', e => {
-  const t = e.target.closest('button'); if (!t) return;
-  if (t.dataset.pause) { const v = views[t.dataset.pause]; v.paused = !v.paused; paint(t.dataset.pause, true); }
-  else if (t.classList.contains('pick')) { const v = views[t.dataset.ch]; v.sel = t.dataset.key; v.frame = 0; paint(t.dataset.ch, true); }
-  else if (t.dataset.open && t.classList.contains('open-btn')) { const v = views[t.dataset.open]; v.open = !v.open; paint(t.dataset.open, true); }
-  else if (t.dataset.tab) setTab(t.dataset.tab);
-  else if (t.dataset.goto) {
-    const id = t.dataset.goto, v = views[id];
-    v.sel = t.dataset.key; v.frame = 3; v.open = t.dataset.open === '1';
-    setTab('viewer'); paint(id, true);
-    document.getElementById('ch-' + id).scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block:'start' });
-  }
-});
-document.getElementById('heroRange').addEventListener('input', e => { const v = views.hero; v.frame = +e.target.value; v.paused = true; paint('hero', true); });
-
+// ---------- tabs + clicks ----------
 function setTab(id) {
   document.querySelectorAll('[data-tab]').forEach(b => b.setAttribute('aria-selected', String(b.dataset.tab === id)));
   document.getElementById('panel-viewer').hidden = id !== 'viewer';
   document.getElementById('panel-gallery').hidden = id !== 'gallery';
 }
-// arrow keys between tabs
 document.querySelector('[role="tablist"]').addEventListener('keydown', e => {
   if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
   const next = document.querySelector('[aria-selected="false"][data-tab]'); setTab(next.dataset.tab); next.focus();
 });
-})();
+let threeApi = null;   // set once three.js is ready
+function select(id, key, open) {
+  const v = views[id]; v.sel = key; v.open = !!open; v.frame = 3;
+  paintUI(id); paintSprite(id);
+  if (threeApi) threeApi.load(id);
+}
+document.addEventListener('click', e => {
+  const t = e.target.closest('button'); if (!t) return;
+  if (t.dataset.pause) { const id = t.dataset.pause, v = views[id]; v.paused = !v.paused; paintUI(id); if (threeApi) threeApi.setPaused(id); }
+  else if (t.classList.contains('pick')) select(t.dataset.ch, t.dataset.key, false);
+  else if (t.dataset.open && t.classList.contains('open-btn')) {
+    const id = t.dataset.open, v = views[id]; v.open = !v.open; paintUI(id);
+    if (threeApi && threeApi.ready(id)) threeApi.setOpen(id, true); else paintSprite(id);
+  }
+  else if (t.dataset.tab) setTab(t.dataset.tab);
+  else if (t.dataset.goto) {
+    setTab('viewer'); select(t.dataset.goto, t.dataset.key, t.dataset.open === '1');
+    document.getElementById('ch-' + t.dataset.goto).scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block:'start' });
+  }
+});
+Object.keys(views).forEach(id => { paintUI(id); paintSprite(id); });
+
+// ---------- fallback: flip sprite frames if 3D can't run ----------
+let fallbackTimer = null;
+function fallbackSpin() {
+  if (fallbackTimer || threeApi) return;
+  fallbackTimer = setInterval(() => {
+    for (const id in views) { const v = views[id]; if (!v.paused && !document.hidden) { v.frame = (v.frame + 1) % 24; paintSprite(id); } }
+  }, 200);
+}
+
+// ---------- real-time 3D ----------
+const DOOR_RULES = [
+  [/Oven_Door\d*$/,               n => ({ kind:'rot', axis:'x', deg: 85 })],
+  [/Toilet_Lid\d*$/,              n => ({ kind:'rot', axis:'x', deg:-100 })],
+  [/_Drawer_\d(\d{3})?$/,                 n => ({ kind:'slide' })],
+  [/(_Door_L|Fresh_Door|Freezer_Door|Left_Door_Door|Door_A_Door)\d*$/, n => ({ kind:'rot', axis:'y', deg:-100 })],
+  [/_Door_R\d*$/,                 n => ({ kind:'rot', axis:'y', deg: 100 })],
+  [/Shower_Door\d*$/,             n => ({ kind:'rot', axis:'y', deg: 80 })]
+];
+const SWEEP_C = 22, SWEEP_A = 70, SWEEP_T = 12; // rooms: sweep -48°..92° so the open side stays in view
+async function startThree() {
+  const THREE = await import('three');
+  const { GLTFLoader } = await import('three/addons/loaders/GLTFLoader.js');
+  const { DRACOLoader } = await import('three/addons/loaders/DRACOLoader.js');
+  const { OrbitControls } = await import('three/addons/controls/OrbitControls.js');
+  const { RoomEnvironment } = await import('three/addons/environments/RoomEnvironment.js');
+  const test = document.createElement('canvas');
+  if (!(test.getContext('webgl2') || test.getContext('webgl'))) throw new Error('no webgl');
+
+  const draco = new DRACOLoader().setDecoderPath('assets/vendor/three/addons/libs/draco/gltf/');
+  const loader = new GLTFLoader().setDRACOLoader(draco);
+  const cache = {};
+  const getModel = key => cache[key] || (cache[key] = loader.loadAsync(`assets/3d/${key}.gltf`).then(g => g.scene));
+  const ease = t => t < .5 ? 2*t*t : 1 - Math.pow(-2*t + 2, 2) / 2;
+  const S = {};
+
+  for (const id in views) {
+    const stage = document.querySelector(`[data-stage="${id}"]`);
+    const renderer = new THREE.WebGLRenderer({ antialias:true, alpha:true, powerPreference:'high-performance' });
+    renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+    renderer.outputColorSpace = THREE.SRGBColorSpace;
+    renderer.toneMapping = THREE.NeutralToneMapping; renderer.toneMappingExposure = 1.05;
+    stage.appendChild(renderer.domElement);
+    const scene = new THREE.Scene();
+    const pmrem = new THREE.PMREMGenerator(renderer);
+    scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+    scene.environmentIntensity = 0.55;
+    scene.add(new THREE.HemisphereLight(0xffffff, 0x9aa0b0, 1.1));
+    const key = new THREE.DirectionalLight(0xffffff, 2.2); key.position.set(4, 6, 5); scene.add(key);
+    const rim = new THREE.DirectionalLight(0xdfe6ff, 1.0); rim.position.set(-5, 3, -4); scene.add(rim);
+    const camera = new THREE.PerspectiveCamera(30, 1, 0.01, 1000);
+    const controls = new OrbitControls(camera, renderer.domElement);
+    controls.enablePan = false; controls.enableZoom = false; controls.enableDamping = true; controls.dampingFactor = 0.08;
+    controls.rotateSpeed = 0.7; controls.autoRotateSpeed = 10; // one turn ≈ 6 s
+    controls.minPolarAngle = Math.PI * 0.12; controls.maxPolarAngle = Math.PI * 0.56;
+    controls.autoRotate = !views[id].paused;
+    const s = S[id] = { stage, renderer, scene, camera, controls, root:null, movers:[], t:0, dir:0, token:0, visible:true, ready:false };
+    controls.addEventListener('start', () => { s.userDrag = true; });
+    controls.addEventListener('end', () => { s.userDrag = false;
+      if (s.sweep) { const a = THREE.MathUtils.radToDeg(controls.getAzimuthalAngle()); const x = Math.max(-1, Math.min(1, (a - SWEEP_C) / SWEEP_A)); s.sweepT = Math.asin(x) * SWEEP_T / (2 * Math.PI); } });
+    new ResizeObserver(() => {
+      const r = stage.getBoundingClientRect(); if (!r.width) return;
+      renderer.setSize(r.width, r.height, false); camera.aspect = r.width / r.height; camera.updateProjectionMatrix();
+    }).observe(stage);
+    new IntersectionObserver(([en]) => { s.visible = en.isIntersecting; }, { rootMargin:'200px' }).observe(stage);
+  }
+
+  function applyOpen(s, t) {
+    for (const m of s.movers) {
+      if (m.kind === 'slide') m.node.position.copy(m.p0).addScaledVector(m.dirv, m.d * t);
+      else m.node.quaternion.copy(m.q0).multiply(new THREE.Quaternion().setFromAxisAngle(m.axisv, THREE.MathUtils.degToRad(m.deg) * t));
+    }
+  }
+  function frame(s, key) {
+    const box = new THREE.Box3().setFromObject(s.root);
+    const c = box.getCenter(new THREE.Vector3()), r = box.getBoundingSphere(new THREE.Sphere()).radius;
+    const dist = r / Math.sin(THREE.MathUtils.degToRad(s.camera.fov / 2)) * 1.04;
+    const room = ROOMS.includes(key);
+    const el = THREE.MathUtils.degToRad(room ? 30 : 14), az = THREE.MathUtils.degToRad(room ? SWEEP_C : -35);
+    s.controls.target.copy(c);
+    s.camera.position.set(c.x + Math.sin(az) * Math.cos(el) * dist, c.y + Math.sin(el) * dist, c.z + Math.cos(az) * Math.cos(el) * dist);
+    s.camera.near = dist / 100; s.camera.far = dist * 10; s.camera.updateProjectionMatrix();
+    s.controls.update();
+  }
+  async function load(id) {
+    const s = S[id], v = views[id], token = ++s.token;
+    s.stage.classList.remove('ready'); s.stage.classList.add('busy'); s.ready = false;
+    let base;
+    try { base = await getModel(v.sel); } catch (e) { s.stage.classList.remove('busy'); return; }
+    if (token !== s.token) return;
+    if (s.root) s.scene.remove(s.root);
+    s.root = base.clone(true); s.scene.add(s.root);
+    s.movers = [];
+    if (id !== 'hero') s.root.traverse(n => {
+      for (const [re, fn] of DOOR_RULES) if (re.test(n.name)) {
+        const m = fn(n); m.node = n; m.q0 = n.quaternion.clone(); m.p0 = n.position.clone();
+        if (m.kind === 'rot') m.axisv = new THREE.Vector3(m.axis === 'x' ? 1 : 0, m.axis === 'y' ? 1 : 0, 0);
+        else { const b = new THREE.Box3();
+               n.children.forEach(ch => { if (ch.geometry) { ch.geometry.computeBoundingBox(); b.union(ch.geometry.boundingBox.clone().applyMatrix4(ch.matrix)); } });
+               m.d = (b.isEmpty() ? 0.3 : b.getSize(new THREE.Vector3()).z) * 0.65; m.dirv = new THREE.Vector3(0, 0, 1); }
+        s.movers.push(m); break;
+      }
+    });
+    const room = ROOMS.includes(v.sel);
+    s.sweep = room; s.sweepT = 0;
+    s.controls.minAzimuthAngle = room ? THREE.MathUtils.degToRad(SWEEP_C - SWEEP_A - 6) : -Infinity;
+    s.controls.maxAzimuthAngle = room ? THREE.MathUtils.degToRad(SWEEP_C + SWEEP_A + 6) : Infinity;
+    s.controls.autoRotate = !room && !v.paused;
+    applyOpen(s, 0); frame(s, v.sel);
+    s.t = v.open ? 1 : 0; applyOpen(s, s.t); s.dir = 0;
+    s.ready = true; s.stage.classList.remove('busy'); s.stage.classList.add('ready');
+  }
+  function setOpen(id) { const s = S[id]; s.dir = views[id].open ? 1 : -1; }
+  function setPaused(id) { const s = S[id]; s.controls.autoRotate = !s.sweep && !views[id].paused; }
+
+  const range = document.getElementById('heroRange');
+  range.addEventListener('input', () => {
+    const s = S.hero; if (!s.ready) return;
+    views.hero.paused = true; setPaused('hero'); paintUI('hero');
+    const off = s.camera.position.clone().sub(s.controls.target), sph = new THREE.Spherical().setFromVector3(off);
+    sph.theta = THREE.MathUtils.degToRad(+range.value); s.camera.position.copy(s.controls.target).add(new THREE.Vector3().setFromSpherical(sph));
+  });
+
+  let last = performance.now();
+  function tick(now) {
+    const dt = Math.min(0.05, (now - last) / 1000); last = now;
+    for (const id in S) {
+      const s = S[id]; if (!s.visible || !s.ready || document.hidden) continue;
+      if (s.dir) { s.t = Math.min(1, Math.max(0, s.t + s.dir * dt / 0.7)); applyOpen(s, ease(s.t)); if (s.t === 0 || s.t === 1) s.dir = 0; }
+      if (s.sweep && !views[id].paused && !s.userDrag) {
+        s.sweepT += dt;
+        const off = s.camera.position.clone().sub(s.controls.target), sph = new THREE.Spherical().setFromVector3(off);
+        sph.theta = THREE.MathUtils.degToRad(SWEEP_C + SWEEP_A * Math.sin(2 * Math.PI * s.sweepT / SWEEP_T));
+        s.camera.position.copy(s.controls.target).add(new THREE.Vector3().setFromSpherical(sph));
+      }
+      s.controls.update(dt);
+      if (id === 'hero' && document.activeElement !== range) range.value = Math.round((THREE.MathUtils.radToDeg(s.controls.getAzimuthalAngle()) + 360) % 360);
+      s.renderer.render(s.scene, s.camera);
+    }
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+  return { load, setOpen, setPaused, ready: id => S[id].ready };
+}
+startThree().then(api => { threeApi = api; Object.keys(views).forEach(id => api.load(id)); })
+            .catch(() => { document.body.classList.add('no3d'); fallbackSpin(); });
 </script>
 </body>
 </html>

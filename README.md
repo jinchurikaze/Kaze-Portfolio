@@ -5,7 +5,9 @@ Cloud Kitchen (20 final in-game models), Gasolinahan, custom avatars and the Low
 (rooms and furniture, with open/closed doors and drawers).
 
 - `index.html` — the whole site (plain HTML/CSS/JS, no build step)
-- `assets/tt/` — 24-frame turntable strips rendered in Blender (one `.webp` per model, `-open` for doors/drawers open)
+- `assets/3d/` — every model as Draco-compressed glTF exported from Blender (`tex/` holds the shared Home Kit textures); shown live with three.js
+- `assets/vendor/three/` — three.js 0.170 (MIT) with GLTFLoader, DRACOLoader, OrbitControls
+- `assets/tt/` — 24-frame turntable strips; used as the loading preview, the gallery stills and the no-WebGL fallback
 - `img/` — earlier portfolio images (not used by the current page)
 
 Static site deployed on Render (publish directory: `.`, no build command).
