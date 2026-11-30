@@ -1,0 +1,747 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 96
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 72,
+      "max": [
+        1.178004264831543,
+        1.0870555639266968,
+        1.4105602502822876
+      ],
+      "min": [
+        -1.178004264831543,
+        0.832085132598877,
+        -0.7502801418304443
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 72
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 72
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 792
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 464,
+      "max": [
+        1.2122832536697388,
+        0.5770788192749023,
+        1.766627311706543
+      ],
+      "min": [
+        -1.2122832536697388,
+        0.2736315131187439,
+        -1.7833044528961182
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 464
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 464
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1944
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 576,
+      "max": [
+        1.2355042695999146,
+        1.2986924648284912,
+        2.055840253829956
+      ],
+      "min": [
+        -1.2355042695999146,
+        0.24378149211406708,
+        -2.055840253829956
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 576
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 576
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 96
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 72,
+      "max": [
+        1.178004264831543,
+        1.0870555639266968,
+        0.7502801418304443
+      ],
+      "min": [
+        -1.178004264831543,
+        0.832085132598877,
+        -1.4105602502822876
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 72
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 72
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 3288
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 1116,
+      "max": [
+        1.2555042505264282,
+        1.498692512512207,
+        2.0758402347564697
+      ],
+      "min": [
+        -1.2555042505264282,
+        0.8295999765396118,
+        -2.0758402347564697
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 1116
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 1116
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 4032
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 2304,
+      "max": [
+        1.1905041933059692,
+        1.330315113067627,
+        1.9930050373077393
+      ],
+      "min": [
+        -1.1905041933059692,
+        0.7015128135681152,
+        -1.9930050373077393
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 2304
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 2304
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 96
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 72,
+      "max": [
+        1.178004264831543,
+        1.031237006187439,
+        1.0804201364517212
+      ],
+      "min": [
+        -1.178004264831543,
+        0.8612369298934937,
+        -1.0804201364517212
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 72
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 72
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 924
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 528,
+      "max": [
+        1.2122845649719238,
+        0.5786924362182617,
+        2.106572151184082
+      ],
+      "min": [
+        -1.2122845649719238,
+        0.20671002566814423,
+        -2.106572151184082
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 528
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 528
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 720
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 480,
+      "max": [
+        1.1299999952316284,
+        0.48239558935165405,
+        2.126530170440674
+      ],
+      "min": [
+        -1.1299999952316284,
+        0,
+        -2.126530170440674
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 480
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 480
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 496
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 496,
+      "byteLength": 1932
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2428,
+      "byteLength": 2855
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5283,
+      "byteLength": 496
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5779,
+      "byteLength": 6033
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 11812,
+      "byteLength": 9733
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 21545,
+      "byteLength": 495
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 22040,
+      "byteLength": 2165
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 24205,
+      "byteLength": 2131
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "islebridgebunting.bin",
+      "byteLength": 26336
+    }
+  ],
+  "materials": [
+    {
+      "name": "CK_Cream",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.9573695659637451,
+          0.8671355247497559,
+          0.6800203323364258,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_Crust",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.6800203323364258,
+          0.3111805021762848,
+          0.10114516317844391,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_Fence",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.9734452962875366,
+          0.9046611785888672,
+          0.7912979125976562,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_Gold",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.9828262329101562,
+          0.6730490922927856,
+          0.1701383739709854,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_Pink",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.9489649534225464,
+          0.47044023871421814,
+          0.6592239737510681,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_Rope",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.8148465752601624,
+          0.6239603757858276,
+          0.37123769521713257,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_TulipPink",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.8879231214523315,
+          0.1946178376674652,
+          0.3324515223503113,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_Wood",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.33922332525253296,
+          0.1801442950963974,
+          0.10114516317844391,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_WoodDark",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.19751642644405365,
+          0.09626612067222595,
+          0.058187179267406464,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "CK_IsleBridge_Bunting_Cream.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 0,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_IsleBridge_Bunting_Crust.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 5,
+            "NORMAL": 6,
+            "TEXCOORD_0": 7
+          },
+          "mode": 4,
+          "material": 1,
+          "indices": 4,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 1,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_IsleBridge_Bunting_Fence.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 9,
+            "NORMAL": 10,
+            "TEXCOORD_0": 11
+          },
+          "mode": 4,
+          "material": 2,
+          "indices": 8,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 2,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_IsleBridge_Bunting_Gold.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 13,
+            "NORMAL": 14,
+            "TEXCOORD_0": 15
+          },
+          "mode": 4,
+          "material": 3,
+          "indices": 12,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 3,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_IsleBridge_Bunting_Pink.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 17,
+            "NORMAL": 18,
+            "TEXCOORD_0": 19
+          },
+          "mode": 4,
+          "material": 4,
+          "indices": 16,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 4,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_IsleBridge_Bunting_Rope.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 21,
+            "NORMAL": 22,
+            "TEXCOORD_0": 23
+          },
+          "mode": 4,
+          "material": 5,
+          "indices": 20,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 5,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_IsleBridge_Bunting_TulipPink.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 25,
+            "NORMAL": 26,
+            "TEXCOORD_0": 27
+          },
+          "mode": 4,
+          "material": 6,
+          "indices": 24,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 6,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_IsleBridge_Bunting_Wood.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 29,
+            "NORMAL": 30,
+            "TEXCOORD_0": 31
+          },
+          "mode": 4,
+          "material": 7,
+          "indices": 28,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 7,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_IsleBridge_Bunting_WoodDark.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 33,
+            "NORMAL": 34,
+            "TEXCOORD_0": 35
+          },
+          "mode": 4,
+          "material": 8,
+          "indices": 32,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 8,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "CK_IsleBridge_Bunting_Cream",
+      "mesh": 0
+    },
+    {
+      "name": "CK_IsleBridge_Bunting_Crust",
+      "mesh": 1
+    },
+    {
+      "name": "CK_IsleBridge_Bunting_Fence",
+      "mesh": 2
+    },
+    {
+      "name": "CK_IsleBridge_Bunting_Gold",
+      "mesh": 3
+    },
+    {
+      "name": "CK_IsleBridge_Bunting_Pink",
+      "mesh": 4
+    },
+    {
+      "name": "CK_IsleBridge_Bunting_Rope",
+      "mesh": 5
+    },
+    {
+      "name": "CK_IsleBridge_Bunting_TulipPink",
+      "mesh": 6
+    },
+    {
+      "name": "CK_IsleBridge_Bunting_Wood",
+      "mesh": 7
+    },
+    {
+      "name": "CK_IsleBridge_Bunting_WoodDark",
+      "mesh": 8
+    }
+  ],
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "KHR_draco_mesh_compression"
+  ],
+  "extensionsRequired": [
+    "KHR_draco_mesh_compression"
+  ]
+}

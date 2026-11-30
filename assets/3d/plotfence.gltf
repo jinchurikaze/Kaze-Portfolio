@@ -1,0 +1,194 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1656
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 584,
+      "max": [
+        0.7250000238418579,
+        0.7300000190734863,
+        0.04872358590364456
+      ],
+      "min": [
+        -0.7250000238418579,
+        0,
+        -0.06127641350030899
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 584
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 584
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 768
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 296,
+      "max": [
+        0.6475528478622437,
+        0.7900000214576721,
+        0.06127641350030899
+      ],
+      "min": [
+        -0.6475528478622437,
+        0.7099999785423279,
+        -0.03382924199104309
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 296
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 296
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 3061
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3061,
+      "byteLength": 1688
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "plotfence.bin",
+      "byteLength": 4749
+    }
+  ],
+  "materials": [
+    {
+      "name": "CK_Fence",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.9734452962875366,
+          0.9046611785888672,
+          0.7912979125976562,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_Pink",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.9489649534225464,
+          0.47044023871421814,
+          0.6592239737510681,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "CK_PlotFence_Fence",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 0,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_PlotFence_Pink",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 5,
+            "NORMAL": 6,
+            "TEXCOORD_0": 7
+          },
+          "mode": 4,
+          "material": 1,
+          "indices": 4,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 1,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "CK_PlotFence_Fence",
+      "mesh": 0
+    },
+    {
+      "name": "CK_PlotFence_Pink",
+      "mesh": 1
+    }
+  ],
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0,
+        1
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "KHR_draco_mesh_compression"
+  ],
+  "extensionsRequired": [
+    "KHR_draco_mesh_compression"
+  ]
+}

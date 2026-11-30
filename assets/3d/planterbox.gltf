@@ -1,0 +1,826 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 540
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 222,
+      "max": [
+        -0.17035898566246033,
+        0.5649999380111694,
+        0.08279754221439362
+      ],
+      "min": [
+        -0.3210467994213104,
+        0.5149999856948853,
+        -0.08279754221439362
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 222
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 222
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 108
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 42,
+      "max": [
+        0.11165063828229904,
+        0.574999988079071,
+        0.02500000037252903
+      ],
+      "min": [
+        0.06834936141967773,
+        0.5350000262260437,
+        -0.02500000037252903
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 42
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 42
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 540
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 225,
+      "max": [
+        -0.0003589838743209839,
+        0.5649999380111694,
+        0.08279754221439362
+      ],
+      "min": [
+        -0.1510467827320099,
+        0.5149999856948853,
+        -0.08279754221439362
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 225
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 225
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1080
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 400,
+      "max": [
+        0.4516506493091583,
+        0.574999988079071,
+        0.08279754221439362
+      ],
+      "min": [
+        -0.4416506290435791,
+        0.5149999856948853,
+        -0.08279754221439362
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 400
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 400
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 540
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 215,
+      "max": [
+        0.3396410346031189,
+        0.5649999380111694,
+        0.08279754221439362
+      ],
+      "min": [
+        0.1889532208442688,
+        0.5149999856948853,
+        -0.08279754221439362
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 215
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 215
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1152
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 394,
+      "max": [
+        0.534616231918335,
+        0.5099999904632568,
+        0.15675275027751923
+      ],
+      "min": [
+        -0.5246161818504333,
+        0.34999996423721313,
+        -0.11970265209674835
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 394
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 394
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 36
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 24,
+      "max": [
+        0.5,
+        0.3799999952316284,
+        0.17000000178813934
+      ],
+      "min": [
+        -0.5,
+        0.3399999737739563,
+        -0.17000000178813934
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 24
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 24
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1080
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 436,
+      "max": [
+        0.5096409916877747,
+        0.5649999380111694,
+        0.08279754221439362
+      ],
+      "min": [
+        -0.4910467863082886,
+        0.5149999856948853,
+        -0.08279754221439362
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 436
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 436
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 324
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 96,
+      "max": [
+        0.5440000295639038,
+        0.3700000047683716,
+        0.20999999344348907
+      ],
+      "min": [
+        -0.5440000295639038,
+        0.009999990463256836,
+        -0.20999999344348907
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 96
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 96
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 264
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 160,
+      "max": [
+        0.550000011920929,
+        0.3799999952316284,
+        0.23000000417232513
+      ],
+      "min": [
+        -0.550000011920929,
+        0,
+        -0.23000000417232513
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 160
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 160
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 1639
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1639,
+      "byteLength": 478
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2117,
+      "byteLength": 1661
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3778,
+      "byteLength": 2508
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6286,
+      "byteLength": 1595
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 7881,
+      "byteLength": 2242
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 10123,
+      "byteLength": 271
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 10394,
+      "byteLength": 2478
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 12872,
+      "byteLength": 859
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 13731,
+      "byteLength": 782
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "planterbox.bin",
+      "byteLength": 14513
+    }
+  ],
+  "materials": [
+    {
+      "name": "CK_Blossom",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.9130986332893372,
+          0.366252601146698,
+          0.5711248517036438,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_Coral",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.9489649534225464,
+          0.3586539030075073,
+          0.302125483751297,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_Daisy",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          0.9822505712509155,
+          0.9130986332893372,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_Gold",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.9828262329101562,
+          0.6730490922927856,
+          0.1701383739709854,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_Pink",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.9489649534225464,
+          0.47044023871421814,
+          0.6592239737510681,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_PlantGreen",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.23839756846427917,
+          0.5394794940948486,
+          0.10224173218011856,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_Soil",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.26735806465148926,
+          0.1275297850370407,
+          0.07805658876895905,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_TulipPink",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.8879231214523315,
+          0.1946178376674652,
+          0.3324515223503113,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_Wood",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.33922332525253296,
+          0.1801442950963974,
+          0.10114516317844391,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_WoodDark",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.19751642644405365,
+          0.09626612067222595,
+          0.058187179267406464,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "CK_PlanterBox_Blossom",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 0,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_PlanterBox_Coral",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 5,
+            "NORMAL": 6,
+            "TEXCOORD_0": 7
+          },
+          "mode": 4,
+          "material": 1,
+          "indices": 4,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 1,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_PlanterBox_Daisy",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 9,
+            "NORMAL": 10,
+            "TEXCOORD_0": 11
+          },
+          "mode": 4,
+          "material": 2,
+          "indices": 8,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 2,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_PlanterBox_Gold",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 13,
+            "NORMAL": 14,
+            "TEXCOORD_0": 15
+          },
+          "mode": 4,
+          "material": 3,
+          "indices": 12,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 3,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_PlanterBox_Pink",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 17,
+            "NORMAL": 18,
+            "TEXCOORD_0": 19
+          },
+          "mode": 4,
+          "material": 4,
+          "indices": 16,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 4,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_PlanterBox_PlantGreen",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 21,
+            "NORMAL": 22,
+            "TEXCOORD_0": 23
+          },
+          "mode": 4,
+          "material": 5,
+          "indices": 20,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 5,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_PlanterBox_Soil",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 25,
+            "NORMAL": 26,
+            "TEXCOORD_0": 27
+          },
+          "mode": 4,
+          "material": 6,
+          "indices": 24,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 6,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_PlanterBox_TulipPink",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 29,
+            "NORMAL": 30,
+            "TEXCOORD_0": 31
+          },
+          "mode": 4,
+          "material": 7,
+          "indices": 28,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 7,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_PlanterBox_Wood",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 33,
+            "NORMAL": 34,
+            "TEXCOORD_0": 35
+          },
+          "mode": 4,
+          "material": 8,
+          "indices": 32,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 8,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_PlanterBox_WoodDark",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 37,
+            "NORMAL": 38,
+            "TEXCOORD_0": 39
+          },
+          "mode": 4,
+          "material": 9,
+          "indices": 36,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 9,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "CK_PlanterBox_Blossom",
+      "mesh": 0
+    },
+    {
+      "name": "CK_PlanterBox_Coral",
+      "mesh": 1
+    },
+    {
+      "name": "CK_PlanterBox_Daisy",
+      "mesh": 2
+    },
+    {
+      "name": "CK_PlanterBox_Gold",
+      "mesh": 3
+    },
+    {
+      "name": "CK_PlanterBox_Pink",
+      "mesh": 4
+    },
+    {
+      "name": "CK_PlanterBox_PlantGreen",
+      "mesh": 5
+    },
+    {
+      "name": "CK_PlanterBox_Soil",
+      "mesh": 6
+    },
+    {
+      "name": "CK_PlanterBox_TulipPink",
+      "mesh": 7
+    },
+    {
+      "name": "CK_PlanterBox_Wood",
+      "mesh": 8
+    },
+    {
+      "name": "CK_PlanterBox_WoodDark",
+      "mesh": 9
+    }
+  ],
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "KHR_draco_mesh_compression"
+  ],
+  "extensionsRequired": [
+    "KHR_draco_mesh_compression"
+  ]
+}

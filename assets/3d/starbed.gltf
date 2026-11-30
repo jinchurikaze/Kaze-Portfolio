@@ -1,0 +1,442 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 108
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 60,
+      "max": [
+        0.14265847206115723,
+        0.45000001788139343,
+        0.9593697786331177
+      ],
+      "min": [
+        -0.14265847206115723,
+        0.1786474585533142,
+        0.9193698167800903
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 60
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 60
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1824
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 640,
+      "max": [
+        0.9443697929382324,
+        0.7200000286102295,
+        0.9293698072433472
+      ],
+      "min": [
+        -0.9443697929382324,
+        0,
+        -0.9593697786331177
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 640
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 640
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 528
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 320,
+      "max": [
+        0.9343697428703308,
+        0.46000000834465027,
+        0.9193698167800903
+      ],
+      "min": [
+        -0.9343697428703308,
+        0.14000001549720764,
+        -0.9493696689605713
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 320
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 320
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 840
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 792,
+      "max": [
+        0.9309723377227783,
+        1.0099999904632568,
+        0.9293698072433472
+      ],
+      "min": [
+        -0.9309723377227783,
+        0.3100000023841858,
+        -0.9593697786331177
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 792
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 792
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 780
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 336,
+      "max": [
+        0.924369752407074,
+        0.46000000834465027,
+        0.9093698263168335
+      ],
+      "min": [
+        -0.924369752407074,
+        0,
+        -0.9393696784973145
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 336
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 336
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 455
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 455,
+      "byteLength": 2907
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3362,
+      "byteLength": 1030
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4392,
+      "byteLength": 2739
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 7131,
+      "byteLength": 1858
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "starbed.bin",
+      "byteLength": 8989
+    }
+  ],
+  "materials": [
+    {
+      "name": "CK_Gold",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.9828262329101562,
+          0.6730490922927856,
+          0.1701383739709854,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_Lilac",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.48514994978904724,
+          0.366252601146698,
+          0.8227857351303101,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_LilacDark",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.3324515223503113,
+          0.23074005544185638,
+          0.68668532371521,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_MoonGlow",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.8122414946556091,
+          0.7667436003684998,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      },
+      "emissiveFactor": [
+        0.8122414946556091,
+        0.7667436003684998,
+        1
+      ],
+      "extensions": {
+        "KHR_materials_emissive_strength": {
+          "emissiveStrength": 2
+        }
+      }
+    },
+    {
+      "name": "CK_MoonPurple",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.10461648553609848,
+          0.04970656707882881,
+          0.3915724754333496,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "CK_StarBed_Gold",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 0,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_StarBed_Lilac",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 5,
+            "NORMAL": 6,
+            "TEXCOORD_0": 7
+          },
+          "mode": 4,
+          "material": 1,
+          "indices": 4,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 1,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_StarBed_LilacDark",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 9,
+            "NORMAL": 10,
+            "TEXCOORD_0": 11
+          },
+          "mode": 4,
+          "material": 2,
+          "indices": 8,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 2,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_StarBed_MoonGlow",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 13,
+            "NORMAL": 14,
+            "TEXCOORD_0": 15
+          },
+          "mode": 4,
+          "material": 3,
+          "indices": 12,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 3,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_StarBed_MoonPurple",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 17,
+            "NORMAL": 18,
+            "TEXCOORD_0": 19
+          },
+          "mode": 4,
+          "material": 4,
+          "indices": 16,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 4,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "CK_StarBed_Gold",
+      "mesh": 0
+    },
+    {
+      "name": "CK_StarBed_Lilac",
+      "mesh": 1
+    },
+    {
+      "name": "CK_StarBed_LilacDark",
+      "mesh": 2
+    },
+    {
+      "name": "CK_StarBed_MoonGlow",
+      "mesh": 3
+    },
+    {
+      "name": "CK_StarBed_MoonPurple",
+      "mesh": 4
+    }
+  ],
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "KHR_draco_mesh_compression",
+    "KHR_materials_emissive_strength"
+  ],
+  "extensionsRequired": [
+    "KHR_draco_mesh_compression"
+  ]
+}

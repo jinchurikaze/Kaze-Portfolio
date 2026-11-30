@@ -1,0 +1,510 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 2868
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 832,
+      "max": [
+        0.9443697333335876,
+        0.6399999856948853,
+        0.9443697333335876
+      ],
+      "min": [
+        -0.9443697333335876,
+        0,
+        -0.9443697333335876
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 832
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 832
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1572
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 442,
+      "max": [
+        0.32153692841529846,
+        0.5286805033683777,
+        0.9293697476387024
+      ],
+      "min": [
+        -0.3217046558856964,
+        0.1379999965429306,
+        0.8793697953224182
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 442
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 442
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1296
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 384,
+      "max": [
+        0.9593697190284729,
+        0.75,
+        0.9593697190284729
+      ],
+      "min": [
+        -0.9593697190284729,
+        0.6299999952316284,
+        -0.9593697190284729
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 384
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 384
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 456
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 220,
+      "max": [
+        0.7543697357177734,
+        0.40657398104667664,
+        0.7543697357177734
+      ],
+      "min": [
+        -0.7543697357177734,
+        0.23999999463558197,
+        -0.7543697357177734
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 220
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 220
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 324
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 96,
+      "max": [
+        0.874369740486145,
+        0.46000000834465027,
+        0.874369740486145
+      ],
+      "min": [
+        -0.874369740486145,
+        0,
+        -0.874369740486145
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 96
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 96
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 144
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 96,
+      "max": [
+        0.7743697762489319,
+        0.41749998927116394,
+        0.8943697214126587
+      ],
+      "min": [
+        -0.7743697762489319,
+        0.07249999791383743,
+        0.874369740486145
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 96
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 96
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 5576
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5576,
+      "byteLength": 3052
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 8628,
+      "byteLength": 2167
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 10795,
+      "byteLength": 1152
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 11947,
+      "byteLength": 830
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 12777,
+      "byteLength": 485
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "gardenplot.bin",
+      "byteLength": 13262
+    }
+  ],
+  "materials": [
+    {
+      "name": "CK_Cream",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.9573695659637451,
+          0.8671355247497559,
+          0.6800203323364258,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_HoneyWood",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.6239603757858276,
+          0.2541520893573761,
+          0.06301001459360123,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_PotPink",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.8879231214523315,
+          0.2788942754268646,
+          0.34670406579971313,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_Soil",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.26735806465148926,
+          0.1275297850370407,
+          0.07805658876895905,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_Vanilla",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.9215818643569946,
+          0.7605245113372803,
+          0.577580451965332,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_VanillaShade",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.7912979125976562,
+          0.5840784311294556,
+          0.38132601976394653,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "CK_GreenhousePlot_Cream.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 0,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_GreenhousePlot_HoneyWood.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 5,
+            "NORMAL": 6,
+            "TEXCOORD_0": 7
+          },
+          "mode": 4,
+          "material": 1,
+          "indices": 4,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 1,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_GreenhousePlot_PotPink.002",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 9,
+            "NORMAL": 10,
+            "TEXCOORD_0": 11
+          },
+          "mode": 4,
+          "material": 2,
+          "indices": 8,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 2,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_GreenhousePlot_Soil.002",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 13,
+            "NORMAL": 14,
+            "TEXCOORD_0": 15
+          },
+          "mode": 4,
+          "material": 3,
+          "indices": 12,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 3,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_GreenhousePlot_Vanilla.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 17,
+            "NORMAL": 18,
+            "TEXCOORD_0": 19
+          },
+          "mode": 4,
+          "material": 4,
+          "indices": 16,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 4,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_GreenhousePlot_VanillaShade.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 21,
+            "NORMAL": 22,
+            "TEXCOORD_0": 23
+          },
+          "mode": 4,
+          "material": 5,
+          "indices": 20,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 5,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "CK_GreenhousePlot_Cream",
+      "mesh": 0
+    },
+    {
+      "name": "CK_GreenhousePlot_HoneyWood",
+      "mesh": 1
+    },
+    {
+      "name": "CK_GreenhousePlot_PotPink",
+      "mesh": 2
+    },
+    {
+      "name": "CK_GreenhousePlot_Soil",
+      "mesh": 3
+    },
+    {
+      "name": "CK_GreenhousePlot_Vanilla",
+      "mesh": 4
+    },
+    {
+      "name": "CK_GreenhousePlot_VanillaShade",
+      "mesh": 5
+    }
+  ],
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "KHR_draco_mesh_compression"
+  ],
+  "extensionsRequired": [
+    "KHR_draco_mesh_compression"
+  ]
+}
