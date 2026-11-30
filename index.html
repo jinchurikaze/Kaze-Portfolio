@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kaze — 3D models for Roblox games</title>
-<meta name="description" content="Game-ready 3D models for Roblox developers: characters, props and builds made in Blender for Cloud Kitchen, Gasolinahan, custom avatars, a low-poly home kit, a Japanese garden and shrine set, Japanese weapons and a bahay kubo. Every model in 360°.">
+<meta name="description" content="Game-ready 3D models for Roblox developers: characters, props and builds made in Blender for Cloud Kitchen, Gasolinahan, custom avatars, a low-poly home kit, a Japanese garden and shrine set, Japanese weapons and Filipino heritage builds. Every model in 360°.">
 <meta property="og:title" content="Kaze — 3D models for Roblox games">
 <meta property="og:description" content="68 Blender-made Roblox models in 360°, 39 of them shipped in Cloud Kitchen.">
 <meta property="og:type" content="website">
@@ -119,8 +119,8 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;paddin
 <div class="hero-copy enter">
 <p class="eyebrow">BLENDER → ROBLOX STUDIO · OPEN FOR COMMISSIONS</p>
 <h1 id="hero-h">Game-ready <span>3D models</span> for Roblox developers.</h1>
-<p class="lede">Characters, props and builds modelled in Blender for Cloud Kitchen, Gasolinahan, custom avatars, a Japanese garden and shrine set, Japanese weapons and a bahay kubo — imported as MeshParts that hold up in-game.</p>
-<p class="fact">95 models across 7 projects · 39 shipped in Cloud Kitchen</p>
+<p class="lede">Characters, props and builds modelled in Blender for Cloud Kitchen, Gasolinahan, custom avatars, a Japanese garden and shrine set, Japanese weapons and Filipino heritage builds — imported as MeshParts that hold up in-game.</p>
+<p class="fact">96 models across 7 projects · 39 shipped in Cloud Kitchen</p>
 <div class="row">
 <a href="#work" class="btn btn-fill">Browse the models</a>
 <a href="#contact" class="btn btn-line">Commission a model</a>
@@ -186,7 +186,7 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;paddin
                "three/addons/": "./assets/vendor/three/addons/" } }
 </script>
 <script type="module">
-const CK = ' · Cloud Kitchen', HK = ' · Low-Poly Home Kit', JP = ' · Japanese Garden', WP = ' · Japanese Weapons', PH = ' · Bahay Kubo';
+const CK = ' · Cloud Kitchen', HK = ' · Low-Poly Home Kit', JP = ' · Japanese Garden', WP = ' · Japanese Weapons', PH = ' · Filipino Heritage';
 const M = (key, name, role, cat) => ({ key, name, role, cat });
 const MODELS = [
   M('merchant','Potion Merchant','Shop NPC'+CK,'Characters'), M('custbee','Bee Customer','Customer NPC'+CK,'Characters'),
@@ -241,7 +241,8 @@ const MODELS = [
   M('nagamaki','Nagamaki','Sword & scabbard · 9.9k tris'+WP,'WP Swords'),
   M('naginata','Naginata','Polearm · 5.9k tris'+WP,'WP Polearms'), M('yari','Yari','Spear · 4.5k tris'+WP,'WP Polearms'),
   M('tanegashima','Tanegashima','Matchlock · 3.4k tris, baked PBR'+WP,'WP Matchlocks'), M('teppo','Teppō','Matchlock · 3.7k tris, baked PBR'+WP,'WP Matchlocks'),
-  M('bahaykubo','Bahay Kubo','Nipa hut on stilts · 5.3k tris'+PH,'PH Houses')
+  M('bahaykubo','Bahay Kubo','Nipa hut on stilts · 5.3k tris'+PH,'PH Houses'),
+  M('rosechurch','Rose Window Church','Heritage church · 9.6k tris'+PH,'PH Churches')
 ];
 const OPENABLE = ['livingroom','hkkitchen','hkbedroom','hkbathroom','hkmediaconsole','hkcounter','hkcabinets','hkstove','hkfridge','hkwardrobe','hknightstand','hkvanity','hktoilet','hkshower'];
 const CHAPTERS = [
@@ -260,13 +261,13 @@ const CHAPTERS = [
   { id:'wp', n:'05 — JAPANESE WEAPONS', title:'Japanese Weapons', first:'katana', rev:false,
     blurb:'Five swords with matching scabbards, two polearms and two matchlock guns. Silk-wrapped grips, brass-inlaid fittings and temper lines on every blade; the matchlocks carry baked PBR textures.',
     groups:['WP Swords','WP Polearms','WP Matchlocks'] },
-  { id:'ph', n:'06 — BAHAY KUBO', title:'Bahay Kubo', first:'bahaykubo', rev:true,
-    blurb:'A Filipino nipa hut on hardwood stilts: layered nipa thatch, woven sawali walls, a bamboo veranda and stairs, all kept to a 5.3k-triangle game budget.',
-    groups:['PH Houses'] }
+  { id:'ph', n:'06 — FILIPINO HERITAGE', title:'Filipino Heritage', first:'rosechurch', rev:true,
+    blurb:'A bahay kubo on hardwood stilts with layered nipa thatch, sawali walls and a bamboo veranda, and a Spanish-colonial stone church with a rose window, saint niches, a domed bell tower and stained glass along the nave.',
+    groups:['PH Churches','PH Houses'] }
 ];
 const byKey = Object.fromEntries(MODELS.map(m => [m.key, m]));
 const esc = s => s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
-const V = '?v=20261201a'; // bump when a model or turntable changes (assets are cached for a week)
+const V = '?v=20261201b'; // bump when a model or turntable changes (assets are cached for a week)
 const src = (key, open) => `assets/tt/${key}${open ? '-open' : ''}.webp${V}`;
 const posOf = f => `${(f / 23 * 100).toFixed(3)}% 0`;
 const PLAY = '<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg>';
