@@ -1,0 +1,1716 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1152
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 420,
+      "max": [
+        0.15853169560432434,
+        0.6899999976158142,
+        0.028531694784760475
+      ],
+      "min": [
+        -0.13353168964385986,
+        0.4899999797344208,
+        -0.13853169977664948
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 420
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 420
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 576
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 212,
+      "max": [
+        0.18353170156478882,
+        0.6899999976158142,
+        0.028531694784760475
+      ],
+      "min": [
+        -0.0835316926240921,
+        0.5300000309944153,
+        -0.13853169977664948
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 212
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 212
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 2052
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 569,
+      "max": [
+        0.29719021916389465,
+        0.6399999856948853,
+        0.2895241677761078
+      ],
+      "min": [
+        -0.2689196467399597,
+        0.15523608028888702,
+        -0.27659398317337036
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 569
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 569
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1500
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 310,
+      "max": [
+        0.20768430829048157,
+        0.5161815285682678,
+        0.26259034872055054
+      ],
+      "min": [
+        -0.3017376661300659,
+        0.23735666275024414,
+        -0.2964843511581421
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 310
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 310
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 564
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 352,
+      "max": [
+        0.4000000059604645,
+        0.1599999964237213,
+        0.4000000059604645
+      ],
+      "min": [
+        -0.4000000059604645,
+        0,
+        -0.4000000059604645
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 352
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 352
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 960
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 290,
+      "max": [
+        0.312669038772583,
+        0.19499999284744263,
+        0.2495727390050888
+      ],
+      "min": [
+        -0.2919459640979767,
+        0.125,
+        -0.3207223415374756
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 290
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 290
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 3600
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 1104,
+      "max": [
+        0.34422415494918823,
+        0.7265000343322754,
+        0.3335776925086975
+      ],
+      "min": [
+        -0.3651823401451111,
+        0.31850001215934753,
+        -0.40149998664855957
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 1104
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 1104
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 2700
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 828,
+      "max": [
+        0.3733327090740204,
+        0.7265000343322754,
+        0.36276212334632874
+      ],
+      "min": [
+        -0.3942241370677948,
+        0.44600000977516174,
+        -0.3264999985694885
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 828
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 828
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 6300
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 1932,
+      "max": [
+        0.4192241430282593,
+        0.7265000343322754,
+        0.40149998664855957
+      ],
+      "min": [
+        -0.32604020833969116,
+        0.38225001096725464,
+        -0.3698398172855377
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 1932
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 1932
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 216
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 120,
+      "max": [
+        0.3932870030403137,
+        0.9950000047683716,
+        0.0075000012293457985
+      ],
+      "min": [
+        -0.4132869839668274,
+        0.8716843724250793,
+        -0.10750000178813934
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 120
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 120
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 4536
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 1226,
+      "max": [
+        0.44377952814102173,
+        0.8478884100914001,
+        0.4453042149543762
+      ],
+      "min": [
+        -0.44782179594039917,
+        0.14737126231193542,
+        -0.44947922229766846
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 1226
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 1226
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 2880
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 686,
+      "max": [
+        0.3630165457725525,
+        0.8329966068267822,
+        0.4056285619735718
+      ],
+      "min": [
+        -0.4148171544075012,
+        0.25266844034194946,
+        -0.3879314064979553
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 686
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 686
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 564
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 352,
+      "max": [
+        0.4000000059604645,
+        0.1599999964237213,
+        0.4000000059604645
+      ],
+      "min": [
+        -0.4000000059604645,
+        0,
+        -0.4000000059604645
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 352
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 352
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 960
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 290,
+      "max": [
+        0.30837517976760864,
+        0.19499999284744263,
+        0.2670263350009918
+      ],
+      "min": [
+        -0.2446749210357666,
+        0.125,
+        -0.26399922370910645
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 290
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 290
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 108
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 42,
+      "max": [
+        0.021815698593854904,
+        0.29680001735687256,
+        0.09619999676942825
+      ],
+      "min": [
+        -0.025815701112151146,
+        0.2572000026702881,
+        0.05219999700784683
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 42
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 42
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 432
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 114,
+      "max": [
+        0.08263282477855682,
+        0.3042546808719635,
+        0.10740067064762115
+      ],
+      "min": [
+        -0.042632829397916794,
+        0.20574532449245453,
+        -0.007400672882795334
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 114
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 114
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 564
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 352,
+      "max": [
+        0.4000000059604645,
+        0.1599999964237213,
+        0.4000000059604645
+      ],
+      "min": [
+        -0.4000000059604645,
+        0,
+        -0.4000000059604645
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 352
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 352
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 2460
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 777,
+      "max": [
+        0.26904502511024475,
+        0.2549999952316284,
+        0.30968204140663147
+      ],
+      "min": [
+        -0.24142047762870789,
+        0.06499999761581421,
+        -0.22330710291862488
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 777
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 777
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 384
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 130,
+      "max": [
+        0.23996025323867798,
+        0.481097549200058,
+        0.060493890196084976
+      ],
+      "min": [
+        -0.029999999329447746,
+        0.15999998152256012,
+        -0.12433348596096039
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 130
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 130
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 300
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 62,
+      "max": [
+        0.001127772033214569,
+        0.481097549200058,
+        0.11866797506809235
+      ],
+      "min": [
+        -0.2393803894519806,
+        0.3687213361263275,
+        -0.05482836440205574
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 62
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 62
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 564
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 352,
+      "max": [
+        0.4000000059604645,
+        0.1599999964237213,
+        0.4000000059604645
+      ],
+      "min": [
+        -0.4000000059604645,
+        0,
+        -0.4000000059604645
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 352
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 352
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1260
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 375,
+      "max": [
+        0.21338289976119995,
+        0.19999998807907104,
+        0.270016074180603
+      ],
+      "min": [
+        -0.21975350379943848,
+        0.11999999731779099,
+        -0.24160979688167572
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 375
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 375
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 2312
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2312,
+      "byteLength": 1357
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3669,
+      "byteLength": 4422
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 8091,
+      "byteLength": 2986
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 11077,
+      "byteLength": 1312
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 12389,
+      "byteLength": 2136
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 14525,
+      "byteLength": 6113
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 20638,
+      "byteLength": 4702
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 25340,
+      "byteLength": 9945
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 35285,
+      "byteLength": 685
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 35970,
+      "byteLength": 9195
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 45165,
+      "byteLength": 5760
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 50925,
+      "byteLength": 1312
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 52237,
+      "byteLength": 2089
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 54326,
+      "byteLength": 451
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 54777,
+      "byteLength": 1003
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 55780,
+      "byteLength": 1312
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 57092,
+      "byteLength": 5178
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 62270,
+      "byteLength": 1088
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 63358,
+      "byteLength": 782
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 64140,
+      "byteLength": 1312
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 65452,
+      "byteLength": 2727
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "cropauroragrape.bin",
+      "byteLength": 68179
+    }
+  ],
+  "materials": [
+    {
+      "name": "CK_AuroraPurple",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.3915724754333496,
+          0.14702726900577545,
+          0.7454041838645935,
+          1
+        ],
+        "roughnessFactor": 0.6000000238418579,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_LavenderLight",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.5840784311294556,
+          0.46207699179649353,
+          0.9046611785888672,
+          1
+        ],
+        "roughnessFactor": 0.6000000238418579,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_PlantGreen",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.23839756846427917,
+          0.5394794940948486,
+          0.10224173218011856,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_PlantGreenDark",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.1119324266910553,
+          0.34191441535949707,
+          0.05612849071621895,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_SoilTile",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.2541520893573761,
+          0.10224173218011856,
+          0.045186202973127365,
+          1
+        ],
+        "roughnessFactor": 0.8999999761581421,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_SoilTop",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.3324515223503113,
+          0.1441284716129303,
+          0.06480326503515244,
+          1
+        ],
+        "roughnessFactor": 0.8999999761581421,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_AuroraBlue",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.15896083414554596,
+          0.16826939582824707,
+          0.7912979125976562,
+          1
+        ],
+        "roughnessFactor": 0.6000000238418579,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_AuroraCyan",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.1384316086769104,
+          0.5457244515419006,
+          0.8549926280975342,
+          1
+        ],
+        "roughnessFactor": 0.6000000238418579,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_Gold",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.9828262329101562,
+          0.6730490922927856,
+          0.1701383739709854,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_PlantGreenLight",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.46207699179649353,
+          0.7230551242828369,
+          0.20863686501979828,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "CK_Crop_AuroraGrape_Growing_AuroraPurple.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 0,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_AuroraGrape_Growing_LavenderLight.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 5,
+            "NORMAL": 6,
+            "TEXCOORD_0": 7
+          },
+          "mode": 4,
+          "material": 1,
+          "indices": 4,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 1,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_AuroraGrape_Growing_PlantGreen.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 9,
+            "NORMAL": 10,
+            "TEXCOORD_0": 11
+          },
+          "mode": 4,
+          "material": 2,
+          "indices": 8,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 2,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_AuroraGrape_Growing_PlantGreenDark.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 13,
+            "NORMAL": 14,
+            "TEXCOORD_0": 15
+          },
+          "mode": 4,
+          "material": 3,
+          "indices": 12,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 3,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_AuroraGrape_Growing_SoilTile.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 17,
+            "NORMAL": 18,
+            "TEXCOORD_0": 19
+          },
+          "mode": 4,
+          "material": 4,
+          "indices": 16,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 4,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_AuroraGrape_Growing_SoilTop.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 21,
+            "NORMAL": 22,
+            "TEXCOORD_0": 23
+          },
+          "mode": 4,
+          "material": 5,
+          "indices": 20,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 5,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_AuroraGrape_Ready_AuroraBlue.002",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 25,
+            "NORMAL": 26,
+            "TEXCOORD_0": 27
+          },
+          "mode": 4,
+          "material": 6,
+          "indices": 24,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 6,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_AuroraGrape_Ready_AuroraCyan.002",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 29,
+            "NORMAL": 30,
+            "TEXCOORD_0": 31
+          },
+          "mode": 4,
+          "material": 7,
+          "indices": 28,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 7,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_AuroraGrape_Ready_AuroraPurple.002",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 33,
+            "NORMAL": 34,
+            "TEXCOORD_0": 35
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 32,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 8,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_AuroraGrape_Ready_Gold.002",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 37,
+            "NORMAL": 38,
+            "TEXCOORD_0": 39
+          },
+          "mode": 4,
+          "material": 8,
+          "indices": 36,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 9,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_AuroraGrape_Ready_PlantGreen.002",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 41,
+            "NORMAL": 42,
+            "TEXCOORD_0": 43
+          },
+          "mode": 4,
+          "material": 2,
+          "indices": 40,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 10,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_AuroraGrape_Ready_PlantGreenDark.002",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 45,
+            "NORMAL": 46,
+            "TEXCOORD_0": 47
+          },
+          "mode": 4,
+          "material": 3,
+          "indices": 44,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 11,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_AuroraGrape_Ready_SoilTile.002",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 49,
+            "NORMAL": 50,
+            "TEXCOORD_0": 51
+          },
+          "mode": 4,
+          "material": 4,
+          "indices": 48,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 12,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_AuroraGrape_Ready_SoilTop.002",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 53,
+            "NORMAL": 54,
+            "TEXCOORD_0": 55
+          },
+          "mode": 4,
+          "material": 5,
+          "indices": 52,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 13,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_AuroraGrape_Seeded_AuroraCyan.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 57,
+            "NORMAL": 58,
+            "TEXCOORD_0": 59
+          },
+          "mode": 4,
+          "material": 7,
+          "indices": 56,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 14,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_AuroraGrape_Seeded_AuroraPurple.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 61,
+            "NORMAL": 62,
+            "TEXCOORD_0": 63
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 60,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 15,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_AuroraGrape_Seeded_SoilTile.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 65,
+            "NORMAL": 66,
+            "TEXCOORD_0": 67
+          },
+          "mode": 4,
+          "material": 4,
+          "indices": 64,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 16,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_AuroraGrape_Seeded_SoilTop.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 69,
+            "NORMAL": 70,
+            "TEXCOORD_0": 71
+          },
+          "mode": 4,
+          "material": 5,
+          "indices": 68,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 17,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_AuroraGrape_Sprout_PlantGreen.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 73,
+            "NORMAL": 74,
+            "TEXCOORD_0": 75
+          },
+          "mode": 4,
+          "material": 2,
+          "indices": 72,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 18,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_AuroraGrape_Sprout_PlantGreenLight.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 77,
+            "NORMAL": 78,
+            "TEXCOORD_0": 79
+          },
+          "mode": 4,
+          "material": 9,
+          "indices": 76,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 19,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_AuroraGrape_Sprout_SoilTile.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 81,
+            "NORMAL": 82,
+            "TEXCOORD_0": 83
+          },
+          "mode": 4,
+          "material": 4,
+          "indices": 80,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 20,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_AuroraGrape_Sprout_SoilTop.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 85,
+            "NORMAL": 86,
+            "TEXCOORD_0": 87
+          },
+          "mode": 4,
+          "material": 5,
+          "indices": 84,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 21,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "CK_Crop_AuroraGrape_Growing_AuroraPurple.001",
+      "translation": [
+        0.778106689453125,
+        0,
+        0.0020904541015625
+      ],
+      "mesh": 0
+    },
+    {
+      "name": "CK_Crop_AuroraGrape_Growing_LavenderLight.001",
+      "translation": [
+        0.778106689453125,
+        0,
+        0.0020904541015625
+      ],
+      "mesh": 1
+    },
+    {
+      "name": "CK_Crop_AuroraGrape_Growing_PlantGreen.001",
+      "translation": [
+        0.778106689453125,
+        0,
+        0.0020904541015625
+      ],
+      "mesh": 2
+    },
+    {
+      "name": "CK_Crop_AuroraGrape_Growing_PlantGreenDark.001",
+      "translation": [
+        0.778106689453125,
+        0,
+        0.0020904541015625
+      ],
+      "mesh": 3
+    },
+    {
+      "name": "CK_Crop_AuroraGrape_Growing_SoilTile.001",
+      "translation": [
+        0.778106689453125,
+        0,
+        0.0020904541015625
+      ],
+      "mesh": 4
+    },
+    {
+      "name": "CK_Crop_AuroraGrape_Growing_SoilTop.001",
+      "translation": [
+        0.778106689453125,
+        0,
+        0.0020904541015625
+      ],
+      "mesh": 5
+    },
+    {
+      "name": "CK_Crop_AuroraGrape_Ready_AuroraBlue.001",
+      "translation": [
+        2.3780975341796875,
+        0,
+        0.0020904541015625
+      ],
+      "mesh": 6
+    },
+    {
+      "name": "CK_Crop_AuroraGrape_Ready_AuroraCyan.001",
+      "translation": [
+        2.3780975341796875,
+        0,
+        0.0020904541015625
+      ],
+      "mesh": 7
+    },
+    {
+      "name": "CK_Crop_AuroraGrape_Ready_AuroraPurple.001",
+      "translation": [
+        2.3780975341796875,
+        0,
+        0.0020904541015625
+      ],
+      "mesh": 8
+    },
+    {
+      "name": "CK_Crop_AuroraGrape_Ready_Gold.001",
+      "translation": [
+        2.3780975341796875,
+        0,
+        0.0020904541015625
+      ],
+      "mesh": 9
+    },
+    {
+      "name": "CK_Crop_AuroraGrape_Ready_PlantGreen.001",
+      "translation": [
+        2.3780975341796875,
+        0,
+        0.0020904541015625
+      ],
+      "mesh": 10
+    },
+    {
+      "name": "CK_Crop_AuroraGrape_Ready_PlantGreenDark.001",
+      "translation": [
+        2.3780975341796875,
+        0,
+        0.0020904541015625
+      ],
+      "mesh": 11
+    },
+    {
+      "name": "CK_Crop_AuroraGrape_Ready_SoilTile.001",
+      "translation": [
+        2.3780975341796875,
+        0,
+        0.0020904541015625
+      ],
+      "mesh": 12
+    },
+    {
+      "name": "CK_Crop_AuroraGrape_Ready_SoilTop.001",
+      "translation": [
+        2.3780975341796875,
+        0,
+        0.0020904541015625
+      ],
+      "mesh": 13
+    },
+    {
+      "name": "CK_Crop_AuroraGrape_Seeded_AuroraCyan.001",
+      "translation": [
+        -2.4218902587890625,
+        0,
+        0.0020904541015625
+      ],
+      "mesh": 14
+    },
+    {
+      "name": "CK_Crop_AuroraGrape_Seeded_AuroraPurple.001",
+      "translation": [
+        -2.4218902587890625,
+        0,
+        0.0020904541015625
+      ],
+      "mesh": 15
+    },
+    {
+      "name": "CK_Crop_AuroraGrape_Seeded_SoilTile.001",
+      "translation": [
+        -2.4218902587890625,
+        0,
+        0.0020904541015625
+      ],
+      "mesh": 16
+    },
+    {
+      "name": "CK_Crop_AuroraGrape_Seeded_SoilTop.001",
+      "translation": [
+        -2.4218902587890625,
+        0,
+        0.0020904541015625
+      ],
+      "mesh": 17
+    },
+    {
+      "name": "CK_Crop_AuroraGrape_Sprout_PlantGreen.001",
+      "translation": [
+        -0.8218994140625,
+        0,
+        0.0020904541015625
+      ],
+      "mesh": 18
+    },
+    {
+      "name": "CK_Crop_AuroraGrape_Sprout_PlantGreenLight.001",
+      "translation": [
+        -0.8218994140625,
+        0,
+        0.0020904541015625
+      ],
+      "mesh": 19
+    },
+    {
+      "name": "CK_Crop_AuroraGrape_Sprout_SoilTile.001",
+      "translation": [
+        -0.8218994140625,
+        0,
+        0.0020904541015625
+      ],
+      "mesh": 20
+    },
+    {
+      "name": "CK_Crop_AuroraGrape_Sprout_SoilTop.001",
+      "translation": [
+        -0.8218994140625,
+        0,
+        0.0020904541015625
+      ],
+      "mesh": 21
+    }
+  ],
+  "scenes": [
+    {
+      "name": "lineup",
+      "nodes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "KHR_draco_mesh_compression"
+  ],
+  "extensionsRequired": [
+    "KHR_draco_mesh_compression"
+  ]
+}

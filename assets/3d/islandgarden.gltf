@@ -1,0 +1,1774 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 480
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 192,
+      "max": [
+        4.577777862548828,
+        4.067500114440918,
+        4.017384052276611
+      ],
+      "min": [
+        -4.695746421813965,
+        2.6500000953674316,
+        -0.9252569675445557
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 192
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 192
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 3408
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 1340,
+      "max": [
+        5.32352876663208,
+        5.102924346923828,
+        4.524852752685547
+      ],
+      "min": [
+        -5.229092597961426,
+        2.7585926055908203,
+        -4.799152374267578
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 1340
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 1340
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1296
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 342,
+      "max": [
+        -3.892383098602295,
+        5.153679847717285,
+        -0.2884650230407715
+      ],
+      "min": [
+        -5.534207820892334,
+        3.5332000255584717,
+        -1.6545906066894531
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 342
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 342
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1728
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 477,
+      "max": [
+        4.477298736572266,
+        1.4805479049682617,
+        4.541733741760254
+      ],
+      "min": [
+        -5.067366123199463,
+        0.19691872596740723,
+        -4.092770099639893
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 477
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 477
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 3024
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 839,
+      "max": [
+        4.0788750648498535,
+        1.3853014707565308,
+        4.16493558883667
+      ],
+      "min": [
+        -4.928995609283447,
+        0.07567977905273438,
+        -3.9985971450805664
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 839
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 839
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1560
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 552,
+      "max": [
+        3.7201449871063232,
+        2.8848819732666016,
+        4.124899387359619
+      ],
+      "min": [
+        -3.997568130493164,
+        0.3835732936859131,
+        -3.399510622024536
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 552
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 552
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 84
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 32,
+      "max": [
+        -1.3709843158721924,
+        3.6000001430511475,
+        4.032383918762207
+      ],
+      "min": [
+        -1.8709843158721924,
+        3.3000001907348633,
+        3.9923839569091797
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 32
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 32
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 480
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 300,
+      "max": [
+        4.870780944824219,
+        3.341630220413208,
+        2.448357343673706
+      ],
+      "min": [
+        -4.062455177307129,
+        2.792961597442627,
+        -3.583137273788452
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 300
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 300
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 13236
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 5520,
+      "max": [
+        4.205808639526367,
+        3.6500000953674316,
+        4.6041765213012695
+      ],
+      "min": [
+        -4.340497970581055,
+        2.6500000953674316,
+        -4.093026638031006
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 5520
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 5520
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 3528
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 2124,
+      "max": [
+        4.8241353034973145,
+        3.3601889610290527,
+        4.460691928863525
+      ],
+      "min": [
+        -4.8196635246276855,
+        2.7708382606506348,
+        -4.743632793426514
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 2124
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 2124
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 5400
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 1502,
+      "max": [
+        4.685472011566162,
+        2.6500000953674316,
+        4.930246829986572
+      ],
+      "min": [
+        -4.768006324768066,
+        1.9486767053604126,
+        -4.462894439697266
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 1502
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 1502
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 4800
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 1477,
+      "max": [
+        5.012165546417236,
+        3.3459789752960205,
+        4.801273345947266
+      ],
+      "min": [
+        -5.11039400100708,
+        2.5502681732177734,
+        -4.613272666931152
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 1477
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 1477
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 384
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 240,
+      "max": [
+        3.5787580013275146,
+        2.8645193576812744,
+        2.418184995651245
+      ],
+      "min": [
+        -3.9242894649505615,
+        2.770940065383911,
+        -3.882232666015625
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 240
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 240
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 276
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 104,
+      "max": [
+        0.6790156364440918,
+        2.6740000247955322,
+        4.522384166717529
+      ],
+      "min": [
+        -0.8209843635559082,
+        2.6500000953674316,
+        2.52238392829895
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 104
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 104
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 8112
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 2876,
+      "max": [
+        4.232137680053711,
+        3.9100000858306885,
+        4.634176731109619
+      ],
+      "min": [
+        -4.8815598487854,
+        3.006660223007202,
+        -4.139296054840088
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 2876
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 2876
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 5088
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 1604,
+      "max": [
+        4.706055641174316,
+        3.5548529624938965,
+        4.450395584106445
+      ],
+      "min": [
+        -5.033841133117676,
+        2.5502681732177734,
+        -4.930246829986572
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 1604
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 1604
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1356
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 900,
+      "max": [
+        3.7104945182800293,
+        3.4700000286102295,
+        4.055383682250977
+      ],
+      "min": [
+        -4.005486965179443,
+        2.6500000953674316,
+        -3.836404323577881
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 900
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 900
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 2898
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 848,
+      "max": [
+        4.626716136932373,
+        2.690000057220459,
+        4.802303314208984
+      ],
+      "min": [
+        -4.39166259765625,
+        0,
+        -4.357535362243652
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 848
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 848
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1296
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 354,
+      "max": [
+        5.534207820892334,
+        5.24254035949707,
+        0.2649553418159485
+      ],
+      "min": [
+        3.5457632541656494,
+        3.640360116958618,
+        -1.5358433723449707
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 354
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 354
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1296
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 342,
+      "max": [
+        5.049561977386475,
+        5.466640472412109,
+        -0.23454469442367554
+      ],
+      "min": [
+        3.2025091648101807,
+        3.6435999870300293,
+        -1.7714358568191528
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 342
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 342
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 624
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 390,
+      "max": [
+        4.801064491271973,
+        3.3028135299682617,
+        3.0927977561950684
+      ],
+      "min": [
+        -3.461461067199707,
+        2.8035035133361816,
+        -3.6488709449768066
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 390
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 390
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 252
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 96,
+      "max": [
+        -1.3209843635559082,
+        3.6500000953674316,
+        4.007384300231934
+      ],
+      "min": [
+        -1.9209842681884766,
+        3.25,
+        3.9373838901519775
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 96
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 96
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 1253
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1253,
+      "byteLength": 7120
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 8373,
+      "byteLength": 2288
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 10661,
+      "byteLength": 3039
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 13700,
+      "byteLength": 4923
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 18623,
+      "byteLength": 3149
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 21772,
+      "byteLength": 373
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 22145,
+      "byteLength": 1622
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 23767,
+      "byteLength": 25525
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 49292,
+      "byteLength": 7810
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 57102,
+      "byteLength": 8371
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 65473,
+      "byteLength": 8093
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 73566,
+      "byteLength": 1343
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 74909,
+      "byteLength": 738
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 75647,
+      "byteLength": 14744
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 90391,
+      "byteLength": 8946
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 99337,
+      "byteLength": 3530
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 102867,
+      "byteLength": 5605
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 108472,
+      "byteLength": 2474
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 110946,
+      "byteLength": 2438
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 113384,
+      "byteLength": 2055
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 115439,
+      "byteLength": 866
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "islandgarden.bin",
+      "byteLength": 116305
+    }
+  ],
+  "materials": [
+    {
+      "name": "CK_Bark",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.3915724754333496,
+          0.1441284716129303,
+          0.04666508734226227,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_Blossom",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.9130986332893372,
+          0.366252601146698,
+          0.5711248517036438,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_BlossomDark",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.8148465752601624,
+          0.22696587443351746,
+          0.34670406579971313,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_CloudPink",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          0.5989418029785156,
+          0.729918897151947,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_CloudWhite",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          0.9828262329101562,
+          0.9322768449783325,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_Coral",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.9489649534225464,
+          0.3586539030075073,
+          0.302125483751297,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_Cream",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.9573695659637451,
+          0.8671355247497559,
+          0.6800203323364258,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_Daisy",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          0.9822505712509155,
+          0.9130986332893372,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_Fence",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.9734452962875366,
+          0.9046611785888672,
+          0.7912979125976562,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_Gold",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.9828262329101562,
+          0.6730490922927856,
+          0.1701383739709854,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_Grass",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.3111805021762848,
+          0.6800203323364258,
+          0.26735806465148926,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_LeafDark",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.09626612067222595,
+          0.3586539030075073,
+          0.15728072822093964,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_Lilac",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.48514994978904724,
+          0.366252601146698,
+          0.8227857351303101,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_Path",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.9239933490753174,
+          0.7667436003684998,
+          0.5604991316795349,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_Pink",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.9489649534225464,
+          0.47044023871421814,
+          0.6592239737510681,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_PlantGreen",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.23839756846427917,
+          0.5394794940948486,
+          0.10224173218011856,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_PlantGreenDark",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.1119324266910553,
+          0.34191441535949707,
+          0.05612849071621895,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_StonePink",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.9046611785888672,
+          0.42869049310684204,
+          0.5271151065826416,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_TreeMint",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.2961382567882538,
+          0.6583748459815979,
+          0.32314321398735046,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_TreeMintDark",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.18116424977779388,
+          0.5149176716804504,
+          0.23074005544185638,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_TulipPink",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.8879231214523315,
+          0.1946178376674652,
+          0.3324515223503113,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_Wood",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.33922332525253296,
+          0.1801442950963974,
+          0.10114516317844391,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "CK_Island_Garden_Bark",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 0,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Island_Garden_Blossom",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 5,
+            "NORMAL": 6,
+            "TEXCOORD_0": 7
+          },
+          "mode": 4,
+          "material": 1,
+          "indices": 4,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 1,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Island_Garden_BlossomDark",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 9,
+            "NORMAL": 10,
+            "TEXCOORD_0": 11
+          },
+          "mode": 4,
+          "material": 2,
+          "indices": 8,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 2,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Island_Garden_CloudPink",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 13,
+            "NORMAL": 14,
+            "TEXCOORD_0": 15
+          },
+          "mode": 4,
+          "material": 3,
+          "indices": 12,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 3,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Island_Garden_CloudWhite",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 17,
+            "NORMAL": 18,
+            "TEXCOORD_0": 19
+          },
+          "mode": 4,
+          "material": 4,
+          "indices": 16,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 4,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Island_Garden_Coral",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 21,
+            "NORMAL": 22,
+            "TEXCOORD_0": 23
+          },
+          "mode": 4,
+          "material": 5,
+          "indices": 20,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 5,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Island_Garden_Cream",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 25,
+            "NORMAL": 26,
+            "TEXCOORD_0": 27
+          },
+          "mode": 4,
+          "material": 6,
+          "indices": 24,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 6,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Island_Garden_Daisy",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 29,
+            "NORMAL": 30,
+            "TEXCOORD_0": 31
+          },
+          "mode": 4,
+          "material": 7,
+          "indices": 28,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 7,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Island_Garden_Fence",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 33,
+            "NORMAL": 34,
+            "TEXCOORD_0": 35
+          },
+          "mode": 4,
+          "material": 8,
+          "indices": 32,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 8,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Island_Garden_Gold",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 37,
+            "NORMAL": 38,
+            "TEXCOORD_0": 39
+          },
+          "mode": 4,
+          "material": 9,
+          "indices": 36,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 9,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Island_Garden_Grass",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 41,
+            "NORMAL": 42,
+            "TEXCOORD_0": 43
+          },
+          "mode": 4,
+          "material": 10,
+          "indices": 40,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 10,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Island_Garden_LeafDark",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 45,
+            "NORMAL": 46,
+            "TEXCOORD_0": 47
+          },
+          "mode": 4,
+          "material": 11,
+          "indices": 44,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 11,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Island_Garden_Lilac",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 49,
+            "NORMAL": 50,
+            "TEXCOORD_0": 51
+          },
+          "mode": 4,
+          "material": 12,
+          "indices": 48,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 12,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Island_Garden_Path",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 53,
+            "NORMAL": 54,
+            "TEXCOORD_0": 55
+          },
+          "mode": 4,
+          "material": 13,
+          "indices": 52,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 13,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Island_Garden_Pink",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 57,
+            "NORMAL": 58,
+            "TEXCOORD_0": 59
+          },
+          "mode": 4,
+          "material": 14,
+          "indices": 56,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 14,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Island_Garden_PlantGreen",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 61,
+            "NORMAL": 62,
+            "TEXCOORD_0": 63
+          },
+          "mode": 4,
+          "material": 15,
+          "indices": 60,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 15,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Island_Garden_PlantGreenDark",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 65,
+            "NORMAL": 66,
+            "TEXCOORD_0": 67
+          },
+          "mode": 4,
+          "material": 16,
+          "indices": 64,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 16,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Island_Garden_StonePink",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 69,
+            "NORMAL": 70,
+            "TEXCOORD_0": 71
+          },
+          "mode": 4,
+          "material": 17,
+          "indices": 68,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 17,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Island_Garden_TreeMint",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 73,
+            "NORMAL": 74,
+            "TEXCOORD_0": 75
+          },
+          "mode": 4,
+          "material": 18,
+          "indices": 72,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 18,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Island_Garden_TreeMintDark",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 77,
+            "NORMAL": 78,
+            "TEXCOORD_0": 79
+          },
+          "mode": 4,
+          "material": 19,
+          "indices": 76,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 19,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Island_Garden_TulipPink",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 81,
+            "NORMAL": 82,
+            "TEXCOORD_0": 83
+          },
+          "mode": 4,
+          "material": 20,
+          "indices": 80,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 20,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Island_Garden_Wood",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 85,
+            "NORMAL": 86,
+            "TEXCOORD_0": 87
+          },
+          "mode": 4,
+          "material": 21,
+          "indices": 84,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 21,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "CK_Island_Garden_Bark",
+      "mesh": 0
+    },
+    {
+      "name": "CK_Island_Garden_Blossom",
+      "mesh": 1
+    },
+    {
+      "name": "CK_Island_Garden_BlossomDark",
+      "mesh": 2
+    },
+    {
+      "name": "CK_Island_Garden_CloudPink",
+      "mesh": 3
+    },
+    {
+      "name": "CK_Island_Garden_CloudWhite",
+      "mesh": 4
+    },
+    {
+      "name": "CK_Island_Garden_Coral",
+      "mesh": 5
+    },
+    {
+      "name": "CK_Island_Garden_Cream",
+      "mesh": 6
+    },
+    {
+      "name": "CK_Island_Garden_Daisy",
+      "mesh": 7
+    },
+    {
+      "name": "CK_Island_Garden_Fence",
+      "mesh": 8
+    },
+    {
+      "name": "CK_Island_Garden_Gold",
+      "mesh": 9
+    },
+    {
+      "name": "CK_Island_Garden_Grass",
+      "mesh": 10
+    },
+    {
+      "name": "CK_Island_Garden_LeafDark",
+      "mesh": 11
+    },
+    {
+      "name": "CK_Island_Garden_Lilac",
+      "mesh": 12
+    },
+    {
+      "name": "CK_Island_Garden_Path",
+      "mesh": 13
+    },
+    {
+      "name": "CK_Island_Garden_Pink",
+      "mesh": 14
+    },
+    {
+      "name": "CK_Island_Garden_PlantGreen",
+      "mesh": 15
+    },
+    {
+      "name": "CK_Island_Garden_PlantGreenDark",
+      "mesh": 16
+    },
+    {
+      "name": "CK_Island_Garden_StonePink",
+      "mesh": 17
+    },
+    {
+      "name": "CK_Island_Garden_TreeMint",
+      "mesh": 18
+    },
+    {
+      "name": "CK_Island_Garden_TreeMintDark",
+      "mesh": 19
+    },
+    {
+      "name": "CK_Island_Garden_TulipPink",
+      "mesh": 20
+    },
+    {
+      "name": "CK_Island_Garden_Wood",
+      "mesh": 21
+    }
+  ],
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "KHR_draco_mesh_compression"
+  ],
+  "extensionsRequired": [
+    "KHR_draco_mesh_compression"
+  ]
+}

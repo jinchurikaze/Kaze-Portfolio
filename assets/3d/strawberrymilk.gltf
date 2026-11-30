@@ -1,0 +1,590 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1848
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 466,
+      "max": [
+        0.1599999964237213,
+        0.6299999952316284,
+        0.1599999964237213
+      ],
+      "min": [
+        -0.1599999964237213,
+        0.029999999329447746,
+        -0.1599999964237213
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 466
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 466
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 300
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 62,
+      "max": [
+        0.021000001579523087,
+        0.3451227843761444,
+        0.17831780016422272
+      ],
+      "min": [
+        -0.020999999716877937,
+        0.2748771905899048,
+        0.16168220341205597
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 62
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 62
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 996
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 394,
+      "max": [
+        0.164000004529953,
+        0.8022605776786804,
+        0.164000004529953
+      ],
+      "min": [
+        -0.164000004529953,
+        0.17000000178813934,
+        -0.164000004529953
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 394
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 394
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 432
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 134,
+      "max": [
+        0.14000000059604645,
+        0.5099999904632568,
+        0.14000000059604645
+      ],
+      "min": [
+        -0.14000000059604645,
+        0.05999999865889549,
+        -0.14000000059604645
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 134
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 134
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 432
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 122,
+      "max": [
+        0.3952000141143799,
+        0.03500000014901161,
+        0.3797668516635895
+      ],
+      "min": [
+        -0.3952000141143799,
+        0,
+        -0.3797668516635895
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 122
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 122
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 684
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 258,
+      "max": [
+        0.09974999725818634,
+        0.766150951385498,
+        0.09974999725818634
+      ],
+      "min": [
+        -0.09974999725818634,
+        0.5743971467018127,
+        -0.09974999725818634
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 258
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 258
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 432
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 127,
+      "max": [
+        0.05000000074505806,
+        0.25,
+        0.26749998331069946
+      ],
+      "min": [
+        -0.05000000074505806,
+        0.15000000596046448,
+        0.1599999964237213
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 127
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 127
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 3353
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3353,
+      "byteLength": 738
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4091,
+      "byteLength": 2114
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6205,
+      "byteLength": 1128
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 7333,
+      "byteLength": 1062
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 8395,
+      "byteLength": 1781
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 10176,
+      "byteLength": 1094
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "strawberrymilk.bin",
+      "byteLength": 11270
+    }
+  ],
+  "materials": [
+    {
+      "name": "CK_Glass",
+      "alphaMode": "BLEND",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.5859729647636414,
+          0.843369722366333,
+          0.9406006932258606,
+          0.30000001192092896
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_Leaf",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.1801442950963974,
+          0.517401397228241,
+          0.2508402466773987,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_Milk",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.9646862745285034,
+          0.7230551242828369,
+          0.68668532371521,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_PinkCream",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.9301108717918396,
+          0.33716362714767456,
+          0.4677838087081909,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_Plate",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.9646862745285034,
+          0.8227857351303101,
+          0.7230551242828369,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_Strawberry",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.8713670969009399,
+          0.1946178376674652,
+          0.32314321398735046,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_StrawberryRed",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.8069522380828857,
+          0.052860647439956665,
+          0.07618538290262222,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "CK_Recipe_StrawberryMilk_Glass",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 0,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Recipe_StrawberryMilk_Leaf",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 5,
+            "NORMAL": 6,
+            "TEXCOORD_0": 7
+          },
+          "mode": 4,
+          "material": 1,
+          "indices": 4,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 1,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Recipe_StrawberryMilk_Milk",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 9,
+            "NORMAL": 10,
+            "TEXCOORD_0": 11
+          },
+          "mode": 4,
+          "material": 2,
+          "indices": 8,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 2,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Recipe_StrawberryMilk_PinkCream",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 13,
+            "NORMAL": 14,
+            "TEXCOORD_0": 15
+          },
+          "mode": 4,
+          "material": 3,
+          "indices": 12,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 3,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Recipe_StrawberryMilk_Plate",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 17,
+            "NORMAL": 18,
+            "TEXCOORD_0": 19
+          },
+          "mode": 4,
+          "material": 4,
+          "indices": 16,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 4,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Recipe_StrawberryMilk_Strawberry",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 21,
+            "NORMAL": 22,
+            "TEXCOORD_0": 23
+          },
+          "mode": 4,
+          "material": 5,
+          "indices": 20,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 5,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Recipe_StrawberryMilk_StrawberryRed",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 25,
+            "NORMAL": 26,
+            "TEXCOORD_0": 27
+          },
+          "mode": 4,
+          "material": 6,
+          "indices": 24,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 6,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "CK_Recipe_StrawberryMilk_Glass",
+      "mesh": 0
+    },
+    {
+      "name": "CK_Recipe_StrawberryMilk_Leaf",
+      "mesh": 1
+    },
+    {
+      "name": "CK_Recipe_StrawberryMilk_Milk",
+      "mesh": 2
+    },
+    {
+      "name": "CK_Recipe_StrawberryMilk_PinkCream",
+      "mesh": 3
+    },
+    {
+      "name": "CK_Recipe_StrawberryMilk_Plate",
+      "mesh": 4
+    },
+    {
+      "name": "CK_Recipe_StrawberryMilk_Strawberry",
+      "mesh": 5
+    },
+    {
+      "name": "CK_Recipe_StrawberryMilk_StrawberryRed",
+      "mesh": 6
+    }
+  ],
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "KHR_draco_mesh_compression"
+  ],
+  "extensionsRequired": [
+    "KHR_draco_mesh_compression"
+  ]
+}

@@ -1,0 +1,1464 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 2592
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 1104,
+      "max": [
+        0.06118885427713394,
+        0.6234750151634216,
+        0.13133755326271057
+      ],
+      "min": [
+        -0.08633393049240112,
+        0.35495010018348694,
+        -0.128736674785614
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 1104
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 1104
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1200
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 322,
+      "max": [
+        0.23079945147037506,
+        0.32603004574775696,
+        0.18063676357269287
+      ],
+      "min": [
+        -0.21923339366912842,
+        0.1833617091178894,
+        -0.23389320075511932
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 322
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 322
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1080
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 374,
+      "max": [
+        0.1619659662246704,
+        0.6100000143051147,
+        0.22386299073696136
+      ],
+      "min": [
+        -0.2139168381690979,
+        0.15665802359580994,
+        -0.19585400819778442
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 374
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 374
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 2268
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 966,
+      "max": [
+        0.06213295832276344,
+        0.6234750151634216,
+        0.12839463353157043
+      ],
+      "min": [
+        -0.08444070816040039,
+        0.35495010018348694,
+        -0.13824275135993958
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 966
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 966
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 564
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 352,
+      "max": [
+        0.4000000059604645,
+        0.1599999964237213,
+        0.4000000059604645
+      ],
+      "min": [
+        -0.4000000059604645,
+        0,
+        -0.4000000059604645
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 352
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 352
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 960
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 290,
+      "max": [
+        0.312669038772583,
+        0.19499999284744263,
+        0.2495727390050888
+      ],
+      "min": [
+        -0.2919459640979767,
+        0.125,
+        -0.3207223415374756
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 290
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 290
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 10584
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 4508,
+      "max": [
+        0.20675647258758545,
+        0.9147496819496155,
+        0.32121729850769043
+      ],
+      "min": [
+        -0.2801954746246338,
+        0.32801538705825806,
+        -0.3120705485343933
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 4508
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 4508
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 9828
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 4186,
+      "max": [
+        0.19794932007789612,
+        0.9147496819496155,
+        0.3140936493873596
+      ],
+      "min": [
+        -0.2801954746246338,
+        0.32801538705825806,
+        -0.3249310255050659
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 4186
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 4186
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1500
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 368,
+      "max": [
+        0.30276820063591003,
+        0.35728079080581665,
+        0.2902069687843323
+      ],
+      "min": [
+        -0.28607338666915894,
+        0.18405166268348694,
+        -0.2901228070259094
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 368
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 368
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1620
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 594,
+      "max": [
+        0.2523345649242401,
+        0.9007375240325928,
+        0.30711880326271057
+      ],
+      "min": [
+        -0.2977558374404907,
+        0.15661773085594177,
+        -0.3108226954936981
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 594
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 594
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 564
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 352,
+      "max": [
+        0.4000000059604645,
+        0.1599999964237213,
+        0.4000000059604645
+      ],
+      "min": [
+        -0.4000000059604645,
+        0,
+        -0.4000000059604645
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 352
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 352
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 960
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 290,
+      "max": [
+        0.30837517976760864,
+        0.19499999284744263,
+        0.2670263350009918
+      ],
+      "min": [
+        -0.2446749210357666,
+        0.125,
+        -0.26399922370910645
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 290
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 290
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 300
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 92,
+      "max": [
+        0.09533779323101044,
+        0.29361164569854736,
+        0.10774557292461395
+      ],
+      "min": [
+        -0.055337805300951004,
+        0.21638834476470947,
+        -0.007745567709207535
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 92
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 92
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 564
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 352,
+      "max": [
+        0.4000000059604645,
+        0.1599999964237213,
+        0.4000000059604645
+      ],
+      "min": [
+        -0.4000000059604645,
+        0,
+        -0.4000000059604645
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 352
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 352
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 2460
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 710,
+      "max": [
+        0.26904502511024475,
+        0.2549999952316284,
+        0.30968204140663147
+      ],
+      "min": [
+        -0.24142047762870789,
+        0.06499999761581421,
+        -0.22330710291862488
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 710
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 710
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 300
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 62,
+      "max": [
+        0.001127772033214569,
+        0.481097549200058,
+        0.11866797506809235
+      ],
+      "min": [
+        -0.2393803894519806,
+        0.3687213361263275,
+        -0.05482836440205574
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 62
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 62
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 384
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 130,
+      "max": [
+        0.23996025323867798,
+        0.481097549200058,
+        0.060493890196084976
+      ],
+      "min": [
+        -0.029999999329447746,
+        0.15999998152256012,
+        -0.12433348596096039
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 130
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 130
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 564
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 352,
+      "max": [
+        0.4000000059604645,
+        0.1599999964237213,
+        0.4000000059604645
+      ],
+      "min": [
+        -0.4000000059604645,
+        0,
+        -0.4000000059604645
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 352
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 352
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1260
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 375,
+      "max": [
+        0.21338289976119995,
+        0.19999998807907104,
+        0.270016074180603
+      ],
+      "min": [
+        -0.21975350379943848,
+        0.11999999731779099,
+        -0.24160979688167572
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 375
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 375
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 5421
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5421,
+      "byteLength": 2670
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 8091,
+      "byteLength": 2691
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 10782,
+      "byteLength": 5018
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 15800,
+      "byteLength": 1312
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 17112,
+      "byteLength": 2136
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 19248,
+      "byteLength": 19372
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 38620,
+      "byteLength": 18094
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 56714,
+      "byteLength": 3171
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 59885,
+      "byteLength": 3934
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 63819,
+      "byteLength": 1312
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 65131,
+      "byteLength": 2123
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 67254,
+      "byteLength": 831
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 68085,
+      "byteLength": 1312
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 69397,
+      "byteLength": 5106
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 74503,
+      "byteLength": 776
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 75279,
+      "byteLength": 1088
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 76367,
+      "byteLength": 1312
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 77679,
+      "byteLength": 2650
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "croplavender.bin",
+      "byteLength": 80329
+    }
+  ],
+  "materials": [
+    {
+      "name": "CK_LavenderLight",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.5840784311294556,
+          0.46207699179649353,
+          0.9046611785888672,
+          1
+        ],
+        "roughnessFactor": 0.6000000238418579,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_PlantGreen",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.23839756846427917,
+          0.5394794940948486,
+          0.10224173218011856,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_PlantGreenDark",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.1119324266910553,
+          0.34191441535949707,
+          0.05612849071621895,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_PlantGreenLight",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.46207699179649353,
+          0.7230551242828369,
+          0.20863686501979828,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_SoilTile",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.2541520893573761,
+          0.10224173218011856,
+          0.045186202973127365,
+          1
+        ],
+        "roughnessFactor": 0.8999999761581421,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_SoilTop",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.3324515223503113,
+          0.1441284716129303,
+          0.06480326503515244,
+          1
+        ],
+        "roughnessFactor": 0.8999999761581421,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_LavenderBloom",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.3762621283531189,
+          0.2581828534603119,
+          0.7454041838645935,
+          1
+        ],
+        "roughnessFactor": 0.6000000238418579,
+        "metallicFactor": 0
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "CK_Crop_Lavender_Growing_LavenderLight.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 0,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_Lavender_Growing_PlantGreen.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 5,
+            "NORMAL": 6,
+            "TEXCOORD_0": 7
+          },
+          "mode": 4,
+          "material": 1,
+          "indices": 4,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 1,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_Lavender_Growing_PlantGreenDark.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 9,
+            "NORMAL": 10,
+            "TEXCOORD_0": 11
+          },
+          "mode": 4,
+          "material": 2,
+          "indices": 8,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 2,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_Lavender_Growing_PlantGreenLight.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 13,
+            "NORMAL": 14,
+            "TEXCOORD_0": 15
+          },
+          "mode": 4,
+          "material": 3,
+          "indices": 12,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 3,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_Lavender_Growing_SoilTile.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 17,
+            "NORMAL": 18,
+            "TEXCOORD_0": 19
+          },
+          "mode": 4,
+          "material": 4,
+          "indices": 16,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 4,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_Lavender_Growing_SoilTop.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 21,
+            "NORMAL": 22,
+            "TEXCOORD_0": 23
+          },
+          "mode": 4,
+          "material": 5,
+          "indices": 20,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 5,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_Lavender_Ready_LavenderBloom.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 25,
+            "NORMAL": 26,
+            "TEXCOORD_0": 27
+          },
+          "mode": 4,
+          "material": 6,
+          "indices": 24,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 6,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_Lavender_Ready_LavenderLight.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 29,
+            "NORMAL": 30,
+            "TEXCOORD_0": 31
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 28,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 7,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_Lavender_Ready_PlantGreen.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 33,
+            "NORMAL": 34,
+            "TEXCOORD_0": 35
+          },
+          "mode": 4,
+          "material": 1,
+          "indices": 32,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 8,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_Lavender_Ready_PlantGreenDark.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 37,
+            "NORMAL": 38,
+            "TEXCOORD_0": 39
+          },
+          "mode": 4,
+          "material": 2,
+          "indices": 36,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 9,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_Lavender_Ready_SoilTile.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 41,
+            "NORMAL": 42,
+            "TEXCOORD_0": 43
+          },
+          "mode": 4,
+          "material": 4,
+          "indices": 40,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 10,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_Lavender_Ready_SoilTop.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 45,
+            "NORMAL": 46,
+            "TEXCOORD_0": 47
+          },
+          "mode": 4,
+          "material": 5,
+          "indices": 44,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 11,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_Lavender_Seeded_LavenderBloom.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 49,
+            "NORMAL": 50,
+            "TEXCOORD_0": 51
+          },
+          "mode": 4,
+          "material": 6,
+          "indices": 48,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 12,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_Lavender_Seeded_SoilTile.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 53,
+            "NORMAL": 54,
+            "TEXCOORD_0": 55
+          },
+          "mode": 4,
+          "material": 4,
+          "indices": 52,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 13,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_Lavender_Seeded_SoilTop.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 57,
+            "NORMAL": 58,
+            "TEXCOORD_0": 59
+          },
+          "mode": 4,
+          "material": 5,
+          "indices": 56,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 14,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_Lavender_Sprout_LavenderLight.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 61,
+            "NORMAL": 62,
+            "TEXCOORD_0": 63
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 60,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 15,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_Lavender_Sprout_PlantGreen.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 65,
+            "NORMAL": 66,
+            "TEXCOORD_0": 67
+          },
+          "mode": 4,
+          "material": 1,
+          "indices": 64,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 16,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_Lavender_Sprout_SoilTile.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 69,
+            "NORMAL": 70,
+            "TEXCOORD_0": 71
+          },
+          "mode": 4,
+          "material": 4,
+          "indices": 68,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 17,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_Lavender_Sprout_SoilTop.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 73,
+            "NORMAL": 74,
+            "TEXCOORD_0": 75
+          },
+          "mode": 4,
+          "material": 5,
+          "indices": 72,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 18,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "CK_Crop_Lavender_Growing_LavenderLight.001",
+      "translation": [
+        0.8000030517578125,
+        0,
+        0
+      ],
+      "mesh": 0
+    },
+    {
+      "name": "CK_Crop_Lavender_Growing_PlantGreen.001",
+      "translation": [
+        0.8000030517578125,
+        0,
+        0
+      ],
+      "mesh": 1
+    },
+    {
+      "name": "CK_Crop_Lavender_Growing_PlantGreenDark.001",
+      "translation": [
+        0.8000030517578125,
+        0,
+        0
+      ],
+      "mesh": 2
+    },
+    {
+      "name": "CK_Crop_Lavender_Growing_PlantGreenLight.001",
+      "translation": [
+        0.8000030517578125,
+        0,
+        0
+      ],
+      "mesh": 3
+    },
+    {
+      "name": "CK_Crop_Lavender_Growing_SoilTile.001",
+      "translation": [
+        0.8000030517578125,
+        0,
+        0
+      ],
+      "mesh": 4
+    },
+    {
+      "name": "CK_Crop_Lavender_Growing_SoilTop.001",
+      "translation": [
+        0.8000030517578125,
+        0,
+        0
+      ],
+      "mesh": 5
+    },
+    {
+      "name": "CK_Crop_Lavender_Ready_LavenderBloom.001",
+      "translation": [
+        2.399993896484375,
+        0,
+        0
+      ],
+      "mesh": 6
+    },
+    {
+      "name": "CK_Crop_Lavender_Ready_LavenderLight.001",
+      "translation": [
+        2.399993896484375,
+        0,
+        0
+      ],
+      "mesh": 7
+    },
+    {
+      "name": "CK_Crop_Lavender_Ready_PlantGreen.001",
+      "translation": [
+        2.399993896484375,
+        0,
+        0
+      ],
+      "mesh": 8
+    },
+    {
+      "name": "CK_Crop_Lavender_Ready_PlantGreenDark.001",
+      "translation": [
+        2.399993896484375,
+        0,
+        0
+      ],
+      "mesh": 9
+    },
+    {
+      "name": "CK_Crop_Lavender_Ready_SoilTile.001",
+      "translation": [
+        2.399993896484375,
+        0,
+        0
+      ],
+      "mesh": 10
+    },
+    {
+      "name": "CK_Crop_Lavender_Ready_SoilTop.001",
+      "translation": [
+        2.399993896484375,
+        0,
+        0
+      ],
+      "mesh": 11
+    },
+    {
+      "name": "CK_Crop_Lavender_Seeded_LavenderBloom.001",
+      "translation": [
+        -2.399993896484375,
+        0,
+        0
+      ],
+      "mesh": 12
+    },
+    {
+      "name": "CK_Crop_Lavender_Seeded_SoilTile.001",
+      "translation": [
+        -2.399993896484375,
+        0,
+        0
+      ],
+      "mesh": 13
+    },
+    {
+      "name": "CK_Crop_Lavender_Seeded_SoilTop.001",
+      "translation": [
+        -2.399993896484375,
+        0,
+        0
+      ],
+      "mesh": 14
+    },
+    {
+      "name": "CK_Crop_Lavender_Sprout_LavenderLight.001",
+      "translation": [
+        -0.8000030517578125,
+        0,
+        0
+      ],
+      "mesh": 15
+    },
+    {
+      "name": "CK_Crop_Lavender_Sprout_PlantGreen.001",
+      "translation": [
+        -0.8000030517578125,
+        0,
+        0
+      ],
+      "mesh": 16
+    },
+    {
+      "name": "CK_Crop_Lavender_Sprout_SoilTile.001",
+      "translation": [
+        -0.8000030517578125,
+        0,
+        0
+      ],
+      "mesh": 17
+    },
+    {
+      "name": "CK_Crop_Lavender_Sprout_SoilTop.001",
+      "translation": [
+        -0.8000030517578125,
+        0,
+        0
+      ],
+      "mesh": 18
+    }
+  ],
+  "scenes": [
+    {
+      "name": "lineup",
+      "nodes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "KHR_draco_mesh_compression"
+  ],
+  "extensionsRequired": [
+    "KHR_draco_mesh_compression"
+  ]
+}

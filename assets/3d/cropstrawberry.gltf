@@ -1,0 +1,1492 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1080
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 321,
+      "max": [
+        0.17867860198020935,
+        0.7509999871253967,
+        0.05118371173739433
+      ],
+      "min": [
+        -0.1286786049604416,
+        0.5109999775886536,
+        -0.16118371486663818
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 321
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 321
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 2376
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 748,
+      "max": [
+        0.29719021916389465,
+        0.6442500352859497,
+        0.2895241677761078
+      ],
+      "min": [
+        -0.2689196467399597,
+        0.15523608028888702,
+        -0.27659398317337036
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 748
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 748
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1500
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 310,
+      "max": [
+        0.20768430829048157,
+        0.5161815285682678,
+        0.26259034872055054
+      ],
+      "min": [
+        -0.3017376661300659,
+        0.23735666275024414,
+        -0.2964843511581421
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 310
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 310
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 564
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 352,
+      "max": [
+        0.4000000059604645,
+        0.1599999964237213,
+        0.4000000059604645
+      ],
+      "min": [
+        -0.4000000059604645,
+        0,
+        -0.4000000059604645
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 352
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 352
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 960
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 290,
+      "max": [
+        0.312669038772583,
+        0.19499999284744263,
+        0.2495727390050888
+      ],
+      "min": [
+        -0.2919459640979767,
+        0.125,
+        -0.3207223415374756
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 290
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 290
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 3624
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 1416,
+      "max": [
+        0.43380075693130493,
+        0.975600004196167,
+        0.4523439407348633
+      ],
+      "min": [
+        -0.4184045195579529,
+        0.4000000059604645,
+        -0.3726426959037781
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 1416
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 1416
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1920
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 580,
+      "max": [
+        0.0569666251540184,
+        0.9684000015258789,
+        0.11535149067640305
+      ],
+      "min": [
+        -0.19066418707370758,
+        0.8915999531745911,
+        -0.07535149157047272
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 580
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 580
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 4176
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 1298,
+      "max": [
+        0.44377952814102173,
+        0.8478884100914001,
+        0.4453042149543762
+      ],
+      "min": [
+        -0.44782179594039917,
+        0.14737126231193542,
+        -0.44947922229766846
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 1298
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 1298
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 2700
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 558,
+      "max": [
+        0.3630165457725525,
+        0.8329966068267822,
+        0.4056285619735718
+      ],
+      "min": [
+        -0.4148171544075012,
+        0.25266844034194946,
+        -0.3879314064979553
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 558
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 558
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 564
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 352,
+      "max": [
+        0.4000000059604645,
+        0.1599999964237213,
+        0.4000000059604645
+      ],
+      "min": [
+        -0.4000000059604645,
+        0,
+        -0.4000000059604645
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 352
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 352
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 960
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 290,
+      "max": [
+        0.30837517976760864,
+        0.19499999284744263,
+        0.2670263350009918
+      ],
+      "min": [
+        -0.2446749210357666,
+        0.125,
+        -0.26399922370910645
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 290
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 290
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1800
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 517,
+      "max": [
+        0.4390000104904175,
+        0.7790700197219849,
+        0.45096486806869507
+      ],
+      "min": [
+        -0.4345000088214874,
+        0.36038053035736084,
+        -0.38667556643486023
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 517
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 517
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 300
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 92,
+      "max": [
+        0.09533779323101044,
+        0.29361164569854736,
+        0.10774557292461395
+      ],
+      "min": [
+        -0.055337805300951004,
+        0.21638834476470947,
+        -0.007745567709207535
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 92
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 92
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 564
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 352,
+      "max": [
+        0.4000000059604645,
+        0.1599999964237213,
+        0.4000000059604645
+      ],
+      "min": [
+        -0.4000000059604645,
+        0,
+        -0.4000000059604645
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 352
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 352
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 2460
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 777,
+      "max": [
+        0.26904502511024475,
+        0.2549999952316284,
+        0.30968204140663147
+      ],
+      "min": [
+        -0.24142047762870789,
+        0.06499999761581421,
+        -0.22330710291862488
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 777
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 777
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 384
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 130,
+      "max": [
+        0.23996025323867798,
+        0.481097549200058,
+        0.060493890196084976
+      ],
+      "min": [
+        -0.029999999329447746,
+        0.15999998152256012,
+        -0.12433348596096039
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 130
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 130
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 300
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 62,
+      "max": [
+        0.001127772033214569,
+        0.481097549200058,
+        0.11866797506809235
+      ],
+      "min": [
+        -0.2393803894519806,
+        0.3687213361263275,
+        -0.05482836440205574
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 62
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 62
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 564
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 352,
+      "max": [
+        0.4000000059604645,
+        0.1599999964237213,
+        0.4000000059604645
+      ],
+      "min": [
+        -0.4000000059604645,
+        0,
+        -0.4000000059604645
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 352
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 352
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1260
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 375,
+      "max": [
+        0.21338289976119995,
+        0.19999998807907104,
+        0.270016074180603
+      ],
+      "min": [
+        -0.21975350379943848,
+        0.11999999731779099,
+        -0.24160979688167572
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 375
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 375
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 2222
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2222,
+      "byteLength": 5329
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 7551,
+      "byteLength": 3002
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 10553,
+      "byteLength": 1312
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 11865,
+      "byteLength": 2101
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 13966,
+      "byteLength": 6952
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 20918,
+      "byteLength": 2967
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 23885,
+      "byteLength": 8959
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 32844,
+      "byteLength": 5148
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 37992,
+      "byteLength": 1312
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 39304,
+      "byteLength": 2102
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 41406,
+      "byteLength": 3555
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 44961,
+      "byteLength": 831
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 45792,
+      "byteLength": 1312
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 47104,
+      "byteLength": 5099
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 52203,
+      "byteLength": 1088
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 53291,
+      "byteLength": 764
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 54055,
+      "byteLength": 1312
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 55367,
+      "byteLength": 2697
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "cropstrawberry.bin",
+      "byteLength": 58064
+    }
+  ],
+  "materials": [
+    {
+      "name": "CK_CloudWhite",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          0.9828262329101562,
+          0.9322768449783325,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_PlantGreen",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.23839756846427917,
+          0.5394794940948486,
+          0.10224173218011856,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_PlantGreenDark",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.1119324266910553,
+          0.34191441535949707,
+          0.05612849071621895,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_SoilTile",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.2541520893573761,
+          0.10224173218011856,
+          0.045186202973127365,
+          1
+        ],
+        "roughnessFactor": 0.8999999761581421,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_SoilTop",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.3324515223503113,
+          0.1441284716129303,
+          0.06480326503515244,
+          1
+        ],
+        "roughnessFactor": 0.8999999761581421,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_Butter",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          0.843369722366333,
+          0.3111805021762848,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_StrawberryRed",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.8069522380828857,
+          0.052860647439956665,
+          0.07618538290262222,
+          1
+        ],
+        "roughnessFactor": 0.5,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_SeedTan",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.8148465752601624,
+          0.5028864741325378,
+          0.2541520893573761,
+          1
+        ],
+        "roughnessFactor": 0.699999988079071,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_PlantGreenLight",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.46207699179649353,
+          0.7230551242828369,
+          0.20863686501979828,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "CK_Crop_Strawberry_Growing_CloudWhite.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 0,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_Strawberry_Growing_PlantGreen.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 5,
+            "NORMAL": 6,
+            "TEXCOORD_0": 7
+          },
+          "mode": 4,
+          "material": 1,
+          "indices": 4,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 1,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_Strawberry_Growing_PlantGreenDark.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 9,
+            "NORMAL": 10,
+            "TEXCOORD_0": 11
+          },
+          "mode": 4,
+          "material": 2,
+          "indices": 8,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 2,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_Strawberry_Growing_SoilTile.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 13,
+            "NORMAL": 14,
+            "TEXCOORD_0": 15
+          },
+          "mode": 4,
+          "material": 3,
+          "indices": 12,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 3,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_Strawberry_Growing_SoilTop.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 17,
+            "NORMAL": 18,
+            "TEXCOORD_0": 19
+          },
+          "mode": 4,
+          "material": 4,
+          "indices": 16,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 4,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_Strawberry_Ready_Butter.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 21,
+            "NORMAL": 22,
+            "TEXCOORD_0": 23
+          },
+          "mode": 4,
+          "material": 5,
+          "indices": 20,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 5,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_Strawberry_Ready_CloudWhite.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 25,
+            "NORMAL": 26,
+            "TEXCOORD_0": 27
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 24,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 6,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_Strawberry_Ready_PlantGreen.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 29,
+            "NORMAL": 30,
+            "TEXCOORD_0": 31
+          },
+          "mode": 4,
+          "material": 1,
+          "indices": 28,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 7,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_Strawberry_Ready_PlantGreenDark.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 33,
+            "NORMAL": 34,
+            "TEXCOORD_0": 35
+          },
+          "mode": 4,
+          "material": 2,
+          "indices": 32,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 8,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_Strawberry_Ready_SoilTile.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 37,
+            "NORMAL": 38,
+            "TEXCOORD_0": 39
+          },
+          "mode": 4,
+          "material": 3,
+          "indices": 36,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 9,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_Strawberry_Ready_SoilTop.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 41,
+            "NORMAL": 42,
+            "TEXCOORD_0": 43
+          },
+          "mode": 4,
+          "material": 4,
+          "indices": 40,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 10,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_Strawberry_Ready_StrawberryRed.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 45,
+            "NORMAL": 46,
+            "TEXCOORD_0": 47
+          },
+          "mode": 4,
+          "material": 6,
+          "indices": 44,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 11,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_Strawberry_Seeded_SeedTan.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 49,
+            "NORMAL": 50,
+            "TEXCOORD_0": 51
+          },
+          "mode": 4,
+          "material": 7,
+          "indices": 48,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 12,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_Strawberry_Seeded_SoilTile.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 53,
+            "NORMAL": 54,
+            "TEXCOORD_0": 55
+          },
+          "mode": 4,
+          "material": 3,
+          "indices": 52,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 13,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_Strawberry_Seeded_SoilTop.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 57,
+            "NORMAL": 58,
+            "TEXCOORD_0": 59
+          },
+          "mode": 4,
+          "material": 4,
+          "indices": 56,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 14,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_Strawberry_Sprout_PlantGreen.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 61,
+            "NORMAL": 62,
+            "TEXCOORD_0": 63
+          },
+          "mode": 4,
+          "material": 1,
+          "indices": 60,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 15,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_Strawberry_Sprout_PlantGreenLight.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 65,
+            "NORMAL": 66,
+            "TEXCOORD_0": 67
+          },
+          "mode": 4,
+          "material": 8,
+          "indices": 64,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 16,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_Strawberry_Sprout_SoilTile.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 69,
+            "NORMAL": 70,
+            "TEXCOORD_0": 71
+          },
+          "mode": 4,
+          "material": 3,
+          "indices": 68,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 17,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_Strawberry_Sprout_SoilTop.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 73,
+            "NORMAL": 74,
+            "TEXCOORD_0": 75
+          },
+          "mode": 4,
+          "material": 4,
+          "indices": 72,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 18,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "CK_Crop_Strawberry_Growing_CloudWhite.001",
+      "translation": [
+        0.778106689453125,
+        0,
+        -0.001434326171875
+      ],
+      "mesh": 0
+    },
+    {
+      "name": "CK_Crop_Strawberry_Growing_PlantGreen.001",
+      "translation": [
+        0.778106689453125,
+        0,
+        -0.001434326171875
+      ],
+      "mesh": 1
+    },
+    {
+      "name": "CK_Crop_Strawberry_Growing_PlantGreenDark.001",
+      "translation": [
+        0.778106689453125,
+        0,
+        -0.001434326171875
+      ],
+      "mesh": 2
+    },
+    {
+      "name": "CK_Crop_Strawberry_Growing_SoilTile.001",
+      "translation": [
+        0.778106689453125,
+        0,
+        -0.001434326171875
+      ],
+      "mesh": 3
+    },
+    {
+      "name": "CK_Crop_Strawberry_Growing_SoilTop.001",
+      "translation": [
+        0.778106689453125,
+        0,
+        -0.001434326171875
+      ],
+      "mesh": 4
+    },
+    {
+      "name": "CK_Crop_Strawberry_Ready_Butter.001",
+      "translation": [
+        2.3780975341796875,
+        0,
+        -0.001434326171875
+      ],
+      "mesh": 5
+    },
+    {
+      "name": "CK_Crop_Strawberry_Ready_CloudWhite.001",
+      "translation": [
+        2.3780975341796875,
+        0,
+        -0.001434326171875
+      ],
+      "mesh": 6
+    },
+    {
+      "name": "CK_Crop_Strawberry_Ready_PlantGreen.001",
+      "translation": [
+        2.3780975341796875,
+        0,
+        -0.001434326171875
+      ],
+      "mesh": 7
+    },
+    {
+      "name": "CK_Crop_Strawberry_Ready_PlantGreenDark.001",
+      "translation": [
+        2.3780975341796875,
+        0,
+        -0.001434326171875
+      ],
+      "mesh": 8
+    },
+    {
+      "name": "CK_Crop_Strawberry_Ready_SoilTile.001",
+      "translation": [
+        2.3780975341796875,
+        0,
+        -0.001434326171875
+      ],
+      "mesh": 9
+    },
+    {
+      "name": "CK_Crop_Strawberry_Ready_SoilTop.001",
+      "translation": [
+        2.3780975341796875,
+        0,
+        -0.001434326171875
+      ],
+      "mesh": 10
+    },
+    {
+      "name": "CK_Crop_Strawberry_Ready_StrawberryRed.001",
+      "translation": [
+        2.3780975341796875,
+        0,
+        -0.001434326171875
+      ],
+      "mesh": 11
+    },
+    {
+      "name": "CK_Crop_Strawberry_Seeded_SeedTan.001",
+      "translation": [
+        -2.4218902587890625,
+        0,
+        -0.001434326171875
+      ],
+      "mesh": 12
+    },
+    {
+      "name": "CK_Crop_Strawberry_Seeded_SoilTile.001",
+      "translation": [
+        -2.4218902587890625,
+        0,
+        -0.001434326171875
+      ],
+      "mesh": 13
+    },
+    {
+      "name": "CK_Crop_Strawberry_Seeded_SoilTop.001",
+      "translation": [
+        -2.4218902587890625,
+        0,
+        -0.001434326171875
+      ],
+      "mesh": 14
+    },
+    {
+      "name": "CK_Crop_Strawberry_Sprout_PlantGreen.001",
+      "translation": [
+        -0.8218994140625,
+        0,
+        -0.001434326171875
+      ],
+      "mesh": 15
+    },
+    {
+      "name": "CK_Crop_Strawberry_Sprout_PlantGreenLight.001",
+      "translation": [
+        -0.8218994140625,
+        0,
+        -0.001434326171875
+      ],
+      "mesh": 16
+    },
+    {
+      "name": "CK_Crop_Strawberry_Sprout_SoilTile.001",
+      "translation": [
+        -0.8218994140625,
+        0,
+        -0.001434326171875
+      ],
+      "mesh": 17
+    },
+    {
+      "name": "CK_Crop_Strawberry_Sprout_SoilTop.001",
+      "translation": [
+        -0.8218994140625,
+        0,
+        -0.001434326171875
+      ],
+      "mesh": 18
+    }
+  ],
+  "scenes": [
+    {
+      "name": "lineup",
+      "nodes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "KHR_draco_mesh_compression"
+  ],
+  "extensionsRequired": [
+    "KHR_draco_mesh_compression"
+  ]
+}

@@ -1,7 +1,7 @@
 # Kaze — 3D Portfolio
 
 Game-ready 3D models for Roblox, shown as 360° turntables and a static gallery:
-Cloud Kitchen (28 final in-game models), Gasolinahan, custom avatars, the Low-Poly Home Kit
+Cloud Kitchen (39 final in-game models), Gasolinahan, custom avatars, the Low-Poly Home Kit
 (rooms and furniture, with open/closed doors and drawers) and the Japanese Garden set
 (a machiya townhouse, a garden teahouse and a ramen yatai with baked PBR textures).
 

@@ -6,7 +6,7 @@
 <title>Kaze — 3D models for Roblox games</title>
 <meta name="description" content="Game-ready 3D models for Roblox developers: characters, props and builds made in Blender for Cloud Kitchen, Gasolinahan, custom avatars, a low-poly home kit and a Japanese garden set. Every model in 360°.">
 <meta property="og:title" content="Kaze — 3D models for Roblox games">
-<meta property="og:description" content="57 Blender-made Roblox models in 360°, 28 of them shipped in Cloud Kitchen.">
+<meta property="og:description" content="68 Blender-made Roblox models in 360°, 39 of them shipped in Cloud Kitchen.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#16181D">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2316181D'/%3E%3Cpath d='M16 5 26 11 16 16 6 11Z' fill='%23FF7A45'/%3E%3Cpath d='M6 11 16 16 16 27Z' fill='%23C9430F'/%3E%3Cpath d='M26 11 16 16 16 27Z' fill='%23E8501A'/%3E%3C/svg%3E">
@@ -120,7 +120,7 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;paddin
 <p class="eyebrow">BLENDER → ROBLOX STUDIO · OPEN FOR COMMISSIONS</p>
 <h1 id="hero-h">Game-ready <span>3D models</span> for Roblox developers.</h1>
 <p class="lede">Characters, props and builds modelled in Blender for Cloud Kitchen, Gasolinahan, custom avatars and a Japanese garden set — imported as MeshParts that hold up in-game.</p>
-<p class="fact">57 models across 5 projects · 28 shipped in Cloud Kitchen</p>
+<p class="fact">68 models across 5 projects · 39 shipped in Cloud Kitchen</p>
 <div class="row">
 <a href="#work" class="btn btn-fill">Browse the models</a>
 <a href="#contact" class="btn btn-line">Commission a model</a>
@@ -198,8 +198,14 @@ const MODELS = [
   M('fountain','Celestial Fountain','Decor'+CK,'Decor'), M('auroraarch','Aurora Arch','Decor'+CK,'Decor'),
   M('koipond','Koi Pond','Decor'+CK,'Decor'), M('telescope','Comet Telescope','Decor'+CK,'Decor'), M('moonswing','Moon Swing','Decor'+CK,'Decor'),
   M('greenhouse','Greenhouse','Building'+CK,'World'), M('hubisland','Hub Island','Map'+CK,'World'),
-  M('cloudcake','Legendary Cloud Cake','Recipe'+CK,'Food & crops'), M('shortcake','Strawberry Shortcake','Recipe'+CK,'Food & crops'),
-  M('strawberrycrop','Strawberry Crop','Crop'+CK,'Food & crops'),
+  M('islandgarden','Garden Island','Map'+CK,'World'), M('islandgreenhouse','Greenhouse Island','Map'+CK,'World'),
+  M('islandspecialty','Starlight Island','Map'+CK,'World'),
+  M('cloudcake','Legendary Cloud Cake','Recipe'+CK,'Food & drinks'), M('shortcake','Strawberry Shortcake','Recipe'+CK,'Food & drinks'),
+  M('celestialcake','Celestial Dream Cake','Recipe'+CK,'Food & drinks'), M('rainbowmacarons','Starlit Rainbow Macarons','Recipe'+CK,'Food & drinks'),
+  M('rainbowtart','Rainbow Berry Tart','Recipe'+CK,'Food & drinks'), M('strawberrymilk','Strawberry Milk','Drink'+CK,'Food & drinks'),
+  M('aurorafizz','Aurora Fizz','Drink'+CK,'Food & drinks'),
+  M('cropstrawberry','Strawberry','Seed → sprout → growing → ready'+CK,'Crops'), M('cropauroragrape','Aurora Grape','Seed → sprout → growing → ready'+CK,'Crops'),
+  M('croplavender','Lavender','Seed → sprout → growing → ready'+CK,'Crops'), M('cropgoldenwheat','Golden Wheat','Seed → sprout → growing → ready'+CK,'Crops'),
   M('islebridge','Isle Bridge','Bridge'+CK,'Garden & paths'), M('islebridgebunting','Bunting Bridge','Bridge'+CK,'Garden & paths'),
   M('islebridgelantern','Lantern Bridge','Bridge'+CK,'Garden & paths'), M('gardenplot','Garden Plot','Plot'+CK,'Garden & paths'),
   M('starbed','Star Bed','Plot upgrade'+CK,'Garden & paths'), M('planterbox','Planter Box','Decor'+CK,'Garden & paths'),
@@ -225,8 +231,8 @@ const MODELS = [
 const OPENABLE = ['livingroom','hkkitchen','hkbedroom','hkbathroom','hkmediaconsole','hkcounter','hkcabinets','hkstove','hkfridge','hkwardrobe','hknightstand','hkvanity','hktoilet','hkshower'];
 const CHAPTERS = [
   { id:'ck', n:'01 — CLOUD KITCHEN', title:'Cloud Kitchen', first:'merchant', rev:false,
-    blurb:'A cosy cloud-island cooking game. These are the final versions running in the live place: NPCs, stations, decor, the hub island, the food players cook, and the bridges and garden plots that link the islands.',
-    groups:['Characters','Stations','Decor','World','Food & crops','Garden & paths'] },
+    blurb:'A cosy cloud-island cooking game. These are the final versions running in the live place: NPCs, stations and decor, the islands and the bridges that link them, the food and drinks players cook, and crops shown through every growth stage.',
+    groups:['Characters','Stations','Decor','World','Garden & paths','Food & drinks','Crops'] },
   { id:'other', n:'02 — OTHER PROJECTS', title:'Characters', first:'bel', rev:true,
     blurb:'An R6 character for Gasolinahan with layered clothing, and two custom avatars built from a high-poly source.',
     groups:['Gasolinahan','Custom avatars'] },
@@ -239,7 +245,7 @@ const CHAPTERS = [
 ];
 const byKey = Object.fromEntries(MODELS.map(m => [m.key, m]));
 const esc = s => s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
-const V = '?v=20261130'; // bump when a model or turntable changes (assets are cached for a week)
+const V = '?v=20261130b'; // bump when a model or turntable changes (assets are cached for a week)
 const src = (key, open) => `assets/tt/${key}${open ? '-open' : ''}.webp${V}`;
 const posOf = f => `${(f / 23 * 100).toFixed(3)}% 0`;
 const PLAY = '<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg>';

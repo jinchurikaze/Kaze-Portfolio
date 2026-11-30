@@ -1,0 +1,1310 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1080
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 357,
+      "max": [
+        0.21399101614952087,
+        0.5600526332855225,
+        0.2282039225101471
+      ],
+      "min": [
+        -0.09265534579753876,
+        0.15744349360466003,
+        -0.18143072724342346
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 357
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 357
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 900
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 254,
+      "max": [
+        0.10662984848022461,
+        0.5598700046539307,
+        0.22184741497039795
+      ],
+      "min": [
+        -0.17262926697731018,
+        0.1681356132030487,
+        -0.18110620975494385
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 254
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 254
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 6336
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 2772,
+      "max": [
+        0.12696462869644165,
+        0.8484166860580444,
+        0.10281078517436981
+      ],
+      "min": [
+        -0.11312180757522583,
+        0.5120829343795776,
+        -0.1567945033311844
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 2772
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 2772
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 564
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 352,
+      "max": [
+        0.4000000059604645,
+        0.1599999964237213,
+        0.4000000059604645
+      ],
+      "min": [
+        -0.4000000059604645,
+        0,
+        -0.4000000059604645
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 352
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 352
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 960
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 290,
+      "max": [
+        0.312669038772583,
+        0.19499999284744263,
+        0.2495727390050888
+      ],
+      "min": [
+        -0.2919459640979767,
+        0.125,
+        -0.3207223415374756
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 290
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 290
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1920
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 663,
+      "max": [
+        0.39454320073127747,
+        0.8799999952316284,
+        0.3686259388923645
+      ],
+      "min": [
+        -0.3301306962966919,
+        0.1554737687110901,
+        -0.34534215927124023
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 663
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 663
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1200
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 300,
+      "max": [
+        0.3686794638633728,
+        0.6232272982597351,
+        0.3524281084537506
+      ],
+      "min": [
+        -0.28552865982055664,
+        0.1689966917037964,
+        -0.33075904846191406
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 300
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 300
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 564
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 352,
+      "max": [
+        0.4000000059604645,
+        0.1599999964237213,
+        0.4000000059604645
+      ],
+      "min": [
+        -0.4000000059604645,
+        0,
+        -0.4000000059604645
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 352
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 352
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 960
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 290,
+      "max": [
+        0.30837517976760864,
+        0.19499999284744263,
+        0.2670263350009918
+      ],
+      "min": [
+        -0.2446749210357666,
+        0.125,
+        -0.26399922370910645
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 290
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 290
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 20160
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 8638,
+      "max": [
+        0.3999744951725006,
+        1.4162498712539673,
+        0.3999744951725006
+      ],
+      "min": [
+        -0.43192392587661743,
+        0.6407073140144348,
+        -0.43192392587661743
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 8638
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 8638
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 564
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 352,
+      "max": [
+        0.4000000059604645,
+        0.1599999964237213,
+        0.4000000059604645
+      ],
+      "min": [
+        -0.4000000059604645,
+        0,
+        -0.4000000059604645
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 352
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 352
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 2460
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 777,
+      "max": [
+        0.26904502511024475,
+        0.2549999952316284,
+        0.30968204140663147
+      ],
+      "min": [
+        -0.24142047762870789,
+        0.06499999761581421,
+        -0.22330710291862488
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 777
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 777
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 300
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 92,
+      "max": [
+        0.09533779323101044,
+        0.29361164569854736,
+        0.10774557292461395
+      ],
+      "min": [
+        -0.055337805300951004,
+        0.21638834476470947,
+        -0.007745567709207535
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 92
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 92
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 600
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 153,
+      "max": [
+        0.1306610405445099,
+        0.5253800749778748,
+        0.06073686480522156
+      ],
+      "min": [
+        -0.21689960360527039,
+        0.16850103437900543,
+        -0.0710095763206482
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 153
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 153
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 600
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 155,
+      "max": [
+        0.07586908340454102,
+        0.5614458918571472,
+        0.1712513267993927
+      ],
+      "min": [
+        -0.03846629709005356,
+        0.1684350222349167,
+        -0.16253548860549927
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 155
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 155
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 564
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 352,
+      "max": [
+        0.4000000059604645,
+        0.1599999964237213,
+        0.4000000059604645
+      ],
+      "min": [
+        -0.4000000059604645,
+        0,
+        -0.4000000059604645
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 352
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 352
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1260
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 375,
+      "max": [
+        0.21338289976119995,
+        0.19999998807907104,
+        0.270016074180603
+      ],
+      "min": [
+        -0.21975350379943848,
+        0.11999999731779099,
+        -0.24160979688167572
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 375
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 375
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 2669
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2669,
+      "byteLength": 2151
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4820,
+      "byteLength": 12982
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 17802,
+      "byteLength": 1312
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 19114,
+      "byteLength": 2118
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 21232,
+      "byteLength": 4573
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 25805,
+      "byteLength": 2610
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 28415,
+      "byteLength": 1312
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 29727,
+      "byteLength": 2061
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 31788,
+      "byteLength": 36992
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 68780,
+      "byteLength": 1312
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 70092,
+      "byteLength": 5056
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 75148,
+      "byteLength": 823
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 75971,
+      "byteLength": 1454
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 77425,
+      "byteLength": 1448
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 78873,
+      "byteLength": 1312
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 80185,
+      "byteLength": 2693
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "cropgoldenwheat.bin",
+      "byteLength": 82878
+    }
+  ],
+  "materials": [
+    {
+      "name": "CK_PlantGreen",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.23839756846427917,
+          0.5394794940948486,
+          0.10224173218011856,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_PlantGreenDark",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.1119324266910553,
+          0.34191441535949707,
+          0.05612849071621895,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_PlantGreenLight",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.46207699179649353,
+          0.7230551242828369,
+          0.20863686501979828,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_SoilTile",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.2541520893573761,
+          0.10224173218011856,
+          0.045186202973127365,
+          1
+        ],
+        "roughnessFactor": 0.8999999761581421,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_SoilTop",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.3324515223503113,
+          0.1441284716129303,
+          0.06480326503515244,
+          1
+        ],
+        "roughnessFactor": 0.8999999761581421,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_WheatGold",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.8879231214523315,
+          0.43965718150138855,
+          0.0423114113509655,
+          1
+        ],
+        "roughnessFactor": 0.6000000238418579,
+        "metallicFactor": 0
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "CK_Crop_GoldenWheat_Growing_PlantGreen.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 0,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_GoldenWheat_Growing_PlantGreenDark.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 5,
+            "NORMAL": 6,
+            "TEXCOORD_0": 7
+          },
+          "mode": 4,
+          "material": 1,
+          "indices": 4,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 1,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_GoldenWheat_Growing_PlantGreenLight.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 9,
+            "NORMAL": 10,
+            "TEXCOORD_0": 11
+          },
+          "mode": 4,
+          "material": 2,
+          "indices": 8,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 2,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_GoldenWheat_Growing_SoilTile.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 13,
+            "NORMAL": 14,
+            "TEXCOORD_0": 15
+          },
+          "mode": 4,
+          "material": 3,
+          "indices": 12,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 3,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_GoldenWheat_Growing_SoilTop.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 17,
+            "NORMAL": 18,
+            "TEXCOORD_0": 19
+          },
+          "mode": 4,
+          "material": 4,
+          "indices": 16,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 4,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_GoldenWheat_Ready_PlantGreen.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 21,
+            "NORMAL": 22,
+            "TEXCOORD_0": 23
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 20,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 5,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_GoldenWheat_Ready_PlantGreenDark.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 25,
+            "NORMAL": 26,
+            "TEXCOORD_0": 27
+          },
+          "mode": 4,
+          "material": 1,
+          "indices": 24,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 6,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_GoldenWheat_Ready_SoilTile.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 29,
+            "NORMAL": 30,
+            "TEXCOORD_0": 31
+          },
+          "mode": 4,
+          "material": 3,
+          "indices": 28,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 7,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_GoldenWheat_Ready_SoilTop.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 33,
+            "NORMAL": 34,
+            "TEXCOORD_0": 35
+          },
+          "mode": 4,
+          "material": 4,
+          "indices": 32,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 8,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_GoldenWheat_Ready_WheatGold.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 37,
+            "NORMAL": 38,
+            "TEXCOORD_0": 39
+          },
+          "mode": 4,
+          "material": 5,
+          "indices": 36,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 9,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_GoldenWheat_Seeded_SoilTile.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 41,
+            "NORMAL": 42,
+            "TEXCOORD_0": 43
+          },
+          "mode": 4,
+          "material": 3,
+          "indices": 40,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 10,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_GoldenWheat_Seeded_SoilTop.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 45,
+            "NORMAL": 46,
+            "TEXCOORD_0": 47
+          },
+          "mode": 4,
+          "material": 4,
+          "indices": 44,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 11,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_GoldenWheat_Seeded_WheatGold.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 49,
+            "NORMAL": 50,
+            "TEXCOORD_0": 51
+          },
+          "mode": 4,
+          "material": 5,
+          "indices": 48,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 12,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_GoldenWheat_Sprout_PlantGreen.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 53,
+            "NORMAL": 54,
+            "TEXCOORD_0": 55
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 52,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 13,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_GoldenWheat_Sprout_PlantGreenDark.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 57,
+            "NORMAL": 58,
+            "TEXCOORD_0": 59
+          },
+          "mode": 4,
+          "material": 1,
+          "indices": 56,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 14,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_GoldenWheat_Sprout_SoilTile.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 61,
+            "NORMAL": 62,
+            "TEXCOORD_0": 63
+          },
+          "mode": 4,
+          "material": 3,
+          "indices": 60,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 15,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Crop_GoldenWheat_Sprout_SoilTop.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 65,
+            "NORMAL": 66,
+            "TEXCOORD_0": 67
+          },
+          "mode": 4,
+          "material": 4,
+          "indices": 64,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 16,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "CK_Crop_GoldenWheat_Growing_PlantGreen.001",
+      "translation": [
+        0.8000030517578125,
+        0,
+        0.015960693359375
+      ],
+      "mesh": 0
+    },
+    {
+      "name": "CK_Crop_GoldenWheat_Growing_PlantGreenDark.001",
+      "translation": [
+        0.8000030517578125,
+        0,
+        0.015960693359375
+      ],
+      "mesh": 1
+    },
+    {
+      "name": "CK_Crop_GoldenWheat_Growing_PlantGreenLight.001",
+      "translation": [
+        0.8000030517578125,
+        0,
+        0.015960693359375
+      ],
+      "mesh": 2
+    },
+    {
+      "name": "CK_Crop_GoldenWheat_Growing_SoilTile.001",
+      "translation": [
+        0.8000030517578125,
+        0,
+        0.015960693359375
+      ],
+      "mesh": 3
+    },
+    {
+      "name": "CK_Crop_GoldenWheat_Growing_SoilTop.001",
+      "translation": [
+        0.8000030517578125,
+        0,
+        0.015960693359375
+      ],
+      "mesh": 4
+    },
+    {
+      "name": "CK_Crop_GoldenWheat_Ready_PlantGreen.001",
+      "translation": [
+        2.399993896484375,
+        0,
+        0.015960693359375
+      ],
+      "mesh": 5
+    },
+    {
+      "name": "CK_Crop_GoldenWheat_Ready_PlantGreenDark.001",
+      "translation": [
+        2.399993896484375,
+        0,
+        0.015960693359375
+      ],
+      "mesh": 6
+    },
+    {
+      "name": "CK_Crop_GoldenWheat_Ready_SoilTile.001",
+      "translation": [
+        2.399993896484375,
+        0,
+        0.015960693359375
+      ],
+      "mesh": 7
+    },
+    {
+      "name": "CK_Crop_GoldenWheat_Ready_SoilTop.001",
+      "translation": [
+        2.399993896484375,
+        0,
+        0.015960693359375
+      ],
+      "mesh": 8
+    },
+    {
+      "name": "CK_Crop_GoldenWheat_Ready_WheatGold.001",
+      "translation": [
+        2.399993896484375,
+        0,
+        0.015960693359375
+      ],
+      "mesh": 9
+    },
+    {
+      "name": "CK_Crop_GoldenWheat_Seeded_SoilTile.001",
+      "translation": [
+        -2.399993896484375,
+        0,
+        0.015960693359375
+      ],
+      "mesh": 10
+    },
+    {
+      "name": "CK_Crop_GoldenWheat_Seeded_SoilTop.001",
+      "translation": [
+        -2.399993896484375,
+        0,
+        0.015960693359375
+      ],
+      "mesh": 11
+    },
+    {
+      "name": "CK_Crop_GoldenWheat_Seeded_WheatGold.001",
+      "translation": [
+        -2.399993896484375,
+        0,
+        0.015960693359375
+      ],
+      "mesh": 12
+    },
+    {
+      "name": "CK_Crop_GoldenWheat_Sprout_PlantGreen.001",
+      "translation": [
+        -0.8000030517578125,
+        0,
+        0.015960693359375
+      ],
+      "mesh": 13
+    },
+    {
+      "name": "CK_Crop_GoldenWheat_Sprout_PlantGreenDark.001",
+      "translation": [
+        -0.8000030517578125,
+        0,
+        0.015960693359375
+      ],
+      "mesh": 14
+    },
+    {
+      "name": "CK_Crop_GoldenWheat_Sprout_SoilTile.001",
+      "translation": [
+        -0.8000030517578125,
+        0,
+        0.015960693359375
+      ],
+      "mesh": 15
+    },
+    {
+      "name": "CK_Crop_GoldenWheat_Sprout_SoilTop.001",
+      "translation": [
+        -0.8000030517578125,
+        0,
+        0.015960693359375
+      ],
+      "mesh": 16
+    }
+  ],
+  "scenes": [
+    {
+      "name": "lineup",
+      "nodes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "KHR_draco_mesh_compression"
+  ],
+  "extensionsRequired": [
+    "KHR_draco_mesh_compression"
+  ]
+}

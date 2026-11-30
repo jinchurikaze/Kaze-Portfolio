@@ -1,0 +1,747 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 432
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 244,
+      "max": [
+        0.4227975308895111,
+        0.513074517250061,
+        0.31629300117492676
+      ],
+      "min": [
+        -0.4227975308895111,
+        0.12938913702964783,
+        -0.26778534054756165
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 244
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 244
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 2160
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 834,
+      "max": [
+        0.33912500739097595,
+        0.3158445358276367,
+        0.27231574058532715
+      ],
+      "min": [
+        -0.33912500739097595,
+        0.10999999940395355,
+        -0.2623157501220703
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 834
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 834
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 864
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 194,
+      "max": [
+        0.5600000023841858,
+        0.10000000149011612,
+        0.5600000023841858
+      ],
+      "min": [
+        -0.5600000023841858,
+        0,
+        -0.5600000023841858
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 194
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 194
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1200
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 408,
+      "max": [
+        0.04699999839067459,
+        0.2097499966621399,
+        0.017000004649162292
+      ],
+      "min": [
+        -0.24700000882148743,
+        0.04699999839067459,
+        -0.2770000100135803
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 408
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 408
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1200
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 396,
+      "max": [
+        0.34700000286102295,
+        0.2097499966621399,
+        0.2070000022649765
+      ],
+      "min": [
+        0.05300000309944153,
+        0.04699999839067459,
+        -0.08699999749660492
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 396
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 396
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1200
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 408,
+      "max": [
+        0.1469999998807907,
+        0.3740701675415039,
+        0.13723847270011902
+      ],
+      "min": [
+        -0.1469999998807907,
+        0.17080312967300415,
+        -0.1514284461736679
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 408
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 408
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1200
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 408,
+      "max": [
+        0.25699999928474426,
+        0.2097499966621399,
+        0.017000004649162292
+      ],
+      "min": [
+        -0.03700000047683716,
+        0.04699999839067459,
+        -0.2770000100135803
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 408
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 408
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1200
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 408,
+      "max": [
+        -0.05300000309944153,
+        0.2097499966621399,
+        0.22699999809265137
+      ],
+      "min": [
+        -0.34700000286102295,
+        0.04699999839067459,
+        -0.06700000166893005
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 408
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 408
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1200
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 406,
+      "max": [
+        0.1469999998807907,
+        0.2097499966621399,
+        0.28700000047683716
+      ],
+      "min": [
+        -0.1469999998807907,
+        0.04699999839067459,
+        -0.006999999284744263
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 406
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 406
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 1164
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1164,
+      "byteLength": 5058
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6222,
+      "byteLength": 1750
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 7972,
+      "byteLength": 2836
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 10808,
+      "byteLength": 2734
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 13542,
+      "byteLength": 2837
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 16379,
+      "byteLength": 2838
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 19217,
+      "byteLength": 2840
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 22057,
+      "byteLength": 2838
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "rainbowmacarons.bin",
+      "byteLength": 24895
+    }
+  ],
+  "materials": [
+    {
+      "name": "CK_Gold",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.9828262329101562,
+          0.6730490922927856,
+          0.1701383739709854,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_MilkCream",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          0.9386857151985168,
+          0.9215818643569946,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_Plate",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.9646862745285034,
+          0.8227857351303101,
+          0.7230551242828369,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_RbBlue",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.2746773064136505,
+          0.577580451965332,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_RbGreen",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.34191441535949707,
+          0.7681511640548706,
+          0.35153260827064514,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_RbOrange",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          0.5271151065826416,
+          0.1946178376674652,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_RbPurple",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.5647115111351013,
+          0.3324515223503113,
+          0.8879231214523315,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_RbRed",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          0.2746773064136505,
+          0.366252601146698,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_RbYellow",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          0.7758222222328186,
+          0.1946178376674652,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "CK_Recipe_StarlitRainbowMacarons_Gold",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 0,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Recipe_StarlitRainbowMacarons_MilkCream",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 5,
+            "NORMAL": 6,
+            "TEXCOORD_0": 7
+          },
+          "mode": 4,
+          "material": 1,
+          "indices": 4,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 1,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Recipe_StarlitRainbowMacarons_Plate",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 9,
+            "NORMAL": 10,
+            "TEXCOORD_0": 11
+          },
+          "mode": 4,
+          "material": 2,
+          "indices": 8,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 2,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Recipe_StarlitRainbowMacarons_RbBlue",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 13,
+            "NORMAL": 14,
+            "TEXCOORD_0": 15
+          },
+          "mode": 4,
+          "material": 3,
+          "indices": 12,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 3,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Recipe_StarlitRainbowMacarons_RbGreen",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 17,
+            "NORMAL": 18,
+            "TEXCOORD_0": 19
+          },
+          "mode": 4,
+          "material": 4,
+          "indices": 16,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 4,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Recipe_StarlitRainbowMacarons_RbOrange",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 21,
+            "NORMAL": 22,
+            "TEXCOORD_0": 23
+          },
+          "mode": 4,
+          "material": 5,
+          "indices": 20,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 5,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Recipe_StarlitRainbowMacarons_RbPurple",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 25,
+            "NORMAL": 26,
+            "TEXCOORD_0": 27
+          },
+          "mode": 4,
+          "material": 6,
+          "indices": 24,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 6,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Recipe_StarlitRainbowMacarons_RbRed",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 29,
+            "NORMAL": 30,
+            "TEXCOORD_0": 31
+          },
+          "mode": 4,
+          "material": 7,
+          "indices": 28,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 7,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Recipe_StarlitRainbowMacarons_RbYellow",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 33,
+            "NORMAL": 34,
+            "TEXCOORD_0": 35
+          },
+          "mode": 4,
+          "material": 8,
+          "indices": 32,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 8,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "CK_Recipe_StarlitRainbowMacarons_Gold",
+      "mesh": 0
+    },
+    {
+      "name": "CK_Recipe_StarlitRainbowMacarons_MilkCream",
+      "mesh": 1
+    },
+    {
+      "name": "CK_Recipe_StarlitRainbowMacarons_Plate",
+      "mesh": 2
+    },
+    {
+      "name": "CK_Recipe_StarlitRainbowMacarons_RbBlue",
+      "mesh": 3
+    },
+    {
+      "name": "CK_Recipe_StarlitRainbowMacarons_RbGreen",
+      "mesh": 4
+    },
+    {
+      "name": "CK_Recipe_StarlitRainbowMacarons_RbOrange",
+      "mesh": 5
+    },
+    {
+      "name": "CK_Recipe_StarlitRainbowMacarons_RbPurple",
+      "mesh": 6
+    },
+    {
+      "name": "CK_Recipe_StarlitRainbowMacarons_RbRed",
+      "mesh": 7
+    },
+    {
+      "name": "CK_Recipe_StarlitRainbowMacarons_RbYellow",
+      "mesh": 8
+    }
+  ],
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "KHR_draco_mesh_compression"
+  ],
+  "extensionsRequired": [
+    "KHR_draco_mesh_compression"
+  ]
+}

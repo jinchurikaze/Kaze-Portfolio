@@ -1,1 +1,1064 @@
-{"asset":{"generator":"glTF-Transform v4.5.1","version":"2.0"},"accessors":[{"type":"SCALAR","componentType":5123,"count":1572},{"type":"VEC3","componentType":5126,"count":448,"max":[0.7420983910560608,0.61014723777771,0.536003589630127],"min":[0.25777530670166016,0.31599998474121094,0.5180000066757202]},{"type":"VEC3","componentType":5126,"count":448},{"type":"VEC2","componentType":5126,"count":448},{"type":"SCALAR","componentType":5123,"count":1572},{"type":"VEC3","componentType":5126,"count":443,"max":[0.3934098482131958,2.8639891147613525,-0.4065089225769043],"min":[-0.39361512660980225,2.385999917984009,-0.4544999897480011]},{"type":"VEC3","componentType":5126,"count":443},{"type":"VEC2","componentType":5126,"count":443},{"type":"SCALAR","componentType":5123,"count":1560},{"type":"VEC3","componentType":5126,"count":502,"max":[0.8400000333786011,1.6149563789367676,0.20700335502624512],"min":[-0.6699999570846558,0.7799999713897705,-0.4414956569671631]},{"type":"VEC3","componentType":5126,"count":502},{"type":"VEC2","componentType":5126,"count":502},{"type":"SCALAR","componentType":5123,"count":2028},{"type":"VEC3","componentType":5126,"count":608,"max":[1.1499611139297485,2.931511402130127,0.4619288444519043],"min":[-1.149999976158142,0,-0.5879999399185181]},{"type":"VEC3","componentType":5126,"count":608},{"type":"VEC2","componentType":5126,"count":608},{"type":"SCALAR","componentType":5123,"count":1008},{"type":"VEC3","componentType":5126,"count":472,"max":[1.2899999618530273,2.3499999046325684,0.5420787334442139],"min":[-1.2899999618530273,0,-0.6080000400543213]},{"type":"VEC3","componentType":5126,"count":472},{"type":"VEC2","componentType":5126,"count":472},{"type":"SCALAR","componentType":5123,"count":132},{"type":"VEC3","componentType":5126,"count":80,"max":[1,1.445051908493042,-0.2379743754863739],"min":[-1,1.3949999809265137,-0.49799999594688416]},{"type":"VEC3","componentType":5126,"count":80},{"type":"VEC2","componentType":5126,"count":80},{"type":"SCALAR","componentType":5123,"count":684},{"type":"VEC3","componentType":5126,"count":274,"max":[0.502799928188324,1.5490119457244873,0.18900969624519348],"min":[-0.5899999737739563,0.9200000166893005,-0.4357999861240387]},{"type":"VEC3","componentType":5126,"count":274},{"type":"VEC2","componentType":5126,"count":274},{"type":"SCALAR","componentType":5123,"count":3408},{"type":"VEC3","componentType":5126,"count":1357,"max":[1.2510268688201904,2.6692795753479004,0.5269862413406372],"min":[-0.9384999871253967,0.2839999794960022,-0.47401612997055054]},{"type":"VEC3","componentType":5126,"count":1357},{"type":"VEC2","componentType":5126,"count":1357},{"type":"SCALAR","componentType":5123,"count":648},{"type":"VEC3","componentType":5126,"count":256,"max":[0.8027999997138977,1.5650150775909424,0.1839781105518341],"min":[-0.6600000262260437,0.8799999952316284,-0.4429999887943268]},{"type":"VEC3","componentType":5126,"count":256},{"type":"VEC2","componentType":5126,"count":256},{"type":"SCALAR","componentType":5123,"count":408},{"type":"VEC3","componentType":5126,"count":170,"max":[0.830016016960144,1.6549999713897705,0.03698286414146423],"min":[0.6944290995597839,0.7899999618530273,-0.4399999976158142]},{"type":"VEC3","componentType":5126,"count":170},{"type":"VEC2","componentType":5126,"count":170},{"type":"SCALAR","componentType":5123,"count":660},{"type":"VEC3","componentType":5126,"count":274,"max":[0.9699999690055847,1.3900330066680908,0.5019676685333252],"min":[-0.6899999976158142,0.11000001430511475,-0.24935385584831238]},{"type":"VEC3","componentType":5126,"count":274},{"type":"VEC2","componentType":5126,"count":274},{"type":"SCALAR","componentType":5123,"count":1488},{"type":"VEC3","componentType":5126,"count":728,"max":[0.9385000467300415,2.5300490856170654,0.37795430421829224],"min":[-1.2510000467300415,0.7899999618530273,-0.4740302562713623]},{"type":"VEC3","componentType":5126,"count":728},{"type":"VEC2","componentType":5126,"count":728},{"type":"SCALAR","componentType":5123,"count":408},{"type":"VEC3","componentType":5126,"count":134,"max":[1.2100000381469727,0.7800312042236328,0.5420434474945068],"min":[-1.2100000381469727,0.11000001430511475,-0.628000020980835]},{"type":"VEC3","componentType":5126,"count":134},{"type":"VEC2","componentType":5126,"count":134}],"bufferViews":[{"buffer":0,"byteOffset":0,"byteLength":3256},{"buffer":0,"byteOffset":3256,"byteLength":3252},{"buffer":0,"byteOffset":6508,"byteLength":3268},{"buffer":0,"byteOffset":9776,"byteLength":4053},{"buffer":0,"byteOffset":13829,"byteLength":2527},{"buffer":0,"byteOffset":16356,"byteLength":487},{"buffer":0,"byteOffset":16843,"byteLength":1470},{"buffer":0,"byteOffset":18313,"byteLength":7879},{"buffer":0,"byteOffset":26192,"byteLength":1581},{"buffer":0,"byteOffset":27773,"byteLength":1060},{"buffer":0,"byteOffset":28833,"byteLength":1877},{"buffer":0,"byteOffset":30710,"byteLength":3886},{"buffer":0,"byteOffset":34596,"byteLength":1100}],"buffers":[{"uri":"drinkstation.bin?v=2","byteLength":35696}],"materials":[{"name":"CK_CloudWhite","doubleSided":true,"pbrMetallicRoughness":{"baseColorFactor":[1,0.9828262329101562,0.9322768449783325,1],"roughnessFactor":0.75,"metallicFactor":0}},{"name":"CK_Cream","doubleSided":true,"pbrMetallicRoughness":{"baseColorFactor":[0.9573695659637451,0.8671355247497559,0.6800203323364258,1],"roughnessFactor":0.75,"metallicFactor":0}},{"name":"CK_Glass","alphaMode":"BLEND","doubleSided":true,"pbrMetallicRoughness":{"baseColorFactor":[0.5859729647636414,0.843369722366333,0.9406006932258606,0.30000001192092896],"roughnessFactor":0.75,"metallicFactor":0}},{"name":"CK_HoneyWood","doubleSided":true,"pbrMetallicRoughness":{"baseColorFactor":[0.6239603757858276,0.2541520893573761,0.06301001459360123,1],"roughnessFactor":0.800000011920929,"metallicFactor":0}},{"name":"CK_HoneyWoodDark","doubleSided":true,"pbrMetallicRoughness":{"baseColorFactor":[0.3915724754333496,0.13013647496700287,0.028426039963960648,1],"roughnessFactor":0.800000011920929,"metallicFactor":0}},{"name":"CK_HoneyWoodLight","doubleSided":true,"pbrMetallicRoughness":{"baseColorFactor":[0.7605245113372803,0.3915724754333496,0.12213877588510513,1],"roughnessFactor":0.800000011920929,"metallicFactor":0}},{"name":"CK_Lemon","doubleSided":true,"pbrMetallicRoughness":{"baseColorFactor":[0.9646862745285034,0.6938717365264893,0.07618538290262222,1],"roughnessFactor":0.6000000238418579,"metallicFactor":0}},{"name":"CK_Milk","doubleSided":true,"pbrMetallicRoughness":{"baseColorFactor":[0.9646862745285034,0.7230551242828369,0.68668532371521,1],"roughnessFactor":0.699999988079071,"metallicFactor":0}},{"name":"CK_PinkCream","doubleSided":true,"pbrMetallicRoughness":{"baseColorFactor":[0.9301108717918396,0.33716362714767456,0.4677838087081909,1],"roughnessFactor":0.6000000238418579,"metallicFactor":0}},{"name":"CK_Pistachio","doubleSided":true,"pbrMetallicRoughness":{"baseColorFactor":[0.3324515223503113,0.6239603757858276,0.2541520893573761,1],"roughnessFactor":0.699999988079071,"metallicFactor":0}},{"name":"CK_PotPink","doubleSided":true,"pbrMetallicRoughness":{"baseColorFactor":[0.8879231214523315,0.2788942754268646,0.34670406579971313,1],"roughnessFactor":0.6000000238418579,"metallicFactor":0}},{"name":"CK_Strawberry","doubleSided":true,"pbrMetallicRoughness":{"baseColorFactor":[0.8713670969009399,0.1946178376674652,0.32314321398735046,1],"roughnessFactor":0.699999988079071,"metallicFactor":0}},{"name":"CK_Vanilla","doubleSided":true,"pbrMetallicRoughness":{"baseColorFactor":[0.9215818643569946,0.7605245113372803,0.577580451965332,1],"roughnessFactor":0.699999988079071,"metallicFactor":0}}],"meshes":[{"name":"CK_DrinkStation_CloudWhite","primitives":[{"attributes":{"POSITION":1,"NORMAL":2,"TEXCOORD_0":3},"mode":4,"material":0,"indices":0,"extensions":{"KHR_draco_mesh_compression":{"bufferView":0,"attributes":{"POSITION":0,"NORMAL":1,"TEXCOORD_0":2}}}}]},{"name":"CK_DrinkStation_Cream","primitives":[{"attributes":{"POSITION":5,"NORMAL":6,"TEXCOORD_0":7},"mode":4,"material":1,"indices":4,"extensions":{"KHR_draco_mesh_compression":{"bufferView":1,"attributes":{"POSITION":0,"NORMAL":1,"TEXCOORD_0":2}}}}]},{"name":"CK_DrinkStation_Glass","primitives":[{"attributes":{"POSITION":9,"NORMAL":10,"TEXCOORD_0":11},"mode":4,"material":2,"indices":8,"extensions":{"KHR_draco_mesh_compression":{"bufferView":2,"attributes":{"POSITION":0,"NORMAL":1,"TEXCOORD_0":2}}}}]},{"name":"CK_DrinkStation_HoneyWood","primitives":[{"attributes":{"POSITION":13,"NORMAL":14,"TEXCOORD_0":15},"mode":4,"material":3,"indices":12,"extensions":{"KHR_draco_mesh_compression":{"bufferView":3,"attributes":{"POSITION":0,"NORMAL":1,"TEXCOORD_0":2}}}}]},{"name":"CK_DrinkStation_HoneyWoodDark","primitives":[{"attributes":{"POSITION":17,"NORMAL":18,"TEXCOORD_0":19},"mode":4,"material":4,"indices":16,"extensions":{"KHR_draco_mesh_compression":{"bufferView":4,"attributes":{"POSITION":0,"NORMAL":1,"TEXCOORD_0":2}}}}]},{"name":"CK_DrinkStation_HoneyWoodLight","primitives":[{"attributes":{"POSITION":21,"NORMAL":22,"TEXCOORD_0":23},"mode":4,"material":5,"indices":20,"extensions":{"KHR_draco_mesh_compression":{"bufferView":5,"attributes":{"POSITION":0,"NORMAL":1,"TEXCOORD_0":2}}}}]},{"name":"CK_DrinkStation_Lemon","primitives":[{"attributes":{"POSITION":25,"NORMAL":26,"TEXCOORD_0":27},"mode":4,"material":6,"indices":24,"extensions":{"KHR_draco_mesh_compression":{"bufferView":6,"attributes":{"POSITION":0,"NORMAL":1,"TEXCOORD_0":2}}}}]},{"name":"CK_DrinkStation_Milk","primitives":[{"attributes":{"POSITION":29,"NORMAL":30,"TEXCOORD_0":31},"mode":4,"material":7,"indices":28,"extensions":{"KHR_draco_mesh_compression":{"bufferView":7,"attributes":{"POSITION":0,"NORMAL":1,"TEXCOORD_0":2}}}}]},{"name":"CK_DrinkStation_PinkCream","primitives":[{"attributes":{"POSITION":33,"NORMAL":34,"TEXCOORD_0":35},"mode":4,"material":8,"indices":32,"extensions":{"KHR_draco_mesh_compression":{"bufferView":8,"attributes":{"POSITION":0,"NORMAL":1,"TEXCOORD_0":2}}}}]},{"name":"CK_DrinkStation_Pistachio","primitives":[{"attributes":{"POSITION":37,"NORMAL":38,"TEXCOORD_0":39},"mode":4,"material":9,"indices":36,"extensions":{"KHR_draco_mesh_compression":{"bufferView":9,"attributes":{"POSITION":0,"NORMAL":1,"TEXCOORD_0":2}}}}]},{"name":"CK_DrinkStation_PotPink","primitives":[{"attributes":{"POSITION":41,"NORMAL":42,"TEXCOORD_0":43},"mode":4,"material":10,"indices":40,"extensions":{"KHR_draco_mesh_compression":{"bufferView":10,"attributes":{"POSITION":0,"NORMAL":1,"TEXCOORD_0":2}}}}]},{"name":"CK_DrinkStation_Strawberry","primitives":[{"attributes":{"POSITION":45,"NORMAL":46,"TEXCOORD_0":47},"mode":4,"material":11,"indices":44,"extensions":{"KHR_draco_mesh_compression":{"bufferView":11,"attributes":{"POSITION":0,"NORMAL":1,"TEXCOORD_0":2}}}}]},{"name":"CK_DrinkStation_Vanilla","primitives":[{"attributes":{"POSITION":49,"NORMAL":50,"TEXCOORD_0":51},"mode":4,"material":12,"indices":48,"extensions":{"KHR_draco_mesh_compression":{"bufferView":12,"attributes":{"POSITION":0,"NORMAL":1,"TEXCOORD_0":2}}}}]}],"nodes":[{"name":"CK_DrinkStation_CloudWhite","mesh":0},{"name":"CK_DrinkStation_Cream","mesh":1},{"name":"CK_DrinkStation_Glass","mesh":2},{"name":"CK_DrinkStation_HoneyWood","mesh":3},{"name":"CK_DrinkStation_HoneyWoodDark","mesh":4},{"name":"CK_DrinkStation_HoneyWoodLight","mesh":5},{"name":"CK_DrinkStation_Lemon","mesh":6},{"name":"CK_DrinkStation_Milk","mesh":7},{"name":"CK_DrinkStation_PinkCream","mesh":8},{"name":"CK_DrinkStation_Pistachio","mesh":9},{"name":"CK_DrinkStation_PotPink","mesh":10},{"name":"CK_DrinkStation_Strawberry","mesh":11},{"name":"CK_DrinkStation_Vanilla","mesh":12}],"scenes":[{"name":"Scene","nodes":[0,1,2,3,4,5,6,7,8,9,10,11,12]}],"scene":0,"extensionsUsed":["KHR_draco_mesh_compression"],"extensionsRequired":["KHR_draco_mesh_compression"]}
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1572
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 448,
+      "max": [
+        0.7420983910560608,
+        0.61014723777771,
+        0.536003589630127
+      ],
+      "min": [
+        0.25777530670166016,
+        0.31599998474121094,
+        0.5180000066757202
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 448
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 448
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1572
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 443,
+      "max": [
+        0.3934098482131958,
+        2.8639891147613525,
+        -0.4065089225769043
+      ],
+      "min": [
+        -0.39361512660980225,
+        2.385999917984009,
+        -0.4544999897480011
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 443
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 443
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1560
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 502,
+      "max": [
+        0.8400000333786011,
+        1.6149563789367676,
+        0.20700335502624512
+      ],
+      "min": [
+        -0.6699999570846558,
+        0.7799999713897705,
+        -0.4414956569671631
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 502
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 502
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 2028
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 608,
+      "max": [
+        1.1499611139297485,
+        2.931511402130127,
+        0.4619288444519043
+      ],
+      "min": [
+        -1.149999976158142,
+        0,
+        -0.5879999399185181
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 608
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 608
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1008
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 472,
+      "max": [
+        1.2899999618530273,
+        2.3499999046325684,
+        0.5420787334442139
+      ],
+      "min": [
+        -1.2899999618530273,
+        0,
+        -0.6080000400543213
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 472
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 472
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 132
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 80,
+      "max": [
+        1,
+        1.445051908493042,
+        -0.2379743754863739
+      ],
+      "min": [
+        -1,
+        1.3949999809265137,
+        -0.49799999594688416
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 80
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 80
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 684
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 274,
+      "max": [
+        0.502799928188324,
+        1.5490119457244873,
+        0.18900969624519348
+      ],
+      "min": [
+        -0.5899999737739563,
+        0.9200000166893005,
+        -0.4357999861240387
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 274
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 274
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 3408
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 1357,
+      "max": [
+        1.2510268688201904,
+        2.6692795753479004,
+        0.5269862413406372
+      ],
+      "min": [
+        -0.9384999871253967,
+        0.2839999794960022,
+        -0.47401612997055054
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 1357
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 1357
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 648
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 256,
+      "max": [
+        0.8027999997138977,
+        1.5650150775909424,
+        0.1839781105518341
+      ],
+      "min": [
+        -0.6600000262260437,
+        0.8799999952316284,
+        -0.4429999887943268
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 256
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 256
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 408
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 170,
+      "max": [
+        0.830016016960144,
+        1.6549999713897705,
+        0.03698286414146423
+      ],
+      "min": [
+        0.6944290995597839,
+        0.7899999618530273,
+        -0.4399999976158142
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 170
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 170
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 660
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 274,
+      "max": [
+        0.9699999690055847,
+        1.3900330066680908,
+        0.5019676685333252
+      ],
+      "min": [
+        -0.6899999976158142,
+        0.11000001430511475,
+        -0.24935385584831238
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 274
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 274
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1488
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 728,
+      "max": [
+        0.9385000467300415,
+        2.5300490856170654,
+        0.37795430421829224
+      ],
+      "min": [
+        -1.2510000467300415,
+        0.7899999618530273,
+        -0.4740302562713623
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 728
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 728
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 408
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 134,
+      "max": [
+        1.2100000381469727,
+        0.7800312042236328,
+        0.5420434474945068
+      ],
+      "min": [
+        -1.2100000381469727,
+        0.11000001430511475,
+        -0.628000020980835
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 134
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 134
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 3256
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3256,
+      "byteLength": 3252
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6508,
+      "byteLength": 3268
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 9776,
+      "byteLength": 4053
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 13829,
+      "byteLength": 2527
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 16356,
+      "byteLength": 487
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 16843,
+      "byteLength": 1470
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 18313,
+      "byteLength": 7879
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 26192,
+      "byteLength": 1581
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 27773,
+      "byteLength": 1060
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 28833,
+      "byteLength": 1877
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 30710,
+      "byteLength": 3886
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 34596,
+      "byteLength": 1100
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "drinkstation.bin",
+      "byteLength": 35696
+    }
+  ],
+  "materials": [
+    {
+      "name": "CK_CloudWhite",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          0.9828262329101562,
+          0.9322768449783325,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_Cream",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.9573695659637451,
+          0.8671355247497559,
+          0.6800203323364258,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_Glass",
+      "alphaMode": "BLEND",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.5859729647636414,
+          0.843369722366333,
+          0.9406006932258606,
+          0.30000001192092896
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_HoneyWood",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.6239603757858276,
+          0.2541520893573761,
+          0.06301001459360123,
+          1
+        ],
+        "roughnessFactor": 0.800000011920929,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_HoneyWoodDark",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.3915724754333496,
+          0.13013647496700287,
+          0.028426039963960648,
+          1
+        ],
+        "roughnessFactor": 0.800000011920929,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_HoneyWoodLight",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.7605245113372803,
+          0.3915724754333496,
+          0.12213877588510513,
+          1
+        ],
+        "roughnessFactor": 0.800000011920929,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_Lemon",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.9646862745285034,
+          0.6938717365264893,
+          0.07618538290262222,
+          1
+        ],
+        "roughnessFactor": 0.6000000238418579,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_Milk",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.9646862745285034,
+          0.7230551242828369,
+          0.68668532371521,
+          1
+        ],
+        "roughnessFactor": 0.699999988079071,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_PinkCream",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.9301108717918396,
+          0.33716362714767456,
+          0.4677838087081909,
+          1
+        ],
+        "roughnessFactor": 0.6000000238418579,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_Pistachio",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.3324515223503113,
+          0.6239603757858276,
+          0.2541520893573761,
+          1
+        ],
+        "roughnessFactor": 0.699999988079071,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_PotPink",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.8879231214523315,
+          0.2788942754268646,
+          0.34670406579971313,
+          1
+        ],
+        "roughnessFactor": 0.6000000238418579,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_Strawberry",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.8713670969009399,
+          0.1946178376674652,
+          0.32314321398735046,
+          1
+        ],
+        "roughnessFactor": 0.699999988079071,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_Vanilla",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.9215818643569946,
+          0.7605245113372803,
+          0.577580451965332,
+          1
+        ],
+        "roughnessFactor": 0.699999988079071,
+        "metallicFactor": 0
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "CK_DrinkStation_CloudWhite",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 0,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_DrinkStation_Cream",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 5,
+            "NORMAL": 6,
+            "TEXCOORD_0": 7
+          },
+          "mode": 4,
+          "material": 1,
+          "indices": 4,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 1,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_DrinkStation_Glass",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 9,
+            "NORMAL": 10,
+            "TEXCOORD_0": 11
+          },
+          "mode": 4,
+          "material": 2,
+          "indices": 8,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 2,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_DrinkStation_HoneyWood",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 13,
+            "NORMAL": 14,
+            "TEXCOORD_0": 15
+          },
+          "mode": 4,
+          "material": 3,
+          "indices": 12,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 3,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_DrinkStation_HoneyWoodDark",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 17,
+            "NORMAL": 18,
+            "TEXCOORD_0": 19
+          },
+          "mode": 4,
+          "material": 4,
+          "indices": 16,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 4,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_DrinkStation_HoneyWoodLight",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 21,
+            "NORMAL": 22,
+            "TEXCOORD_0": 23
+          },
+          "mode": 4,
+          "material": 5,
+          "indices": 20,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 5,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_DrinkStation_Lemon",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 25,
+            "NORMAL": 26,
+            "TEXCOORD_0": 27
+          },
+          "mode": 4,
+          "material": 6,
+          "indices": 24,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 6,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_DrinkStation_Milk",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 29,
+            "NORMAL": 30,
+            "TEXCOORD_0": 31
+          },
+          "mode": 4,
+          "material": 7,
+          "indices": 28,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 7,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_DrinkStation_PinkCream",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 33,
+            "NORMAL": 34,
+            "TEXCOORD_0": 35
+          },
+          "mode": 4,
+          "material": 8,
+          "indices": 32,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 8,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_DrinkStation_Pistachio",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 37,
+            "NORMAL": 38,
+            "TEXCOORD_0": 39
+          },
+          "mode": 4,
+          "material": 9,
+          "indices": 36,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 9,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_DrinkStation_PotPink",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 41,
+            "NORMAL": 42,
+            "TEXCOORD_0": 43
+          },
+          "mode": 4,
+          "material": 10,
+          "indices": 40,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 10,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_DrinkStation_Strawberry",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 45,
+            "NORMAL": 46,
+            "TEXCOORD_0": 47
+          },
+          "mode": 4,
+          "material": 11,
+          "indices": 44,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 11,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_DrinkStation_Vanilla",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 49,
+            "NORMAL": 50,
+            "TEXCOORD_0": 51
+          },
+          "mode": 4,
+          "material": 12,
+          "indices": 48,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 12,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "CK_DrinkStation_CloudWhite",
+      "mesh": 0
+    },
+    {
+      "name": "CK_DrinkStation_Cream",
+      "mesh": 1
+    },
+    {
+      "name": "CK_DrinkStation_Glass",
+      "mesh": 2
+    },
+    {
+      "name": "CK_DrinkStation_HoneyWood",
+      "mesh": 3
+    },
+    {
+      "name": "CK_DrinkStation_HoneyWoodDark",
+      "mesh": 4
+    },
+    {
+      "name": "CK_DrinkStation_HoneyWoodLight",
+      "mesh": 5
+    },
+    {
+      "name": "CK_DrinkStation_Lemon",
+      "mesh": 6
+    },
+    {
+      "name": "CK_DrinkStation_Milk",
+      "mesh": 7
+    },
+    {
+      "name": "CK_DrinkStation_PinkCream",
+      "mesh": 8
+    },
+    {
+      "name": "CK_DrinkStation_Pistachio",
+      "mesh": 9
+    },
+    {
+      "name": "CK_DrinkStation_PotPink",
+      "mesh": 10
+    },
+    {
+      "name": "CK_DrinkStation_Strawberry",
+      "mesh": 11
+    },
+    {
+      "name": "CK_DrinkStation_Vanilla",
+      "mesh": 12
+    }
+  ],
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "KHR_draco_mesh_compression"
+  ],
+  "extensionsRequired": [
+    "KHR_draco_mesh_compression"
+  ]
+}

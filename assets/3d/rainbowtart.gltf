@@ -1,0 +1,1300 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 900
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 276,
+      "max": [
+        -0.05244717001914978,
+        0.37299999594688416,
+        0.20000001788139343
+      ],
+      "min": [
+        -0.24755284190177917,
+        0.2809999883174896,
+        -0.10000000149011612
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 276
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 276
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 324
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 180,
+      "max": [
+        -0.08002781867980957,
+        0.37549999356269836,
+        0.16698935627937317
+      ],
+      "min": [
+        -0.21997219324111938,
+        0.36649999022483826,
+        -0.07100000232458115
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 180
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 180
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1800
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 564,
+      "max": [
+        0.35755282640457153,
+        0.38199999928474426,
+        -0.09399999678134918
+      ],
+      "min": [
+        -0.35755282640457153,
+        0.26600000262260437,
+        -0.20600000023841858
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 564
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 564
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1728
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 538,
+      "max": [
+        0.4545750021934509,
+        0.2719999849796295,
+        0.4545750021934509
+      ],
+      "min": [
+        -0.4545750021934509,
+        0.04699999839067459,
+        -0.4545750021934509
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 538
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 538
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 600
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 124,
+      "max": [
+        0.13031165301799774,
+        0.35431569814682007,
+        -0.061284974217414856
+      ],
+      "min": [
+        -0.10535061359405518,
+        0.30968427658081055,
+        -0.18219110369682312
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 124
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 124
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 420
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 420,
+      "max": [
+        0.10804982483386993,
+        0.4419091045856476,
+        0.06965342164039612
+      ],
+      "min": [
+        -0.09708350896835327,
+        0.3330000042915344,
+        -0.10422153770923615
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 420
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 420
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1866
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 635,
+      "max": [
+        0.40424999594688416,
+        0.3799999952316284,
+        0.3718814551830292
+      ],
+      "min": [
+        -0.40424999594688416,
+        0.2120000123977661,
+        -0.3718814551830292
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 635
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 635
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 864
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 194,
+      "max": [
+        0.5600000023841858,
+        0.10000000149011612,
+        0.5600000023841858
+      ],
+      "min": [
+        -0.5600000023841858,
+        0,
+        -0.5600000023841858
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 194
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 194
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 4608
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 1674,
+      "max": [
+        0.241042822599411,
+        0.40299999713897705,
+        0.0811590924859047
+      ],
+      "min": [
+        0.07615005970001221,
+        0.2775999903678894,
+        -0.151047945022583
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 1674
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 1674
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 420
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 158,
+      "max": [
+        0.16359999775886536,
+        0.48559999465942383,
+        -0.1290767639875412
+      ],
+      "min": [
+        -0.16359999775886536,
+        0.32199999690055847,
+        -0.17092326283454895
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 158
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 158
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 420
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 160,
+      "max": [
+        0.20319999754428864,
+        0.5252000093460083,
+        -0.1290767639875412
+      ],
+      "min": [
+        -0.20319999754428864,
+        0.32199999690055847,
+        -0.17092326283454895
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 160
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 160
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 420
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 160,
+      "max": [
+        0.2824000120162964,
+        0.6044000387191772,
+        -0.1290767639875412
+      ],
+      "min": [
+        -0.2824000120162964,
+        0.32199999690055847,
+        -0.17092326283454895
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 160
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 160
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 420
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 158,
+      "max": [
+        0.12399999797344208,
+        0.44599997997283936,
+        -0.1290767639875412
+      ],
+      "min": [
+        -0.12399999797344208,
+        0.32199999690055847,
+        -0.17092326283454895
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 158
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 158
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 420
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 160,
+      "max": [
+        0.32200002670288086,
+        0.6440000534057617,
+        -0.1290767639875412
+      ],
+      "min": [
+        -0.32200002670288086,
+        0.32199999690055847,
+        -0.17092327773571014
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 160
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 160
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 420
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 158,
+      "max": [
+        0.24279999732971191,
+        0.5648000240325928,
+        -0.1290767639875412
+      ],
+      "min": [
+        -0.24279999732971191,
+        0.32199999690055847,
+        -0.17092326283454895
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 158
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 158
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 432
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 127,
+      "max": [
+        0.10000000149011612,
+        0.5069999694824219,
+        0.10000000149011612
+      ],
+      "min": [
+        -0.10000000149011612,
+        0.2919999957084656,
+        -0.10000000149011612
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 127
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 127
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 2017
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2017,
+      "byteLength": 1003
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3020,
+      "byteLength": 3502
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6522,
+      "byteLength": 3618
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 10140,
+      "byteLength": 1263
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 11403,
+      "byteLength": 1432
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 12835,
+      "byteLength": 4116
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 16951,
+      "byteLength": 1750
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 18701,
+      "byteLength": 7527
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 26228,
+      "byteLength": 1060
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 27288,
+      "byteLength": 1061
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 28349,
+      "byteLength": 1057
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 29406,
+      "byteLength": 1062
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 30468,
+      "byteLength": 1051
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 31519,
+      "byteLength": 1043
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 32562,
+      "byteLength": 1094
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "rainbowtart.bin",
+      "byteLength": 33656
+    }
+  ],
+  "materials": [
+    {
+      "name": "CK_Blueberry",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.2015562504529953,
+          0.22322796285152435,
+          0.7681511640548706,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_BlueberryDeep",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.14995978772640228,
+          0.10461648553609848,
+          0.577580451965332,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_CloudWhite",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          0.9828262329101562,
+          0.9322768449783325,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_Crust",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.6800203323364258,
+          0.3111805021762848,
+          0.10114516317844391,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_Leaf",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.1801442950963974,
+          0.517401397228241,
+          0.2508402466773987,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_Milk",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.9646862745285034,
+          0.7230551242828369,
+          0.68668532371521,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_MilkCream",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          0.9386857151985168,
+          0.9215818643569946,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_Plate",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.9646862745285034,
+          0.8227857351303101,
+          0.7230551242828369,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_Raspberry",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.7605245113372803,
+          0.052860647439956665,
+          0.1441284716129303,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_RbBlue",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.2746773064136505,
+          0.577580451965332,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_RbGreen",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.34191441535949707,
+          0.7681511640548706,
+          0.35153260827064514,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_RbOrange",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          0.5271151065826416,
+          0.1946178376674652,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_RbPurple",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.5647115111351013,
+          0.3324515223503113,
+          0.8879231214523315,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_RbRed",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          0.2746773064136505,
+          0.366252601146698,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_RbYellow",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1,
+          0.7758222222328186,
+          0.1946178376674652,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "CK_StrawberryRed",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.8069522380828857,
+          0.052860647439956665,
+          0.07618538290262222,
+          1
+        ],
+        "roughnessFactor": 0.75,
+        "metallicFactor": 0
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "CK_Recipe_RainbowBerryTart_Blueberry",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 0,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Recipe_RainbowBerryTart_BlueberryDeep",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 5,
+            "NORMAL": 6,
+            "TEXCOORD_0": 7
+          },
+          "mode": 4,
+          "material": 1,
+          "indices": 4,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 1,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Recipe_RainbowBerryTart_CloudWhite",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 9,
+            "NORMAL": 10,
+            "TEXCOORD_0": 11
+          },
+          "mode": 4,
+          "material": 2,
+          "indices": 8,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 2,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Recipe_RainbowBerryTart_Crust",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 13,
+            "NORMAL": 14,
+            "TEXCOORD_0": 15
+          },
+          "mode": 4,
+          "material": 3,
+          "indices": 12,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 3,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Recipe_RainbowBerryTart_Leaf",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 17,
+            "NORMAL": 18,
+            "TEXCOORD_0": 19
+          },
+          "mode": 4,
+          "material": 4,
+          "indices": 16,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 4,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Recipe_RainbowBerryTart_Milk",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 21,
+            "NORMAL": 22,
+            "TEXCOORD_0": 23
+          },
+          "mode": 4,
+          "material": 5,
+          "indices": 20,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 5,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Recipe_RainbowBerryTart_MilkCream",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 25,
+            "NORMAL": 26,
+            "TEXCOORD_0": 27
+          },
+          "mode": 4,
+          "material": 6,
+          "indices": 24,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 6,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Recipe_RainbowBerryTart_Plate",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 29,
+            "NORMAL": 30,
+            "TEXCOORD_0": 31
+          },
+          "mode": 4,
+          "material": 7,
+          "indices": 28,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 7,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Recipe_RainbowBerryTart_Raspberry",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 33,
+            "NORMAL": 34,
+            "TEXCOORD_0": 35
+          },
+          "mode": 4,
+          "material": 8,
+          "indices": 32,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 8,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Recipe_RainbowBerryTart_RbBlue",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 37,
+            "NORMAL": 38,
+            "TEXCOORD_0": 39
+          },
+          "mode": 4,
+          "material": 9,
+          "indices": 36,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 9,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Recipe_RainbowBerryTart_RbGreen",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 41,
+            "NORMAL": 42,
+            "TEXCOORD_0": 43
+          },
+          "mode": 4,
+          "material": 10,
+          "indices": 40,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 10,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Recipe_RainbowBerryTart_RbOrange",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 45,
+            "NORMAL": 46,
+            "TEXCOORD_0": 47
+          },
+          "mode": 4,
+          "material": 11,
+          "indices": 44,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 11,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Recipe_RainbowBerryTart_RbPurple",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 49,
+            "NORMAL": 50,
+            "TEXCOORD_0": 51
+          },
+          "mode": 4,
+          "material": 12,
+          "indices": 48,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 12,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Recipe_RainbowBerryTart_RbRed",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 53,
+            "NORMAL": 54,
+            "TEXCOORD_0": 55
+          },
+          "mode": 4,
+          "material": 13,
+          "indices": 52,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 13,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Recipe_RainbowBerryTart_RbYellow",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 57,
+            "NORMAL": 58,
+            "TEXCOORD_0": 59
+          },
+          "mode": 4,
+          "material": 14,
+          "indices": 56,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 14,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "CK_Recipe_RainbowBerryTart_StrawberryRed",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 61,
+            "NORMAL": 62,
+            "TEXCOORD_0": 63
+          },
+          "mode": 4,
+          "material": 15,
+          "indices": 60,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 15,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "CK_Recipe_RainbowBerryTart_Blueberry",
+      "mesh": 0
+    },
+    {
+      "name": "CK_Recipe_RainbowBerryTart_BlueberryDeep",
+      "mesh": 1
+    },
+    {
+      "name": "CK_Recipe_RainbowBerryTart_CloudWhite",
+      "mesh": 2
+    },
+    {
+      "name": "CK_Recipe_RainbowBerryTart_Crust",
+      "mesh": 3
+    },
+    {
+      "name": "CK_Recipe_RainbowBerryTart_Leaf",
+      "mesh": 4
+    },
+    {
+      "name": "CK_Recipe_RainbowBerryTart_Milk",
+      "mesh": 5
+    },
+    {
+      "name": "CK_Recipe_RainbowBerryTart_MilkCream",
+      "mesh": 6
+    },
+    {
+      "name": "CK_Recipe_RainbowBerryTart_Plate",
+      "mesh": 7
+    },
+    {
+      "name": "CK_Recipe_RainbowBerryTart_Raspberry",
+      "mesh": 8
+    },
+    {
+      "name": "CK_Recipe_RainbowBerryTart_RbBlue",
+      "mesh": 9
+    },
+    {
+      "name": "CK_Recipe_RainbowBerryTart_RbGreen",
+      "mesh": 10
+    },
+    {
+      "name": "CK_Recipe_RainbowBerryTart_RbOrange",
+      "mesh": 11
+    },
+    {
+      "name": "CK_Recipe_RainbowBerryTart_RbPurple",
+      "mesh": 12
+    },
+    {
+      "name": "CK_Recipe_RainbowBerryTart_RbRed",
+      "mesh": 13
+    },
+    {
+      "name": "CK_Recipe_RainbowBerryTart_RbYellow",
+      "mesh": 14
+    },
+    {
+      "name": "CK_Recipe_RainbowBerryTart_StrawberryRed",
+      "mesh": 15
+    }
+  ],
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "KHR_draco_mesh_compression"
+  ],
+  "extensionsRequired": [
+    "KHR_draco_mesh_compression"
+  ]
+}
