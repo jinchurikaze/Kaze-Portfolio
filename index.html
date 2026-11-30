@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kaze — 3D models for Roblox games</title>
-<meta name="description" content="Game-ready 3D models for Roblox developers: characters, props and builds made in Blender for Cloud Kitchen, Gasolinahan, custom avatars and a low-poly home kit. Every model in 360°.">
+<meta name="description" content="Game-ready 3D models for Roblox developers: characters, props and builds made in Blender for Cloud Kitchen, Gasolinahan, custom avatars, a low-poly home kit and a Japanese garden set. Every model in 360°.">
 <meta property="og:title" content="Kaze — 3D models for Roblox games">
-<meta property="og:description" content="46 Blender-made Roblox models in 360°, 20 of them shipped in Cloud Kitchen.">
+<meta property="og:description" content="48 Blender-made Roblox models in 360°, 20 of them shipped in Cloud Kitchen.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#16181D">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2316181D'/%3E%3Cpath d='M16 5 26 11 16 16 6 11Z' fill='%23FF7A45'/%3E%3Cpath d='M6 11 16 16 16 27Z' fill='%23C9430F'/%3E%3Cpath d='M26 11 16 16 16 27Z' fill='%23E8501A'/%3E%3C/svg%3E">
@@ -119,8 +119,8 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;paddin
 <div class="hero-copy enter">
 <p class="eyebrow">BLENDER → ROBLOX STUDIO · OPEN FOR COMMISSIONS</p>
 <h1 id="hero-h">Game-ready <span>3D models</span> for Roblox developers.</h1>
-<p class="lede">Characters, props and builds modelled in Blender for Cloud Kitchen, Gasolinahan and custom avatars — imported as MeshParts that hold up in-game.</p>
-<p class="fact">46 models across 4 projects · 20 shipped in Cloud Kitchen</p>
+<p class="lede">Characters, props and builds modelled in Blender for Cloud Kitchen, Gasolinahan, custom avatars and a Japanese garden set — imported as MeshParts that hold up in-game.</p>
+<p class="fact">48 models across 5 projects · 20 shipped in Cloud Kitchen</p>
 <div class="row">
 <a href="#work" class="btn btn-fill">Browse the models</a>
 <a href="#contact" class="btn btn-line">Commission a model</a>
@@ -186,7 +186,7 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;paddin
                "three/addons/": "./assets/vendor/three/addons/" } }
 </script>
 <script type="module">
-const CK = ' · Cloud Kitchen', HK = ' · Low-Poly Home Kit';
+const CK = ' · Cloud Kitchen', HK = ' · Low-Poly Home Kit', JP = ' · Japanese Garden';
 const M = (key, name, role, cat) => ({ key, name, role, cat });
 const MODELS = [
   M('merchant','Potion Merchant','Shop NPC'+CK,'Characters'), M('custbee','Bee Customer','Customer NPC'+CK,'Characters'),
@@ -214,7 +214,8 @@ const MODELS = [
   M('hknightstand','Nightstand','Bedroom furniture'+HK,'HK Bedroom'),
   M('hkvanity','Vanity','Bathroom fixture'+HK,'HK Bathroom'), M('hkmirror','Mirror & Sconces','Bathroom fixture'+HK,'HK Bathroom'),
   M('hktoilet','Toilet','Bathroom fixture'+HK,'HK Bathroom'), M('hkshower','Shower','Bathroom fixture'+HK,'HK Bathroom'),
-  M('hklaundry','Laundry Nook','Bathroom fixture'+HK,'HK Bathroom')
+  M('hklaundry','Laundry Nook','Bathroom fixture'+HK,'HK Bathroom'),
+  M('maplehouse','Maple Townhouse','Building · 14k tris'+JP,'JP Buildings'), M('teahouse','Garden Teahouse','Scene · 6k tris'+JP,'JP Buildings')
 ];
 const OPENABLE = ['livingroom','hkkitchen','hkbedroom','hkbathroom','hkmediaconsole','hkcounter','hkcabinets','hkstove','hkfridge','hkwardrobe','hknightstand','hkvanity','hktoilet','hkshower'];
 const CHAPTERS = [
@@ -226,7 +227,10 @@ const CHAPTERS = [
     groups:['Gasolinahan','Custom avatars'] },
   { id:'hk', n:'03 — LOW-POLY HOME KIT', title:'Low-Poly Home Kit', first:'livingroom', rev:false,
     blurb:'A modular furniture kit sized against the R15 scale reference: four furnished rooms, plus every main piece of furniture on its own.',
-    groups:['HK Rooms','HK Living room','HK Kitchen','HK Bedroom','HK Bathroom'] }
+    groups:['HK Rooms','HK Living room','HK Kitchen','HK Bedroom','HK Bathroom'] },
+  { id:'jp', n:'04 — JAPANESE GARDEN', title:'Japanese Garden', first:'teahouse', rev:true,
+    blurb:'Two Roblox-ready builds with fully baked textures: a two-storey machiya townhouse optimised from a 203k-triangle source to 14k, and a garden teahouse with raked gravel and stepping stones built to a 15k budget.',
+    groups:['JP Buildings'] }
 ];
 const byKey = Object.fromEntries(MODELS.map(m => [m.key, m]));
 const esc = s => s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
@@ -247,7 +251,7 @@ document.getElementById('panel-viewer').innerHTML = CHAPTERS.map(c => `
   <div class="ch-text">
     <div><span class="ch-n">${c.n}</span><h3>${esc(c.title)}</h3><p>${esc(c.blurb)}</p></div>
     <div class="groups">${c.groups.map(g => `
-      <div><div class="glabel">${esc(g.replace(/^HK /,'').toUpperCase())}</div>
+      <div><div class="glabel">${esc(g.replace(/^(HK|JP) /,'').toUpperCase())}</div>
       ${MODELS.filter(m => m.cat === g).map(m => `<button class="pick" data-ch="${c.id}" data-key="${m.key}" aria-pressed="false">${esc(m.name)}</button>`).join('')}
       </div>`).join('')}
     </div>
