@@ -239,7 +239,8 @@ const CHAPTERS = [
 ];
 const byKey = Object.fromEntries(MODELS.map(m => [m.key, m]));
 const esc = s => s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
-const src = (key, open) => `assets/tt/${key}${open ? '-open' : ''}.webp`;
+const V = '?v=20261130'; // bump when a model or turntable changes (assets are cached for a week)
+const src = (key, open) => `assets/tt/${key}${open ? '-open' : ''}.webp${V}`;
 const posOf = f => `${(f / 23 * 100).toFixed(3)}% 0`;
 const PLAY = '<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg>';
 const PAUSE = '<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5h3v11H3zM8 1.5h3v11H8z" fill="currentColor"/></svg>';
@@ -376,7 +377,7 @@ async function startThree() {
   const draco = new DRACOLoader().setDecoderPath('assets/vendor/three/addons/libs/draco/gltf/');
   const loader = new GLTFLoader().setDRACOLoader(draco);
   const cache = {};
-  const getModel = key => cache[key] || (cache[key] = loader.loadAsync(`assets/3d/${key}.gltf`).then(g => g.scene));
+  const getModel = key => cache[key] || (cache[key] = loader.loadAsync(`assets/3d/${key}.gltf${V}`).then(g => g.scene));
   const ease = t => t < .5 ? 2*t*t : 1 - Math.pow(-2*t + 2, 2) / 2;
   const S = {};
 
