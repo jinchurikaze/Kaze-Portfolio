@@ -67,34 +67,41 @@ nav a{text-decoration:none}nav a:hover{color:var(--accent)}
 .chip:hover{color:var(--ink)}
 .chip sup{font:11px var(--mono);margin-left:3px;vertical-align:super}
 .chip[aria-pressed="true"]{color:var(--ink);text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:6px}
-.work{display:grid;grid-template-columns:minmax(320px,420px) minmax(0,1fr);gap:48px;align-items:start}
-.viewer{position:sticky;top:20px}
-.stage{position:relative;aspect-ratio:1/1;max-height:calc(100vh - 200px);width:100%;background:var(--tile);cursor:grab;touch-action:pan-y;user-select:none}
+dialog#viewer{border:0;padding:0;margin:0;width:100vw;height:100vh;max-width:none;max-height:none;background:var(--paper);color:var(--ink)}
+dialog#viewer::backdrop{background:rgba(26,24,20,.5)}
+dialog#viewer[open]{animation:fade .25s ease}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.vwrap{display:grid;grid-template-columns:minmax(0,1fr) 380px;height:100%}
+.stage{position:relative;height:100%;min-height:0;container-type:size;background:var(--tile);cursor:grab;touch-action:none;user-select:none}
 .stage:active{cursor:grabbing}
-.spr{position:absolute;inset:8%;background-repeat:no-repeat;background-size:2400% 100%;background-position:13.043% 0;pointer-events:none}
+.spr{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(80cqw,80cqh);aspect-ratio:1;background-repeat:no-repeat;background-size:2400% 100%;background-position:13.043% 0;pointer-events:none}
 .stage canvas{position:absolute;inset:0;width:100%!important;height:100%!important;opacity:0;transition:opacity .4s ease;display:block}
 .stage.ready canvas{opacity:1}.stage.ready .spr{opacity:0;transition:opacity .4s ease}
-.hint{position:absolute;left:14px;top:12px;pointer-events:none}
-.loading{position:absolute;right:14px;top:12px;opacity:0;transition:opacity .2s;pointer-events:none}
+.hint{position:absolute;left:20px;top:18px;pointer-events:none}
+.loading{position:absolute;right:20px;top:18px;opacity:0;transition:opacity .2s;pointer-events:none}
 .stage.busy .loading{opacity:1}.no3d .loading{display:none}
-.vcap{border-bottom:1px solid var(--ink);padding:14px 0 16px}
-.vcap .mono{display:block}
-.vcap h3{font-size:36px;line-height:1.05;margin:4px 0 4px}
-.vrow{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:14px}
-.ctrls{display:flex;gap:6px}
+.vside{display:flex;flex-direction:column;padding:28px 32px;border-left:1px solid var(--ink);overflow:auto}
+.vtop{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--ink);padding-bottom:14px}
+.vside h3{font-size:56px;line-height:.95;margin:28px 0 28px}
+.vmeta{margin:0 0 24px;border-top:1px solid var(--rule)}
+.vmeta div{display:grid;grid-template-columns:90px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--rule)}
+.vmeta dt{padding-top:3px}.vmeta dd{margin:0;font-size:16px}
+.vnav{display:flex;align-items:center;gap:6px;margin-top:auto;padding-top:24px}
+.vnav .mono{margin-left:10px}
+.vtip{margin:16px 0 0}
 .ibtn{width:40px;height:40px;border:1px solid var(--ink);background:transparent;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:background .15s ease,color .15s ease}
 .ibtn:hover{background:var(--ink);color:var(--paper)}
-.tbtn{height:40px;padding:0 14px;border:1px solid var(--accent);background:transparent;color:var(--accent);cursor:pointer;font:500 14px var(--sans)}
+.tbtn{align-self:flex-start;height:40px;padding:0 16px;border:1px solid var(--accent);background:transparent;color:var(--accent);cursor:pointer;font:500 14px var(--sans)}
 .tbtn[aria-pressed="true"]{background:var(--accent);color:var(--paper)}
 .list-count{margin:0 0 16px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:28px 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:36px 22px}
 .card{display:block;width:100%;text-align:left;background:none;border:0;padding:0;cursor:pointer}
 .card .sq{position:relative;aspect-ratio:1;background:var(--tile);outline:1px solid transparent;transition:outline-color .15s ease}
 .card img{position:absolute;inset:8%;width:84%;height:84%;object-fit:contain;transition:transform .3s ease}
 .card:hover img{transform:scale(1.05)}
-.card[aria-pressed="true"] .sq{outline:2px solid var(--accent);outline-offset:3px}
+.card:hover b{color:var(--accent)}
 .card .no{display:block;margin-top:10px}
-.card b{display:block;font-family:var(--serif);font-weight:400;font-size:21px;line-height:1.1;margin-top:2px}
+.card b{display:block;font-family:var(--serif);font-weight:400;font-size:23px;transition:color .15s ease;line-height:1.1;margin-top:2px}
 
 /* projects */
 #projects{padding-bottom:112px}
@@ -130,9 +137,11 @@ footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;paddin
 
 @media (max-width:1000px){
   .hero{grid-template-columns:1fr;gap:40px;padding-bottom:72px}
-  .work{grid-template-columns:1fr}
-  .viewer{position:relative;top:0;max-width:520px}
-  .stage{max-height:none;aspect-ratio:4/3}
+  .vwrap{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto}
+  .vside{border-left:0;border-top:1px solid var(--ink);padding:18px 20px 20px}
+  .vside h3{font-size:36px;margin:14px 0 14px}
+  .vmeta{margin-bottom:12px}.vmeta div{padding:8px 0}
+  .vtip{display:none}.vnav{padding-top:14px}
   .shead,.about{grid-template-columns:1fr}
   .shead .mono{display:none}
   .tools{grid-column:1;grid-row:auto}
@@ -145,7 +154,8 @@ footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;paddin
   .wrap{padding-inline:20px}
   nav{gap:16px;font-size:14px}nav .opt{display:none}
   .index button{font-size:26px}
-  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 14px}
+  .card b{font-size:20px}
   .chip{font-size:20px}
   .cline a{font-size:26px}
   .cap span+span{display:none}
@@ -180,33 +190,10 @@ footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;paddin
 </section>
 
 <section id="work" aria-labelledby="work-h">
-  <div class="shead"><span class="mono">01 / Index</span><h2 id="work-h">Every model</h2><p>Choose any model to turn it in 360°. Drag to rotate.</p></div>
+  <div class="shead"><span class="mono">01 / Index</span><h2 id="work-h">Every model</h2><p>Click any model to open it in 360°.</p></div>
   <div class="filters" id="filters" role="group" aria-label="Filter by type"></div>
-  <div class="work">
-    <div class="viewer" id="viewer">
-      <div class="stage" id="stage" role="img" aria-label="">
-        <div class="spr" id="spr"></div>
-        <span class="hint mono">Drag to rotate · 360°</span><span class="loading mono" aria-hidden="true">Loading…</span>
-      </div>
-      <div class="vcap">
-        <span class="mono" id="vNo"></span>
-        <h3 id="vName"></h3>
-        <span class="mono" id="vMeta"></span>
-        <div class="vrow">
-          <button class="tbtn" id="vOpen" aria-pressed="false" hidden>Open doors</button><span></span>
-          <div class="ctrls">
-            <button class="ibtn" id="vPrev" aria-label="Previous model"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
-            <button class="ibtn" id="vPause" aria-label="Pause rotation"></button>
-            <button class="ibtn" id="vNext" aria-label="Next model"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="m6 3 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div>
-      <p class="list-count mono" id="count" aria-live="polite"></p>
-      <div class="grid" id="grid"></div>
-    </div>
-  </div>
+  <p class="list-count mono" id="count" aria-live="polite"></p>
+  <div class="grid" id="grid"></div>
 </section>
 
 <section id="projects" aria-labelledby="proj-h">
@@ -230,6 +217,33 @@ footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;paddin
 </section>
 </main>
 </div>
+
+
+<dialog id="viewer" aria-labelledby="vName">
+  <div class="vwrap">
+    <div class="stage" id="stage" role="img" aria-label="">
+      <div class="spr" id="spr"></div>
+      <span class="hint mono">Drag to rotate · 360°</span><span class="loading mono" aria-hidden="true">Loading…</span>
+    </div>
+    <div class="vside">
+      <div class="vtop"><span class="mono" id="vNo"></span><button class="ibtn" id="vClose" aria-label="Close 360° view"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 3 10 10M13 3 3 13" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>
+      <h3 id="vName"></h3>
+      <dl class="vmeta">
+        <div><dt class="mono">Type</dt><dd id="vType"></dd></div>
+        <div><dt class="mono">Details</dt><dd id="vMeta"></dd></div>
+        <div><dt class="mono">Project</dt><dd id="vProj"></dd></div>
+      </dl>
+      <button class="tbtn" id="vOpen" aria-pressed="false" hidden>Open doors</button>
+      <div class="vnav">
+        <button class="ibtn" id="vPrev" aria-label="Previous model"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+        <button class="ibtn" id="vPause" aria-label="Pause rotation"></button>
+        <button class="ibtn" id="vNext" aria-label="Next model"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="m6 3 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+        <span class="mono" id="vPos"></span>
+      </div>
+      <p class="mono vtip">Drag to rotate · ← → to browse · Esc to close</p>
+    </div>
+  </div>
+</dialog>
 
 <section id="contact" aria-labelledby="contact-h">
 <div class="wrap">
@@ -384,7 +398,7 @@ function paintGrid() {
   const list = visible();
   $('count').textContent = `${list.length} model${list.length === 1 ? '' : 's'}`;
   $('grid').innerHTML = list.map(m => `
-    <button class="card" data-key="${m.key}" aria-pressed="${m.key === views.main.sel}" aria-label="${esc(m.name)}, ${esc(m.project)}. View in 360°">
+    <button class="card" data-key="${m.key}" aria-label="${esc(m.name)}, ${esc(m.project)}. View in 360°">
       <div class="sq"><img src="${thumb(m.key)}" alt="" loading="lazy" decoding="async" width="256" height="256"></div>
       <span class="no mono">${no(m.key)}</span><b>${esc(m.name)}</b></button>`).join('');
 }
@@ -393,8 +407,12 @@ function paintGrid() {
 function paintUI() {
   const v = views.main, m = byKey[v.sel];
   $('vName').textContent = m.name;
-  $('vNo').textContent = `${no(m.key)} — ${TYPE_LABEL[m.type]}`;
-  $('vMeta').textContent = `${m.detail} · ${m.project}`;
+  $('vNo').textContent = no(m.key);
+  $('vMeta').textContent = m.detail;
+  $('vType').textContent = TYPE_LABEL[m.type];
+  $('vProj').textContent = m.project;
+  const list = visible(), i = list.findIndex(x => x.key === m.key);
+  $('vPos').textContent = i >= 0 ? `${i + 1} / ${list.length}` : '';
   const ob = $('vOpen');
   ob.hidden = !OPENABLE.includes(v.sel);
   ob.setAttribute('aria-pressed', String(v.open));
@@ -402,42 +420,42 @@ function paintUI() {
   $('vPause').innerHTML = v.paused ? PLAY : PAUSE;
   $('vPause').setAttribute('aria-label', v.paused ? 'Play rotation' : 'Pause rotation');
   $('stage').setAttribute('aria-label', `${m.name}, interactive 3D model. Drag to rotate.`);
-  document.querySelectorAll('#grid .card').forEach(c => c.setAttribute('aria-pressed', String(c.dataset.key === v.sel)));
 }
 function paintSprite() {
   const v = views.main;
   $('spr').style.backgroundImage = `url(${src(v.sel, v.open && OPENABLE.includes(v.sel))})`;
   $('spr').style.backgroundPosition = posOf(v.frame);
 }
-function select(key, scroll) {
+const dlg = $('viewer');
+let lastFocus = null;
+function select(key) {
   const v = views.main; v.sel = key; v.open = false; v.frame = 3;
   paintUI(); paintSprite();
+  if (!dlg.open) { lastFocus = document.activeElement; dlg.showModal(); document.documentElement.style.overflow = 'hidden'; }
   if (threeApi) threeApi.load('main');
-  if (scroll) {
-    const r = $('viewer').getBoundingClientRect();
-    if (r.top < 0 || r.bottom > innerHeight) $('viewer').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
-  }
 }
+dlg.addEventListener('close', () => { document.documentElement.style.overflow = ''; if (lastFocus) lastFocus.focus(); });
+dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
 function step(d) {
   const list = visible(), i = list.findIndex(m => m.key === views.main.sel);
   const next = list[(i + d + list.length) % list.length] || list[0];
-  if (next) select(next.key, false);
+  if (next) select(next.key);
 }
 
 document.addEventListener('click', e => {
   const t = e.target.closest('button'); if (!t) return;
   if (t.dataset.type) {
     filter.type = t.dataset.type; filter.proj = null; paintFilters(); paintGrid();
-    if (t.dataset.jump) { const first = visible()[0]; if (first) select(first.key, false); $('work').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' }); }
+    if (t.dataset.jump) { $('work').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' }); }
   }
   else if ('clearproj' in t.dataset) { filter.proj = null; filter.type = 'all'; paintFilters(); paintGrid(); }
   else if (t.dataset.proj) {
     filter.proj = t.dataset.proj; paintFilters(); paintGrid();
-    const first = visible()[0]; if (first) select(first.key, false);
     $('work').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' });
   }
-  else if (t.classList.contains('fig')) { select(t.dataset.key, false); $('work').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' }); }
-  else if (t.classList.contains('card')) select(t.dataset.key, matchMedia('(max-width:980px)').matches);
+  else if (t.classList.contains('fig')) select(t.dataset.key);
+  else if (t.classList.contains('card')) select(t.dataset.key);
+  else if (t.id === 'vClose') dlg.close();
   else if (t.id === 'vPrev') step(-1);
   else if (t.id === 'vNext') step(1);
   else if (t.id === 'vPause') { const v = views.main; v.paused = !v.paused; paintUI(); if (threeApi) threeApi.setPaused('main'); }
@@ -447,7 +465,7 @@ document.addEventListener('click', e => {
   }
 });
 document.addEventListener('keydown', e => {
-  if (!$('viewer').contains(document.activeElement) && document.activeElement !== document.body) return;
+  if (!dlg.open) return;
   if (e.key === 'ArrowRight') step(1); else if (e.key === 'ArrowLeft') step(-1);
 });
 paintFilters(); paintGrid(); paintUI(); paintSprite();
@@ -525,7 +543,8 @@ async function startThree() {
   function frame(s, key) {
     const box = new THREE.Box3().setFromObject(s.root);
     const c = box.getCenter(new THREE.Vector3()), r = box.getBoundingSphere(new THREE.Sphere()).radius;
-    const dist = r / Math.sin(THREE.MathUtils.degToRad(s.camera.fov / 2)) * 1.04;
+    const vh = THREE.MathUtils.degToRad(s.camera.fov / 2), hh = Math.atan(Math.tan(vh) * s.camera.aspect);
+    const dist = r / Math.sin(Math.min(vh, hh)) * 1.04;
     const room = ROOMS.includes(key);
     const el = THREE.MathUtils.degToRad(room ? 30 : 14), az = THREE.MathUtils.degToRad(room ? SWEEP_C : -35);
     s.controls.target.copy(c);
@@ -584,7 +603,7 @@ async function startThree() {
   requestAnimationFrame(tick);
   return { load, setOpen, setPaused, ready: id => S[id].ready };
 }
-startThree().then(api => { threeApi = api; api.load('main'); })
+startThree().then(api => { threeApi = api; if (dlg.open) api.load('main'); })
             .catch(() => { document.body.classList.add('no3d'); fallbackSpin(); });
 </script>
 </body>
