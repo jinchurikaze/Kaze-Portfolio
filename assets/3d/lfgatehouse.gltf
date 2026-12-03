@@ -1,0 +1,144 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 10305
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 6563,
+      "max": [
+        9.319999694824219,
+        8,
+        1.8250000476837158
+      ],
+      "min": [
+        -9.319999694824219,
+        0,
+        -2.9327619075775146
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 6563
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 6563
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 22660
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 0
+        }
+      }
+    }
+  ],
+  "images": [
+    {
+      "name": "Gate_Atlas",
+      "mimeType": "image/webp",
+      "uri": "tex/Gate_Atlas.webp"
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "lfgatehouse.bin",
+      "byteLength": 22660
+    }
+  ],
+  "materials": [
+    {
+      "name": "Hidden Leaf | shared color atlas",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "roughnessFactor": 0.7799999713897705,
+        "metallicFactor": 0,
+        "baseColorTexture": {
+          "index": 0
+        }
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Leaf gatehouse | game | fitted",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 0,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Leaf gatehouse | game.002",
+      "translation": [
+        0,
+        0,
+        0.5538809299468994
+      ],
+      "mesh": 0
+    }
+  ],
+  "scenes": [
+    {
+      "name": "lfgatehouse",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "EXT_texture_webp",
+    "KHR_draco_mesh_compression"
+  ],
+  "extensionsRequired": [
+    "EXT_texture_webp",
+    "KHR_draco_mesh_compression"
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 336
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 334,
+      "max": [
+        1.3499211072921753,
+        1.1651170253753662,
+        0.97853684425354
+      ],
+      "min": [
+        -1.651463270187378,
+        0,
+        -1.3189516067504883
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 334
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 334
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 1391
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 0
+        }
+      }
+    }
+  ],
+  "images": [
+    {
+      "name": "Woodland_Atlas",
+      "mimeType": "image/webp",
+      "uri": "tex/Woodland_Atlas.webp"
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "wdmossbackboulder.bin",
+      "byteLength": 1391
+    }
+  ],
+  "materials": [
+    {
+      "name": "Woodland | bark, stone & foliage.001",
+      "alphaMode": "BLEND",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "roughnessFactor": 0.9100000262260437,
+        "metallicFactor": 0,
+        "baseColorTexture": {
+          "index": 0
+        }
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Mossback Boulder.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 0,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Mossback Boulder.001",
+      "translation": [
+        0.15077108144760132,
+        0,
+        0.17020738124847412
+      ],
+      "mesh": 0
+    }
+  ],
+  "scenes": [
+    {
+      "name": "wdmossbackboulder",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "EXT_texture_webp",
+    "KHR_draco_mesh_compression"
+  ],
+  "extensionsRequired": [
+    "EXT_texture_webp",
+    "KHR_draco_mesh_compression"
+  ]
+}

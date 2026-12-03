@@ -1,0 +1,145 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 8976
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 4300,
+      "max": [
+        2.9006094932556152,
+        6.618159294128418,
+        2.888409376144409
+      ],
+      "min": [
+        -2.729217052459717,
+        -0.3939141035079956,
+        -3.1065733432769775
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 4300
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 4300
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 26932
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 0
+        }
+      }
+    }
+  ],
+  "images": [
+    {
+      "name": "Woodland_Atlas",
+      "mimeType": "image/webp",
+      "uri": "tex/Woodland_Atlas.webp"
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "wdspreadingfir.bin",
+      "byteLength": 26932
+    }
+  ],
+  "materials": [
+    {
+      "name": "Woodland | bark, stone & foliage.001",
+      "alphaMode": "BLEND",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "roughnessFactor": 0.9100000262260437,
+        "metallicFactor": 0,
+        "baseColorTexture": {
+          "index": 0
+        }
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Spreading Fir gameplay",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 0,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Spreading Fir.001",
+      "translation": [
+        -0.08569622039794922,
+        0.3939141035079956,
+        0.10908198356628418
+      ],
+      "mesh": 0
+    }
+  ],
+  "scenes": [
+    {
+      "name": "wdspreadingfir",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "EXT_texture_webp",
+    "KHR_draco_mesh_compression"
+  ],
+  "extensionsRequired": [
+    "EXT_texture_webp",
+    "KHR_draco_mesh_compression"
+  ]
+}

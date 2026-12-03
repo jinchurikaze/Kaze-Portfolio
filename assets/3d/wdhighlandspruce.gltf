@@ -1,0 +1,145 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 8976
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 4300,
+      "max": [
+        2.3546953201293945,
+        7.127248287200928,
+        2.3172407150268555
+      ],
+      "min": [
+        -2.3447468280792236,
+        -0.1880616396665573,
+        -2.3103952407836914
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 4300
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 4300
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 26478
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 0
+        }
+      }
+    }
+  ],
+  "images": [
+    {
+      "name": "Woodland_Atlas",
+      "mimeType": "image/webp",
+      "uri": "tex/Woodland_Atlas.webp"
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "wdhighlandspruce.bin",
+      "byteLength": 26478
+    }
+  ],
+  "materials": [
+    {
+      "name": "Woodland | bark, stone & foliage.001",
+      "alphaMode": "BLEND",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "roughnessFactor": 0.9100000262260437,
+        "metallicFactor": 0,
+        "baseColorTexture": {
+          "index": 0
+        }
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Highland Spruce gameplay",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 0,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Highland Spruce.001",
+      "translation": [
+        -0.004974246025085449,
+        0.1880616396665573,
+        -0.0034227371215820312
+      ],
+      "mesh": 0
+    }
+  ],
+  "scenes": [
+    {
+      "name": "wdhighlandspruce",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "EXT_texture_webp",
+    "KHR_draco_mesh_compression"
+  ],
+  "extensionsRequired": [
+    "EXT_texture_webp",
+    "KHR_draco_mesh_compression"
+  ]
+}

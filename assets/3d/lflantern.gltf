@@ -1,0 +1,139 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 1008
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 662,
+      "max": [
+        0.537401020526886,
+        3.0399999618530273,
+        0.537401020526886
+      ],
+      "min": [
+        -0.537401020526886,
+        0,
+        -0.537401020526886
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 662
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 662
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 2907
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 0
+        }
+      }
+    }
+  ],
+  "images": [
+    {
+      "name": "Gate_Atlas",
+      "mimeType": "image/webp",
+      "uri": "tex/Gate_Atlas.webp"
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "lflantern.bin",
+      "byteLength": 2907
+    }
+  ],
+  "materials": [
+    {
+      "name": "Hidden Leaf | shared color atlas",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "roughnessFactor": 0.7799999713897705,
+        "metallicFactor": 0,
+        "baseColorTexture": {
+          "index": 0
+        }
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Stone lantern | game | fitted",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 0,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Stone lantern | game.002",
+      "mesh": 0
+    }
+  ],
+  "scenes": [
+    {
+      "name": "lflantern",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "EXT_texture_webp",
+    "KHR_draco_mesh_compression"
+  ],
+  "extensionsRequired": [
+    "EXT_texture_webp",
+    "KHR_draco_mesh_compression"
+  ]
+}
