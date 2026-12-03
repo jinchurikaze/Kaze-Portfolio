@@ -10,6 +10,7 @@ Japanese Weapons, Filipino Heritage).
 - `assets/vendor/three/` — three.js 0.170 (MIT) with GLTFLoader, DRACOLoader, OrbitControls
 - `assets/tt/` — 24-frame turntable strips (loading preview and no-WebGL fallback)
 - `assets/thumbs/` — 256px stills for the model grid
+- `assets/fonts/` — self-hosted Instrument Serif, Geist and Geist Mono (SIL OFL)
 - `img/` — earlier portfolio images (not used by the current page)
 
 Static site deployed on Render (publish directory: `.`, no build command).
