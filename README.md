@@ -1,16 +1,16 @@
 # Kaze — 3D Portfolio
 
-Game-ready 3D models for Roblox (127 models), sorted by type — characters, buildings, furniture & rooms,
-props, food, weapons, nature and maps — with one shared 360° viewer. Projects: Cloud Kitchen (39 in-game models),
-Gasolinahan, custom avatars, and asset kits (Home Kit, Japanese Garden, Village Gate Set, Woodland Kit,
-Japanese Weapons, Filipino Heritage).
+Game-ready 3D models for Roblox, shown as 360° turntables and a static gallery:
+Cloud Kitchen (39 final in-game models), Gasolinahan, custom avatars, the Low-Poly Home Kit
+(rooms and furniture, with open/closed doors and drawers) and the Japanese Garden set
+(a machiya townhouse, a garden teahouse and a ramen yatai with baked PBR textures, plus a
+17-piece shrine and castle kit), Japanese Weapons (five swords with scabbards, two polearms,
+two matchlocks) and Filipino Heritage (a bahay kubo and a rose-window stone church).
 
-- `index.html` — the whole site (plain HTML/CSS/JS, no build step). Model list is the `MODELS` array.
-- `assets/3d/` — every model as Draco-compressed glTF; shown live with three.js (`tex/` holds shared textures)
+- `index.html` — the whole site (plain HTML/CSS/JS, no build step)
+- `assets/3d/` — every model as Draco-compressed glTF exported from Blender (`tex/` holds the shared Home Kit textures); shown live with three.js
 - `assets/vendor/three/` — three.js 0.170 (MIT) with GLTFLoader, DRACOLoader, OrbitControls
-- `assets/tt/` — 24-frame turntable strips (loading preview and no-WebGL fallback)
-- `assets/thumbs/` — 256px stills for the model grid
-- `assets/fonts/` — self-hosted Instrument Serif, Geist and Geist Mono (SIL OFL)
+- `assets/tt/` — 24-frame turntable strips; used as the loading preview, the gallery stills and the no-WebGL fallback
 - `img/` — earlier portfolio images (not used by the current page)
 
 Static site deployed on Render (publish directory: `.`, no build command).
